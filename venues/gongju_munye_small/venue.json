@@ -1,0 +1,209 @@
+{
+ "id": "gongju_munye_small",
+ "name": "공주문예회관 소공연장 (Gongju Culture and Arts Center Small Hall)",
+ "glb": "venues/gongju_munye_small/gongju_munye_small.glb",
+ "region": "충남 공주시",
+ "kind": "blackbox",
+ "seats_spec": 106,
+ "seats_built": 106,
+ "fixtures_built": 0,
+ "info": "공주문예회관 소공연장 (Gongju Culture and Arts Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 106석. ⚠️ 실측 아님. ⚠️ 가정 많음: 평면도가 도식(축척 없음)이고 단면도 없음. 열 수·열 간격·단 높이·객석 쪽 벽 위치 가정. 무대 깊이는 판마다 6.17/7.0/8m",
+ "light_note": "조명: 보유 58대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 배분 자료 없음",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.4,
+ "screen": [
+  0,
+  1.6,
+  -3.085
+ ],
+ "dims": {
+  "name": "공주문예회관 소공연장 (Gongju Culture and Arts Center Small Hall)",
+  "stageW": 13.0,
+  "stageD": 6.17,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 13.0,
+  "proH": 7.3,
+  "houseW": 13.0,
+  "houseD": 8.05,
+  "ceilH": 7.3
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#141414",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#141414",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1c1c1e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e7445b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 58,
+ "fit_depth": null,
+ "grid_h": 5.0,
+ "hang_h": 5.0,
+ "assumed_keys": [],
+ "assumption_count": 12,
+ "sources": [
+  "KOCACA 양식 극장기술정보(refs/小공주문예회관 소공연장 극장기술정보.pdf, 2024.1.25)"
+ ],
+ "build_log": [
+  "좌석 생성 106석 (spec seats_total=106)",
+  "라인셋 1개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 58"
+ ],
+ "rig": [
+  {
+   "name": "덕트 1 (뒤에서 1번째)",
+   "kind": "light",
+   "z": -5.5,
+   "y": 5.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "덕트 2 (뒤에서 2번째)",
+   "kind": "light",
+   "z": -3.9,
+   "y": 5.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "덕트 3 (뒤에서 3번째)",
+   "kind": "light",
+   "z": -2.3,
+   "y": 5.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "덕트 4 (뒤에서 4번째)",
+   "kind": "light",
+   "z": -0.7,
+   "y": 5.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조정실 상단 덕트",
+   "kind": "light",
+   "z": 8.5,
+   "y": 5.0,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.17,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Marumo FQH 1kW",
+   "c": 10,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel Marumo MSM-805S1 1.5kW",
+   "c": 10,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC Source Four 26°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ETC Source Four Zoom 15~30",
+   "c": 3,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ETC Source Four Zoom 25~50",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "PAR Can Kupo PAR64 CP62",
+   "c": 13,
+   "k": "par"
+  },
+  {
+   "t": "LED PAR Acme Stage PAR 300 Zoom",
+   "c": 12,
+   "k": "par"
+  }
+ ]
+}

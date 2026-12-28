@@ -1,0 +1,359 @@
+{
+ "id": "hoengseong_arts_grand",
+ "name": "횡성문화예술회관 대공연장 (Hoengseong Culture & Arts Center Grand Hall)",
+ "glb": "venues/hoengseong_arts_grand/hoengseong_arts_grand.glb",
+ "region": "강원 횡성군",
+ "kind": "proscenium",
+ "seats_spec": 660,
+ "seats_built": 660,
+ "fixtures_built": 0,
+ "info": "횡성문화예술회관 대공연장 (Hoengseong Culture & Arts Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 660석. ⚠️ 실측 아님. ⚠️ ktti 없이 무대장치 준공도면만으로 만듦. 무대 높이·프로시니엄 높이·배튼 길이·석수 배분·마감이 가정이다. 객석 앞쪽 사선 벽은 빌더 사다리꼴로 근사",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 목록 자료 없음 → 걸이만",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  2.6,
+  -7.9
+ ],
+ "dims": {
+  "name": "횡성문화예술회관 대공연장 (Hoengseong Culture & Arts Center Grand Hall)",
+  "stageW": 21.2,
+  "stageD": 15.8,
+  "stageH": 1.0,
+  "apronD": 0.5,
+  "proW": 14.0,
+  "proH": 8.0,
+  "houseW": 20.4,
+  "houseD": 24.5,
+  "ceilH": 11.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a7a68",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 13.0,
+ "grid_h": 18.05,
+ "hang_h": 18.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 26,
+ "sources": [
+  "누리집 https://hscf.or.kr/bbs/content.php?co_id=sub_06_03",
+  "단면도(refs/02.대공연장 무대장치 단면도.pdf, A3 1/160 = 17.64pt/m — 기둥열 Y2~Y9 41,100 으로 맞춤, 영점선 = Y6)",
+  "1층평면도(refs/03.대공연장 무대장치 1층평면도.pdf, 17.64pt/m, 영점선 Y6·중심 X3–X4 가운데)",
+  "2층평면도(refs/04.대공연장 무대장치 2층평면도.pdf, 17.64pt/m)",
+  "배관배선도(refs/05.대공연장 무대장치 배관배선도.pdf)"
+ ],
+ "build_log": [
+  "좌석 생성 660석 (spec seats_total=660)",
+  "라인셋 11개 (배튼 높이 [가정] 10.2m)",
+  "[가정] 서스펜션 조명봉 1 (No.4) 높이 없음 → 10.2m",
+  "[가정] 서스펜션 조명봉 2 (No.6) 높이 없음 → 10.2m",
+  "[가정] 서스펜션 조명봉 3 (No.9) 높이 없음 → 10.2m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "객석 천장 조명 프레임 2 (천장 투광, No.2 Ceiling Light Frame)",
+   "kind": "light",
+   "z": 20.9,
+   "y": 11.6,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명 프레임 1 (천장 투광, No.1 Ceiling Light Frame)",
+   "kind": "light",
+   "z": 10.2,
+   "y": 11.6,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 쪽 배튼 1",
+   "kind": "light",
+   "z": 1.25,
+   "y": 10.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장(에이프런) 조명봉 (No.2)",
+   "kind": "light",
+   "z": 0.78,
+   "y": 10.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "서스펜션 조명봉 1 (No.4)",
+   "kind": "light",
+   "z": -2.04,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "서스펜션 조명봉 2 (No.6)",
+   "kind": "light",
+   "z": -4.25,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "서스펜션 조명봉 3 (No.9)",
+   "kind": "light",
+   "z": -6.4,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3. 배튼 3",
+   "kind": "fly",
+   "z": -1.1,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "5. 배튼 5",
+   "kind": "fly",
+   "z": -2.8,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7. 배튼 7",
+   "kind": "fly",
+   "z": -4.8,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "8. 배튼 8",
+   "kind": "fly",
+   "z": -5.4,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "10. 배튼 10",
+   "kind": "fly",
+   "z": -7.25,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11. No.4 플라이 세트 배튼",
+   "kind": "fly",
+   "z": -9.24,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12. 배튼 12",
+   "kind": "fly",
+   "z": -10.5,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13. 배튼 13",
+   "kind": "fly",
+   "z": -11.05,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14. 배튼 14",
+   "kind": "fly",
+   "z": -12.1,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "15. 배튼 15",
+   "kind": "fly",
+   "z": -12.6,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "16. 배튼 16",
+   "kind": "fly",
+   "z": -13.0,
+   "y": 10.2,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -13.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.6,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.6,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

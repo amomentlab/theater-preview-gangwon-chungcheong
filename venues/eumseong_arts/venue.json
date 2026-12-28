@@ -1,0 +1,600 @@
+{
+ "id": "eumseong_arts",
+ "name": "음성문화예술회관 대공연장",
+ "glb": "venues/eumseong_arts/eumseong_arts.glb",
+ "region": "충북 음성군",
+ "kind": "proscenium",
+ "seats_spec": 600,
+ "seats_built": 600,
+ "fixtures_built": 113,
+ "info": "음성문화예술회관 대공연장 — 조사(spec.json) 기반 자동 생성. 좌석 600석. ⚠️ 실측 아님. ⚠️ 평면·단면이 누리집 그림(작은 해상도)이라 치수는 ±0.5m. 배튼 거리 표기 없음 → 고르게. 상수 옆무대는 뺌",
+ "light_note": "조명: 보유 150대 · 모델에 113대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.7,
+ "screen": [
+  0,
+  2.1500000000000004,
+  -7.5
+ ],
+ "dims": {
+  "name": "음성문화예술회관 대공연장",
+  "stageW": 27.0,
+  "stageD": 15.0,
+  "stageH": 0.55,
+  "apronD": 0.0,
+  "proW": 14.4,
+  "proH": 9.0,
+  "houseW": 27.0,
+  "houseD": 28.2,
+  "ceilH": 9.3
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 150,
+ "fit_depth": null,
+ "grid_h": 21.6,
+ "hang_h": 22.15,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 18,
+ "sources": [
+  "음성문화예술회관 누리집 대공연장 «600석(장애인 6)»",
+  "refs/좌석배치도_20261111.jpg (좌석배치도 2026.11)",
+  "refs/page_image-content26-1.jpg (대공연장 평면, 9.93px/m 판독)",
+  "refs/page_image-content26-2.png (대공연장 단면, 가로 15.6·세로 16.7px/m 판독)",
+  "refs/대공연장 무대기계평면도 배튼배치도.hwp (배튼 31조 순서)",
+  "refs/대공연장 기본조명 설치도_n.pdf (2026 기본 조명도, 개략)",
+  "refs/대공연장 무대조명 장비 목록.pdf",
+  "refs/대공연장 무대조명 회로도.pdf",
+  "refs/대공연장 DMX 1 UNIVERSE.pdf",
+  "refs/*.dwg (못 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 600석 (spec seats_total=600)",
+  "라인셋 30개 (배튼 높이 [가정] 10.75m)",
+  "[가정] APRON 높이 없음 → 10.75m",
+  "[가정] TOP LIGHT BRIDGE 높이 없음 → 10.75m",
+  "[가정] 1 SUSPENSION 높이 없음 → 10.75m",
+  "[가정] 2 SUSPENSION 높이 없음 → 10.75m",
+  "[가정] 3 SUSPENSION 높이 없음 → 10.75m",
+  "[가정] UPPER HORIZONT 높이 없음 → 10.75m",
+  "[가정] FRONT SIDE 하수 높이 없음 → 18.91m",
+  "걸이 FRONT SIDE 하수 높이 18.91 → 9.1 (객석 천장 9.30m(spec house.ceiling_height)−0.2)",
+  "[가정] FRONT SIDE 상수 높이 없음 → 18.91m",
+  "걸이 FRONT SIDE 상수 높이 18.91 → 9.1 (객석 천장 9.30m(spec house.ceiling_height)−0.2)",
+  "조명기 113대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 150"
+ ],
+ "rig": [
+  {
+   "name": "APRON",
+   "kind": "light",
+   "z": -0.772,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "TOP LIGHT BRIDGE",
+   "kind": "light",
+   "z": -2.662,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": 17,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 SUSPENSION",
+   "kind": "light",
+   "z": -5.497,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 SUSPENSION",
+   "kind": "light",
+   "z": -8.803,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3 SUSPENSION",
+   "kind": "light",
+   "z": -10.693,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER HORIZONT",
+   "kind": "light",
+   "z": -12.11,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 CEILING",
+   "kind": "light",
+   "z": 7.5,
+   "y": 8.8,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 16,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 CEILING",
+   "kind": "light",
+   "z": 15.0,
+   "y": 8.8,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": 16,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FRONT SIDE 하수",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 9.1,
+   "x0": -10.0,
+   "x1": -9.4,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 18.91,
+   "clamp_by": "객석 천장 9.30m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "FRONT SIDE 상수",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 9.1,
+   "x0": 9.4,
+   "x1": 10.0,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 18.91,
+   "clamp_by": "객석 천장 9.30m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "PLACARD",
+   "kind": "fly",
+   "z": -0.3,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "방화막",
+   "kind": "fly",
+   "z": -1.245,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "DRAW #1",
+   "kind": "fly",
+   "z": -1.717,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #1",
+   "kind": "fly",
+   "z": -2.19,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "DRAW #2",
+   "kind": "fly",
+   "z": -3.134,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #2",
+   "kind": "fly",
+   "z": -3.607,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #3",
+   "kind": "fly",
+   "z": -4.079,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "음향반사판 1",
+   "kind": "fly",
+   "z": -4.552,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #4",
+   "kind": "fly",
+   "z": -5.024,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #5",
+   "kind": "fly",
+   "z": -5.969,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SCREEN",
+   "kind": "fly",
+   "z": -6.441,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #6",
+   "kind": "fly",
+   "z": -6.914,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "DRAW #3",
+   "kind": "fly",
+   "z": -7.386,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #7",
+   "kind": "fly",
+   "z": -7.859,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #8",
+   "kind": "fly",
+   "z": -8.331,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "음향반사판 2",
+   "kind": "fly",
+   "z": -9.276,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #9",
+   "kind": "fly",
+   "z": -9.748,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #10",
+   "kind": "fly",
+   "z": -10.221,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "DRAW #4",
+   "kind": "fly",
+   "z": -11.166,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #11",
+   "kind": "fly",
+   "z": -11.638,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #12",
+   "kind": "fly",
+   "z": -12.583,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET #13",
+   "kind": "fly",
+   "z": -13.055,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "HORIZONTAL CURTAIN 1",
+   "kind": "fly",
+   "z": -13.528,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "HORIZONTAL CURTAIN 2",
+   "kind": "fly",
+   "z": -14.0,
+   "y": 10.75,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -15.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.3,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 6.3,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "LED Fresnel",
+   "c": 40,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four LED 26°",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four LED 36°",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "Zoom 25~50°",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Bizet",
+   "c": 28,
+   "k": ""
+  },
+  {
+   "t": "Eurus S",
+   "c": 18,
+   "k": ""
+  },
+  {
+   "t": "Argo6 Wash",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "T32 CYC",
+   "c": 10,
+   "k": "cyc"
+  },
+  {
+   "t": "Follow",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

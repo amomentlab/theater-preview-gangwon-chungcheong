@@ -1,0 +1,582 @@
+{
+ "id": "jeongseon_arirang",
+ "name": "정선아리랑센터 아리랑홀 (Jeongseon Arirang Center Arirang Hall)",
+ "glb": "venues/jeongseon_arirang/jeongseon_arirang.glb",
+ "region": "강원 정선군",
+ "kind": "proscenium",
+ "seats_spec": 612,
+ "seats_built": 612,
+ "fixtures_built": 0,
+ "info": "정선아리랑센터 아리랑홀 (Jeongseon Arirang Center Arirang Hall) — 조사(spec.json) 기반 자동 생성. 좌석 612석. ⚠️ 실측 아님. ⚠️ 도면 글자층에 치수 숫자가 없어 기둥 간격으로 축척을 잡아 쟀다. 무대 높이·그리드·배튼 길이·앞무대 모양은 판독 근사. 조명기·마감 자료는 HWP 라 못 읽음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 목록은 HWP 안에 있어 못 읽음 → 걸이만",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  2.75,
+  -7.35
+ ],
+ "dims": {
+  "name": "정선아리랑센터 아리랑홀 (Jeongseon Arirang Center Arirang Hall)",
+  "stageW": 39.0,
+  "stageD": 14.7,
+  "stageH": 1.15,
+  "apronD": 4.6,
+  "proW": 14.96,
+  "proH": 8.43,
+  "houseW": 27.0,
+  "houseD": 19.4,
+  "ceilH": 11.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a7a68",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 12.5,
+ "grid_h": 21.5,
+ "hang_h": 20.65,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 11,
+ "sources": [
+  "누리집 https://www.jacf.or.kr/jacf/pageview.php?url=sub04b&keyvalue=sub04",
+  "무대평면도(refs/무대평면도(PDF).pdf, JS-004 2015.09 «A3 1/240» — 실측 12.21pt/m: 기둥열 Y2~Y8 치수 7,500·7,200 으로 맞춤. 영점선 = 프로시니엄 벽 무대 쪽 면, Y6 + 0.35)",
+  "무대단면도(refs/무대단면도(PDF).pdf, JS-005 2015.09 — 실측 14.65pt/m: 기둥열 Y1~Y8 치수로 맞춤. 높이 치수 6,000·5,000·4,150·2,250·7,050·3,500·4,200 = 32,250, 8,430)",
+  "좌석배치도(refs/좌석배치도.jpg)",
+  "무대기술자료(refs/아리랑센터+무대기술자료.hwp, 못 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 612석 (spec seats_total=612)",
+  "라인셋 31개 (배튼 높이 [가정] 10.78m)",
+  "[가정] Sus. No.1 높이 없음 → 10.78m",
+  "[가정] Sus. No.2 높이 없음 → 10.78m",
+  "[가정] Sus. No.3 높이 없음 → 10.78m",
+  "[가정] Sus. No.4 높이 없음 → 10.78m",
+  "[가정] Upper Light (하늘막 상단) 높이 없음 → 10.78m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "객석 천장 조명실 2 (천장 투광)",
+   "kind": "light",
+   "z": 16.5,
+   "y": 12.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 천장 조명실 1 (천장 투광)",
+   "kind": "light",
+   "z": 8.7,
+   "y": 12.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Apron Light",
+   "kind": "light",
+   "z": 1.29,
+   "y": 10.5,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Sus. No.1",
+   "kind": "light",
+   "z": -1.4,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Sus. No.2",
+   "kind": "light",
+   "z": -4.17,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Sus. No.3",
+   "kind": "light",
+   "z": -7.0,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Sus. No.4",
+   "kind": "light",
+   "z": -9.86,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Light (하늘막 상단)",
+   "kind": "light",
+   "z": -10.52,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3. Safety Curtain",
+   "kind": "fly",
+   "z": -0.35,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "4. Main Curtain",
+   "kind": "fly",
+   "z": -0.65,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "5. Fly Set No.1",
+   "kind": "fly",
+   "z": -0.97,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "7. Fly Set No.2",
+   "kind": "fly",
+   "z": -1.89,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "8. Upper Acoustic No.1",
+   "kind": "fly",
+   "z": -2.29,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "9. Fly Set No.3",
+   "kind": "fly",
+   "z": -2.7,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "10. Fly Set No.4",
+   "kind": "fly",
+   "z": -2.97,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11. Fly Set No.5",
+   "kind": "fly",
+   "z": -3.24,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12. Draw No.1",
+   "kind": "fly",
+   "z": -3.52,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13. Fly Set No.7",
+   "kind": "fly",
+   "z": -3.78,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "15. Fly Set No.8",
+   "kind": "fly",
+   "z": -4.63,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "16. Fly Set No.9",
+   "kind": "fly",
+   "z": -4.91,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "17. Upper Acoustic No.2",
+   "kind": "fly",
+   "z": -5.35,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "18. Fly Set No.10",
+   "kind": "fly",
+   "z": -5.79,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "19. Fly Set No.11",
+   "kind": "fly",
+   "z": -6.07,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "20. Fly Set No.12",
+   "kind": "fly",
+   "z": -6.3,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "21. Fly Set No.13",
+   "kind": "fly",
+   "z": -6.58,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "23. Fly Set No.14",
+   "kind": "fly",
+   "z": -7.43,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "24. Fly Set No.15",
+   "kind": "fly",
+   "z": -7.69,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "25. Upper Acoustic No.3",
+   "kind": "fly",
+   "z": -8.43,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "26. Fly Set No.17",
+   "kind": "fly",
+   "z": -8.92,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "27. Fly Set No.18",
+   "kind": "fly",
+   "z": -9.2,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "28. Fly Set No.19",
+   "kind": "fly",
+   "z": -9.51,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "31. Fly Set No.20",
+   "kind": "fly",
+   "z": -10.84,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "32. Fly Set No.21",
+   "kind": "fly",
+   "z": -11.15,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "33. Fly Set No.22",
+   "kind": "fly",
+   "z": -11.4,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "34. Fly Set No.23",
+   "kind": "fly",
+   "z": -11.65,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "35. Fly Set No.24",
+   "kind": "fly",
+   "z": -11.93,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "37. White (하늘막)",
+   "kind": "fly",
+   "z": -12.23,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "38. Black (검정막)",
+   "kind": "fly",
+   "z": -12.53,
+   "y": 10.78,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 12.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 12.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

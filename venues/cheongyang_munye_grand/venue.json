@@ -1,0 +1,401 @@
+{
+ "id": "cheongyang_munye_grand",
+ "name": "청양문화예술회관 대공연장 (Cheongyang Culture & Arts Center Grand Hall)",
+ "glb": "venues/cheongyang_munye_grand/cheongyang_munye_grand.glb",
+ "region": "충남 청양군",
+ "kind": "proscenium",
+ "seats_spec": 642,
+ "seats_built": 642,
+ "fixtures_built": 0,
+ "info": "청양문화예술회관 대공연장 (Cheongyang Culture & Arts Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 642석. ⚠️ 실측 아님. ⚠️ 가정 많음: 저해상도 그림 2장뿐(작은 숫자 일부 못 읽음), 객석 부채꼴을 사다리꼴로 근사, 열별 좌석 수·구역 가정, 조명기 목록 없음, 마감색 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 목록 자료 없음",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.4,
+ "screen": [
+  0,
+  2.7,
+  -7.312
+ ],
+ "dims": {
+  "name": "청양문화예술회관 대공연장 (Cheongyang Culture & Arts Center Grand Hall)",
+  "stageW": 30.0,
+  "stageD": 14.62,
+  "stageH": 1.1,
+  "apronD": 1.5,
+  "proW": 15.66,
+  "proH": 8.42,
+  "houseW": 28.0,
+  "houseD": 28.0,
+  "ceilH": 13.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685656",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685656",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#635146",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#cfc6b8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a2c24",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e7445b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 10.9,
+ "grid_h": 17.89,
+ "hang_h": 18.99,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 43,
+ "sources": [
+  "평면도 그림(refs/intro01.jpg, 850×608 — 공식 누리집 시설안내 그림)",
+  "측면도 그림(refs/intro02.jpg, 938×634 — 공식 누리집)"
+ ],
+ "build_log": [
+  "좌석 생성 642석 (spec seats_total=642)",
+  "라인셋 17개 (배튼 높이 [가정] 10.72m)",
+  "[가정] 앞무대조명 (Apron) 높이 없음 → 10.72m",
+  "[가정] 1번 조명봉 높이 없음 → 10.72m",
+  "[가정] Border 조명봉 높이 없음 → 10.72m",
+  "[가정] 2번 조명봉 높이 없음 → 10.72m",
+  "[가정] 3번 조명봉 높이 없음 → 10.72m",
+  "[가정] 4번 조명봉 높이 없음 → 10.72m",
+  "[가정] Upper lite(상단 하늘조명) 높이 없음 → 10.72m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명 (Apron)",
+   "kind": "light",
+   "z": 1.263,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1번 조명봉",
+   "kind": "light",
+   "z": -1.0,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Border 조명봉",
+   "kind": "light",
+   "z": -3.656,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2번 조명봉",
+   "kind": "light",
+   "z": -4.24,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3번 조명봉",
+   "kind": "light",
+   "z": -7.14,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "4번 조명봉",
+   "kind": "light",
+   "z": -8.534,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper lite(상단 하늘조명)",
+   "kind": "light",
+   "z": -9.034,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 1 (1ceiling)",
+   "kind": "light",
+   "z": 11.8,
+   "y": 14.1,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 2 (2ceiling)",
+   "kind": "light",
+   "z": 26.1,
+   "y": 14.4,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면조명실 좌",
+   "kind": "boom",
+   "z": 5.3,
+   "y": 9.0,
+   "x0": -10.24,
+   "x1": -9.64,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면조명실 우",
+   "kind": "boom",
+   "z": 5.3,
+   "y": 9.0,
+   "x0": 9.64,
+   "x1": 10.24,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "현수막봉",
+   "kind": "fly",
+   "z": 0.0,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1번 다리막",
+   "kind": "fly",
+   "z": -1.7,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1번 장치봉",
+   "kind": "fly",
+   "z": -2.2,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1번 머리막",
+   "kind": "fly",
+   "z": -3.1,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2번 장치봉",
+   "kind": "fly",
+   "z": -4.74,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2번 다리막",
+   "kind": "fly",
+   "z": -6.593,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3번 장치봉",
+   "kind": "fly",
+   "z": -8.05,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3번 다리막",
+   "kind": "fly",
+   "z": -9.634,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "4번 장치봉",
+   "kind": "fly",
+   "z": -10.134,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막",
+   "kind": "fly",
+   "z": -10.906,
+   "y": 10.722,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.9,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.17,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.17,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "1번 다리막",
+   "2번 다리막",
+   "3번 다리막"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

@@ -1,0 +1,471 @@
+{
+ "id": "hongju_munhwa_grand",
+ "name": "홍주문화회관 대공연장 (Hongju Culture Center Grand Hall)",
+ "glb": "venues/hongju_munhwa_grand/hongju_munhwa_grand.glb",
+ "region": "충남 홍성군",
+ "kind": "proscenium",
+ "seats_spec": 621,
+ "seats_built": 621,
+ "fixtures_built": 0,
+ "info": "홍주문화회관 대공연장 (Hongju Culture Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 621석. ⚠️ 실측 아님. ⚠️ 1층 열 간격·객석 폭·열별 좌석 수·구역은 가정. 단면도에 글자 레이어가 없어 높이·위치는 렌더 판독. 마감색 가정",
+ "light_note": "조명: 보유 255대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.4,
+ "screen": [
+  0,
+  2.45,
+  -4.745
+ ],
+ "dims": {
+  "name": "홍주문화회관 대공연장 (Hongju Culture Center Grand Hall)",
+  "stageW": 29.99,
+  "stageD": 9.49,
+  "stageH": 0.85,
+  "apronD": 3.82,
+  "proW": 13.62,
+  "proH": 6.03,
+  "houseW": 18.64,
+  "houseD": 19.1,
+  "ceilH": 12.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685656",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685656",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#635146",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#cfc6b8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a2c24",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e7445b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 255,
+ "fit_depth": 7.81,
+ "grid_h": 16.09,
+ "hang_h": 15.48,
+ "assumed_keys": [],
+ "assumption_count": 20,
+ "sources": [
+  "KOCACA 극장기술정보(refs/unzip/tti_hongju-g.pdf, 2015.10)",
+  "단면도(refs/unzip/HONGJU-G-Section.pdf)",
+  "평면도 refs/unzip/HONGJU-G-Ground.pdf(글자 레이어 없음)"
+ ],
+ "build_log": [
+  "좌석 생성 621석 (spec seats_total=621)",
+  "라인셋 20개 (배튼 높이 [가정] 8.08m)",
+  "[가정] 앞무대조명 2 높이 없음 → 8.08m",
+  "[가정] 앞무대조명 1 높이 없음 → 8.08m",
+  "[가정] 조명봉 1 높이 없음 → 8.08m",
+  "[가정] 조명봉 2 높이 없음 → 8.08m",
+  "[가정] 조명봉 3 높이 없음 → 8.08m",
+  "[가정] 조명봉 4 높이 없음 → 8.08m",
+  "[가정] 하늘막상단조명 높이 없음 → 8.08m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 255"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명 2",
+   "kind": "light",
+   "z": 5.8,
+   "y": 8.08,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 1",
+   "kind": "light",
+   "z": 0.88,
+   "y": 8.08,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -0.85,
+   "y": 8.08,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -1.71,
+   "y": 8.08,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -3.9,
+   "y": 8.08,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4",
+   "kind": "light",
+   "z": -4.5,
+   "y": 8.08,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명",
+   "kind": "light",
+   "z": -6.27,
+   "y": 8.08,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 (Ceiling Room)",
+   "kind": "light",
+   "z": 9.65,
+   "y": 12.7,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 좌 (Box Boom)",
+   "kind": "boom",
+   "z": 4.9,
+   "y": 7.67,
+   "x0": -8.28,
+   "x1": -7.68,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 우 (Box Boom)",
+   "kind": "boom",
+   "z": 4.9,
+   "y": 7.67,
+   "x0": 7.68,
+   "x1": 8.28,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "모양막(Contour Curtain)",
+   "kind": "fly",
+   "z": -0.1,
+   "y": 8.08,
+   "x0": -7.9,
+   "x1": 7.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1 + 다리막 1(#1 Set Batten + #1 House Leg)",
+   "kind": "fly",
+   "z": -1.25,
+   "y": 8.08,
+   "x0": -8.45,
+   "x1": 8.45,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -2.54,
+   "y": 8.08,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막 + 가림막(Screen + Cover Curtain)",
+   "kind": "fly",
+   "z": -3.2,
+   "y": 8.08,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2 + 다리막 2(#2 Set Batten + #2 House Leg)",
+   "kind": "fly",
+   "z": -3.53,
+   "y": 8.08,
+   "x0": -8.45,
+   "x1": 8.45,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -4.91,
+   "y": 8.08,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -5.52,
+   "y": 8.08,
+   "x0": -6.1,
+   "x1": 6.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4 + 다리막 3(#4 Set Batten + #3 House Leg)",
+   "kind": "fly",
+   "z": -5.85,
+   "y": 8.08,
+   "x0": -7.8,
+   "x1": 7.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -6.74,
+   "y": 8.08,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후면음향반사판(Acoustical Shell-Back Wall)",
+   "kind": "fly",
+   "z": -7.04,
+   "y": 8.08,
+   "x0": -6.1,
+   "x1": 6.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "검정 하늘막(Black Cyclorama)",
+   "kind": "fly",
+   "z": -7.47,
+   "y": 8.08,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -7.81,
+   "y": 8.08,
+   "x0": -8.25,
+   "x1": 8.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -7.81,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 8.22,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 8.15,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "장치봉 1 + 다리막 1(#1 Set Batten + #1 House Leg)",
+   "장치봉 2 + 다리막 2(#2 Set Batten + #2 House Leg)",
+   "장치봉 4 + 다리막 3(#4 Set Batten + #3 House Leg)"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight ADB F101",
+   "c": 60,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC Source Four 19°",
+   "c": 18,
+   "k": "ers"
+  },
+  {
+   "t": "ERS ETC Source Four 36°",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Spotlight EVO 12 H ZS",
+   "c": 36,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ADB WARP",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Spotlight Figura 12 ZS",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Selecon Pacific",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "PAR Light PAR64 CP61",
+   "c": 18,
+   "k": "par"
+  },
+  {
+   "t": "Floodlight 300W",
+   "c": 13,
+   "k": "cyc"
+  },
+  {
+   "t": "CYC. Light 500W",
+   "c": 48,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light Martin MAC Viper Profile",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Martin MAC Aura",
+   "c": 8,
+   "k": "mvw"
+  }
+ ]
+}

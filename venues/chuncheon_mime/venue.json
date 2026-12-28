@@ -1,0 +1,268 @@
+{
+ "id": "chuncheon_mime",
+ "name": "축제극장 몸짓 (Festival Theater MIME)",
+ "glb": "venues/chuncheon_mime/chuncheon_mime.glb",
+ "region": "강원 춘천시",
+ "kind": "blackbox",
+ "seats_spec": 124,
+ "seats_built": 124,
+ "fixtures_built": 0,
+ "info": "축제극장 몸짓 (Festival Theater MIME) — 조사(spec.json) 기반 자동 생성. 좌석 124석. ⚠️ 실측 아님. ⚠️ 가정 많음: 열별 좌석 수·2층 갤러리 좌석 위치",
+ "light_note": "조명: 보유 200대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.93,
+ "screen": [
+  0,
+  1.6,
+  -4.025
+ ],
+ "dims": {
+  "name": "축제극장 몸짓 (Festival Theater MIME)",
+  "stageW": 10.53,
+  "stageD": 8.05,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 10.53,
+  "proH": 7.53,
+  "houseW": 10.53,
+  "houseD": 10.0,
+  "ceilH": 7.53
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 200,
+ "fit_depth": null,
+ "grid_h": 7.53,
+ "hang_h": 7.2,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 5,
+ "sources": [
+  "refs/unzip/kocaca_표준도면_staffseoul/ktti_festivaltheatermime-202107.pdf (한문연 극장기술정보 2021.7)",
+  "refs/unzip/kocaca_표준도면_staffseoul/MIME-S.pdf (MIME-S-A3 단면 1/100, 43.3px/m@110dpi — ktti 그리드 7,530·장치봉 5,500 과 맞음)",
+  "refs/unzip/kocaca_표준도면_staffseoul/MIME-G.pdf (MIME-G-A2 평면 1/100, 29.0px/m@110dpi)",
+  "refs/unzip/kocaca_표준도면_staffseoul/diagram-festivaltheatermime.pdf",
+  "refs/unzip/kocaca_표준도면_staffseoul/MIME.dwg (열지 못함)"
+ ],
+ "build_log": [
+  "좌석 생성 124석 (spec seats_total=124)",
+  "라인셋 장치봉1 높이 8.73 → 7.23 (그리드 7.53m(spec stage.grid_height)−0.3)",
+  "라인셋 장치봉2 높이 8.73 → 7.23 (그리드 7.53m(spec stage.grid_height)−0.3)",
+  "라인셋 2개 (배튼 높이 [가정] 8.73m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 200"
+ ],
+ "rig": [
+  {
+   "name": "캣워크 1 (#1 Catwalk)",
+   "kind": "light",
+   "z": -5.9,
+   "y": 7.3,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "캣워크 2 (#2 Catwalk)",
+   "kind": "light",
+   "z": -3.0,
+   "y": 7.3,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "캣워크 3 (#3 Catwalk)",
+   "kind": "light",
+   "z": 0.0,
+   "y": 7.3,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "캣워크 4 (#4 Catwalk)",
+   "kind": "light",
+   "z": 2.7,
+   "y": 7.3,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "캣워크 5 (#5 Catwalk)",
+   "kind": "light",
+   "z": 5.7,
+   "y": 7.3,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -5.5,
+   "y": 7.23,
+   "x0": -3.01,
+   "x1": 3.01,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.73,
+   "clamp_by": "그리드 7.53m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -7.858,
+   "y": 7.23,
+   "x0": -3.505,
+   "x1": 3.505,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.73,
+   "clamp_by": "그리드 7.53m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.05,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Rama",
+   "c": 40,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four 19°",
+   "c": 9,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 26°",
+   "c": 9,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 36°",
+   "c": 7,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Source Four 15~30°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Source Four 25~50°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "LED JEG-1321",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "PAR64",
+   "c": 30,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 48,
+   "k": "par"
+  },
+  {
+   "t": "LED PAR Voga HN-230",
+   "c": 6,
+   "k": "par"
+  },
+  {
+   "t": "Moving Axcor Spot 300",
+   "c": 11,
+   "k": ""
+  },
+  {
+   "t": "Moving Mini-B",
+   "c": 6,
+   "k": ""
+  }
+ ]
+}

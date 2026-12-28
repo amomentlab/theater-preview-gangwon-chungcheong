@@ -1,0 +1,356 @@
+{
+ "id": "hwacheon_arts",
+ "name": "화천문화예술회관 대공연장 (Hwacheon Culture & Arts Center Grand Hall)",
+ "glb": "venues/hwacheon_arts/hwacheon_arts.glb",
+ "region": "강원 화천군",
+ "kind": "proscenium",
+ "seats_spec": 493,
+ "seats_built": 493,
+ "fixtures_built": 0,
+ "info": "화천문화예술회관 대공연장 (Hwacheon Culture & Arts Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 493석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 1층 2열 이후·2층 열 수와 석수는 공식 층별 수에 맞춘 가정이다. 객석 벽은 곡선(빌더는 사다리꼴). 마감색은 가정",
+ "light_note": "조명: 보유 87대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.2,
+ "screen": [
+  0,
+  2.52,
+  -3.955
+ ],
+ "dims": {
+  "name": "화천문화예술회관 대공연장 (Hwacheon Culture & Arts Center Grand Hall)",
+  "stageW": 21.84,
+  "stageD": 7.91,
+  "stageH": 0.92,
+  "apronD": 3.98,
+  "proW": 14.4,
+  "proH": 6.48,
+  "houseW": 27.0,
+  "houseD": 18.0,
+  "ceilH": 10.8
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a7a68",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#ffc9c9",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 87,
+ "fit_depth": 5.66,
+ "grid_h": 14.11,
+ "hang_h": 11.62,
+ "assumed_keys": [],
+ "assumption_count": 15,
+ "sources": [
+  "ktti(refs/ktti_hwacheonculture&artscenter.pdf)",
+  "평면도(refs/HWACHEON-G.pdf)",
+  "단면도(refs/HWACHEON-S.pdf)",
+  "계통도(refs/diagram-hawcheon_culture&arts_center.pdf)"
+ ],
+ "build_log": [
+  "좌석 생성 493석 (spec seats_total=493)",
+  "라인셋 8개 (배튼 높이 [가정] 8.6m)",
+  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 8.6m",
+  "[가정] 조명봉 1 높이 없음 → 8.6m",
+  "[가정] 조명봉 2 높이 없음 → 8.6m",
+  "[가정] 조명봉 3 높이 없음 → 8.6m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 87"
+ ],
+ "rig": [
+  {
+   "name": "천장조명봉 (Ceiling Light Batten, 곡선)",
+   "kind": "light",
+   "z": 8.818,
+   "y": 8.6,
+   "x0": -6.55,
+   "x1": 6.55,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 (Apron Light)",
+   "kind": "light",
+   "z": 0.738,
+   "y": 8.6,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.669,
+   "y": 8.6,
+   "x0": -6.52,
+   "x1": 6.52,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -3.116,
+   "y": 8.6,
+   "x0": -6.52,
+   "x1": 6.52,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -4.227,
+   "y": 8.6,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1. 현수막봉",
+   "kind": "fly",
+   "z": -0.27,
+   "y": 8.6,
+   "x0": -6.52,
+   "x1": 6.52,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "2. 모양막(면막)",
+   "kind": "fly",
+   "z": -0.512,
+   "y": 8.6,
+   "x0": -7.84,
+   "x1": 7.84,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "3. 장치봉 1",
+   "kind": "fly",
+   "z": -1.25,
+   "y": 8.6,
+   "x0": -6.525,
+   "x1": 6.525,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "7. 영사막",
+   "kind": "fly",
+   "z": -2.542,
+   "y": 8.6,
+   "x0": -7.005,
+   "x1": 7.005,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "12. 장치봉 2",
+   "kind": "fly",
+   "z": -4.557,
+   "y": 8.6,
+   "x0": -4.755,
+   "x1": 4.755,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "13. 끌막(고정)",
+   "kind": "fly",
+   "z": -4.757,
+   "y": 8.6,
+   "x0": -8.605,
+   "x1": 8.605,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "14. 하늘막",
+   "kind": "fly",
+   "z": -5.659,
+   "y": 8.6,
+   "x0": -7.485,
+   "x1": 7.485,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "15. 태극기봉(고장)",
+   "kind": "fly",
+   "z": -6.0,
+   "y": 8.6,
+   "x0": -1.5,
+   "x1": 1.5,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -5.66,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.69,
+   "src": "10.89 − 7.2 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.75,
+   "src": "10.95 − 7.2 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano-convex Rainbow 1kW",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Fresnel Rainbow 1kW",
+   "c": 17,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Zoom ETC Source Four Zoom 15~30°",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 CP60 1kW",
+   "c": 19,
+   "k": "par"
+  },
+  {
+   "t": "LED PAR ETC Desire D60 Lustr+",
+   "c": 5,
+   "k": "par"
+  },
+  {
+   "t": "LED Moving Wash Golden Sea GLW7QZ",
+   "c": 9,
+   "k": ""
+  },
+  {
+   "t": "LED Moving Spot EK Pro E1SPOT+",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "LED Moving Beam EK Pro K4 BEAM",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight Kupo KSX-1000W-S",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Follow Spotlight AMDI-159B",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Fog hazebase Base Classic",
+   "c": 2,
+   "k": "haze"
+  }
+ ]
+}

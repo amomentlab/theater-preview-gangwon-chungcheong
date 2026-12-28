@@ -1,0 +1,428 @@
+{
+ "id": "hongcheon_arts",
+ "name": "홍천문화예술회관 공연장 (Hongcheon Culture & Arts Center Theater)",
+ "glb": "venues/hongcheon_arts/hongcheon_arts.glb",
+ "region": "강원 홍천군",
+ "kind": "proscenium",
+ "seats_spec": 497,
+ "seats_built": 494,
+ "fixtures_built": 0,
+ "info": "홍천문화예술회관 공연장 (Hongcheon Culture & Arts Center Theater) — 조사(spec.json) 기반 자동 생성. 좌석 494석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 1층 4열 이후·2층 열 수와 석수는 공식 층별 수에 맞춘 가정이다. 마감색은 가정",
+ "light_note": "조명: 보유 54대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만(ktti 는 무빙 Axcor·B-EYE 를 조명봉 1·2, Fresnel LED 를 앞무대·조명봉 1·2, S4 Zoom·Axcor Profile 을 천장투광실에 둔다고만 적음)",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.9,
+ "screen": [
+  0,
+  2.5300000000000002,
+  -4.8925
+ ],
+ "dims": {
+  "name": "홍천문화예술회관 공연장 (Hongcheon Culture & Arts Center Theater)",
+  "stageW": 23.56,
+  "stageD": 9.79,
+  "stageH": 0.93,
+  "apronD": 1.76,
+  "proW": 11.88,
+  "proH": 7.3,
+  "houseW": 23.8,
+  "houseD": 18.54,
+  "ceilH": 12.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a7a68",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#63402b",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 54,
+ "fit_depth": 9.27,
+ "grid_h": 18.8,
+ "hang_h": 17.06,
+ "assumed_keys": [],
+ "assumption_count": 12,
+ "sources": [
+  "ktti(refs/ktti_Hongcheon-202105.pdf, 2021.05)",
+  "평면도(refs/HONGCHEON-M-G-202002.pdf)",
+  "단면도(refs/HONGCHEON-M-S-202002.pdf)",
+  "계통도(refs/diagram-hongcheon-202010.pdf)"
+ ],
+ "build_log": [
+  "좌석 생성 494석 (spec seats_total=497)",
+  "라인셋 15개 (배튼 높이 [가정] 9.43m)",
+  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 9.43m",
+  "[가정] 보더라이트 1 + 머리막 1 높이 없음 → 9.43m",
+  "[가정] 조명봉 1 높이 없음 → 9.43m",
+  "[가정] 조명봉 2 높이 없음 → 9.43m",
+  "[가정] 하늘막상단조명 + 머리막 3 높이 없음 → 9.43m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 54"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명 (Apron Light)",
+   "kind": "light",
+   "z": 0.517,
+   "y": 9.435,
+   "x0": -5.89,
+   "x1": 5.89,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "보더라이트 1 + 머리막 1",
+   "kind": "light",
+   "z": -1.302,
+   "y": 9.435,
+   "x0": -7.02,
+   "x1": 7.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.7,
+   "y": 9.435,
+   "x0": -6.52,
+   "x1": 6.52,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -4.702,
+   "y": 9.435,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 + 머리막 3",
+   "kind": "light",
+   "z": -7.564,
+   "y": 9.435,
+   "x0": -6.34,
+   "x1": 6.34,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 (Ceiling Room)",
+   "kind": "light",
+   "z": 8.4,
+   "y": 11.4,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1. 다리막 1 (좌, 고정)",
+   "kind": "fly",
+   "z": -0.22,
+   "y": 9.435,
+   "x0": -0.56,
+   "x1": 0.56,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "3. 모양막(면막)",
+   "kind": "fly",
+   "z": -0.512,
+   "y": 9.435,
+   "x0": -6.475,
+   "x1": 6.475,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "8. 장치봉 1",
+   "kind": "fly",
+   "z": -2.529,
+   "y": 9.435,
+   "x0": -7.52,
+   "x1": 7.52,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "9. 천장음향반사판 1",
+   "kind": "fly",
+   "z": -2.825,
+   "y": 9.435,
+   "x0": -6.015,
+   "x1": 6.015,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "10. 끌막 1",
+   "kind": "fly",
+   "z": -3.503,
+   "y": 9.435,
+   "x0": -8.06,
+   "x1": 8.06,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "11. 장치봉 2",
+   "kind": "fly",
+   "z": -3.809,
+   "y": 9.435,
+   "x0": -6.985,
+   "x1": 6.985,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "12. 보더라이트 2 + 머리막 2 (롤스크린)",
+   "kind": "fly",
+   "z": -4.279,
+   "y": 9.435,
+   "x0": -5.845,
+   "x1": 5.845,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "16. 끌막 2",
+   "kind": "fly",
+   "z": -5.639,
+   "y": 9.435,
+   "x0": -8.12,
+   "x1": 8.12,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "17. 장치봉 3",
+   "kind": "fly",
+   "z": -6.015,
+   "y": 9.435,
+   "x0": -7.495,
+   "x1": 7.495,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "18. 천장음향반사판 2",
+   "kind": "fly",
+   "z": -6.475,
+   "y": 9.435,
+   "x0": -5.395,
+   "x1": 5.395,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "22. 장치봉 4",
+   "kind": "fly",
+   "z": -7.924,
+   "y": 9.435,
+   "x0": -7.53,
+   "x1": 7.53,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "23. 후면음향반사판",
+   "kind": "fly",
+   "z": -8.502,
+   "y": 9.435,
+   "x0": -5.4,
+   "x1": 5.4,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "24. 장치봉 5",
+   "kind": "fly",
+   "z": -8.776,
+   "y": 9.435,
+   "x0": -7.525,
+   "x1": 7.525,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "25. 하늘막",
+   "kind": "fly",
+   "z": -8.961,
+   "y": 9.435,
+   "x0": -7.81,
+   "x1": 7.81,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  },
+  {
+   "name": "26. 검정 하늘막",
+   "kind": "fly",
+   "z": -9.271,
+   "y": 9.435,
+   "x0": -7.47,
+   "x1": 7.47,
+   "assumed": true,
+   "count": null,
+   "load": 200
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.27,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.84,
+   "src": "11.78 − 5.94 [계산] (기둥까지는 2.61)",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.84,
+   "src": "11.78 − 5.94 [계산] (기둥까지는 2.64)",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "1. 다리막 1 (좌, 고정)"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel LED 200 DMX 200W",
+   "c": 20,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Zoom ETC Source Four Zoom 15~30° (천장투광실)",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "Moving Clay Paky Axcor Spot 400",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Moving Clay Paky A.leda B-EYE K20",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Moving Clay Paky Axcor Profile 400 (천장투광실)",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight Ushio XPS-2008SR",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Hazer Reel EFX DF-50",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

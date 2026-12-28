@@ -1,0 +1,562 @@
+{
+ "id": "sokcho_arts",
+ "name": "속초문화예술회관 대공연장",
+ "glb": "venues/sokcho_arts/sokcho_arts.glb",
+ "region": "강원 속초시",
+ "kind": "proscenium",
+ "seats_spec": 579,
+ "seats_built": 580,
+ "fixtures_built": 0,
+ "info": "속초문화예술회관 대공연장 — 조사(spec.json) 기반 자동 생성. 좌석 580석. ⚠️ 실측 아님. ⚠️ 무대 평면이 dwg 뿐이라 날개 폭 = 가정. 배튼은 단면 번호 위치만(종류 모름). 객석 폭은 배치도 판독",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.9,
+ "screen": [
+  0,
+  2.45,
+  -5.25
+ ],
+ "dims": {
+  "name": "속초문화예술회관 대공연장",
+  "stageW": 22.5,
+  "stageD": 10.5,
+  "stageH": 0.85,
+  "apronD": 2.0,
+  "proW": 14.5,
+  "proH": 7.5,
+  "houseW": 22.5,
+  "houseD": 19.3,
+  "ceilH": 11.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 18.0,
+ "hang_h": 18.85,
+ "assumed_keys": [
+  "hang",
+  "stageW"
+ ],
+ "assumption_count": 7,
+ "sources": [
+  "속초문화예술회관 누리집 대공연장 «579석(1층 429·2층 150)»",
+  "refs/속초문화회관 대공연장 무대 단면도.pdf (2018.11 리모델링 STAGE SECTION, A3 1/120 — 150dpi 판독, 치수 10,500·25,500 으로 축척 확인 31.8px/m)",
+  "refs/좌석배치도(수정).png (좌석배치도 — 가로 약 42px/m 판독: B 9열 15석 315px)",
+  "refs/unzip/무대기술자료/무대시설및상부구동부현황.hwp",
+  "refs/unzip/무대기술자료/무대조명시설 설치내역.hwp",
+  "refs/unzip/무대기술자료/음향영상장비리스트.hwp",
+  "refs/좌석배치도_누리집.png",
+  "refs/unzip/*.dwg (평면·단면, 못 읽음)"
+ ],
+ "build_log": [
+  "[가정] 무대 폭 없음 → 22.5",
+  "좌석 생성 580석 (spec seats_total=579)",
+  "라인셋 26개 (배튼 높이 [가정] 9.55m)",
+  "[가정] 조명봉 1 높이 없음 → 9.55m",
+  "[가정] 조명봉 2 높이 없음 → 9.55m",
+  "[가정] 조명봉 3 높이 없음 → 9.55m",
+  "[가정] UPPER 조명봉 높이 없음 → 9.55m",
+  "[가정] FRONT SIDE 하수 높이 없음 → 16.15m",
+  "걸이 FRONT SIDE 하수 높이 16.15 → 11.3 (객석 천장 11.50m(spec house.ceiling_height)−0.2)",
+  "[가정] FRONT SIDE 상수 높이 없음 → 16.15m",
+  "걸이 FRONT SIDE 상수 높이 16.15 → 11.3 (객석 천장 11.50m(spec house.ceiling_height)−0.2)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.5,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -4.0,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -6.5,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER 조명봉",
+   "kind": "light",
+   "z": -9.5,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON(전면 조명봉)",
+   "kind": "light",
+   "z": 0.8,
+   "y": 9.5,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1실링",
+   "kind": "light",
+   "z": 3.7,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2실링",
+   "kind": "light",
+   "z": 9.3,
+   "y": 11.0,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FRONT SIDE 하수",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 11.3,
+   "x0": -9.2,
+   "x1": -8.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 16.15,
+   "clamp_by": "객석 천장 11.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "FRONT SIDE 상수",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 11.3,
+   "x0": 8.7,
+   "x1": 9.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 16.15,
+   "clamp_by": "객석 천장 11.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "라인 1.32",
+   "kind": "fly",
+   "z": -9.56,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.31",
+   "kind": "fly",
+   "z": -8.96,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.30",
+   "kind": "fly",
+   "z": -8.71,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.29",
+   "kind": "fly",
+   "z": -8.46,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.28",
+   "kind": "fly",
+   "z": -8.05,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.27",
+   "kind": "fly",
+   "z": -7.67,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.26",
+   "kind": "fly",
+   "z": -7.2,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.25",
+   "kind": "fly",
+   "z": -6.82,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.23",
+   "kind": "fly",
+   "z": -6.57,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.22",
+   "kind": "fly",
+   "z": -6.13,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.19",
+   "kind": "fly",
+   "z": -5.82,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.18",
+   "kind": "fly",
+   "z": -5.57,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.17",
+   "kind": "fly",
+   "z": -5.28,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.16",
+   "kind": "fly",
+   "z": -5.0,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.15",
+   "kind": "fly",
+   "z": -4.69,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.14",
+   "kind": "fly",
+   "z": -4.25,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.13",
+   "kind": "fly",
+   "z": -3.77,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.12",
+   "kind": "fly",
+   "z": -3.46,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.11",
+   "kind": "fly",
+   "z": -3.14,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.8",
+   "kind": "fly",
+   "z": -2.64,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.7",
+   "kind": "fly",
+   "z": -2.11,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.6",
+   "kind": "fly",
+   "z": -1.86,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.5",
+   "kind": "fly",
+   "z": -1.38,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.4",
+   "kind": "fly",
+   "z": -0.97,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.3",
+   "kind": "fly",
+   "z": -0.6,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인 1.2",
+   "kind": "fly",
+   "z": -0.28,
+   "y": 9.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

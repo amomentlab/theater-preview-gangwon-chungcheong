@@ -1,0 +1,308 @@
+{
+ "id": "jincheon_arts_jinarthall",
+ "name": "진천예술의전당 진아트홀",
+ "glb": "venues/jincheon_arts_jinarthall/jincheon_arts_jinarthall.glb",
+ "region": "충북 진천군",
+ "kind": "proscenium",
+ "seats_spec": 499,
+ "seats_built": 493,
+ "fixtures_built": 0,
+ "info": "진천예술의전당 진아트홀 — 조사(spec.json) 기반 자동 생성. 좌석 493석. ⚠️ 실측 아님. ⚠️ 도면이 잘라낸 부분 그림(저해상)이라 객석 높이·천장·무대 높이는 가정. 플라이 줄 위치는 치수열 눈금 근사",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 회로도 미판독 → 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.4,
+ "screen": [
+  0,
+  2.5,
+  -6.25
+ ],
+ "dims": {
+  "name": "진천예술의전당 진아트홀",
+  "stageW": 23.5,
+  "stageD": 12.5,
+  "stageH": 0.9,
+  "apronD": 0.0,
+  "proW": 14.1,
+  "proH": 7.0,
+  "houseW": 27.0,
+  "houseD": 24.7,
+  "ceilH": 12.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 18.57,
+ "hang_h": 17.9,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 21,
+ "sources": [
+  "진천_예술의_전당_기계장비리스트(진_아트_홀).pdf p1 무대 평면 부분도(«P.A.W 14,100»)",
+  "진천_예술의_전당_기계장비리스트(진_아트_홀).pdf p2 무대 단면 부분도(축선 X4~X8, 27.2px/m)",
+  "진천_예술의_전당_기계장비리스트(진_아트_홀).pdf p3 무대기계 1F 평면 배치도(M-004, 2020.04, 축선 46,450 → 19.9px/m)",
+  "진천_예술의_전당_기계장비리스트(진_아트_홀).pdf p4 기계장비리스트 현 상황",
+  "좌석배치도_진아트홀.png",
+  "진천_예술의_전당_조명_회로도(진_아트_홀).pdf(미판독)",
+  "공식 누리집 https://jinculture.or.kr/sub.php?code=77"
+ ],
+ "build_log": [
+  "피트 12.0×3.5 아래 1.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 493석 (spec seats_total=499)",
+  "라인셋 14개 (배튼 높이 [가정] 9.1m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "배튼 줄 1",
+   "kind": "fly",
+   "z": -0.75,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 2",
+   "kind": "fly",
+   "z": -1.35,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 3",
+   "kind": "fly",
+   "z": -2.15,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 4",
+   "kind": "fly",
+   "z": -3.05,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 5",
+   "kind": "fly",
+   "z": -3.95,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 6",
+   "kind": "fly",
+   "z": -4.7,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 7",
+   "kind": "fly",
+   "z": -5.55,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 8",
+   "kind": "fly",
+   "z": -6.25,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 9",
+   "kind": "fly",
+   "z": -7.2,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 10",
+   "kind": "fly",
+   "z": -8.15,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 11",
+   "kind": "fly",
+   "z": -9.05,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 12",
+   "kind": "fly",
+   "z": -10.1,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 13",
+   "kind": "fly",
+   "z": -10.85,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "배튼 줄 14",
+   "kind": "fly",
+   "z": -12.2,
+   "y": 9.1,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.7,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 4.7,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

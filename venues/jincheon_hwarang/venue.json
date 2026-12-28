@@ -1,0 +1,427 @@
+{
+ "id": "jincheon_hwarang",
+ "name": "진천 화랑관 공연장(다목적경기장)",
+ "glb": "venues/jincheon_hwarang/jincheon_hwarang.glb",
+ "region": "충북 진천군",
+ "kind": "proscenium",
+ "seats_spec": 420,
+ "seats_built": 420,
+ "fixtures_built": 0,
+ "info": "진천 화랑관 공연장(다목적경기장) — 조사(spec.json) 기반 자동 생성. 좌석 420석. ⚠️ 실측 아님. ⚠️ 다목적 체육관. 이동형 수납식 객석 420석의 펼친 배치·위치가 자료에 없어 열 구성·간격·높이·위치 전부 가정. 객석 벽 = 커버커튼. 2층 체육관 관중석 400 미포함.",
+ "light_note": "조명: 보유 245대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.87,
+ "screen": [
+  0,
+  2.5700000000000003,
+  -4.2
+ ],
+ "dims": {
+  "name": "진천 화랑관 공연장(다목적경기장)",
+  "stageW": 30.0,
+  "stageD": 8.4,
+  "stageH": 0.97,
+  "apronD": 0.0,
+  "proW": 17.58,
+  "proH": 7.14,
+  "houseW": 22.3,
+  "houseD": 32.8,
+  "ceilH": 16.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a6a45",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a6a45",
+   "seat": false
+  },
+  "벽": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#313135",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 245,
+ "fit_depth": null,
+ "grid_h": 10.5,
+ "hang_h": 11.47,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 2,
+ "sources": [
+  "대관 근거: 진천군 화랑관 관리 및 운영 조례(충청북도진천군조례 제3137호, 2024.7.1 시행) https://www.law.go.kr/자치법규/진천군화랑관관리및운영조례 — refs/law/ (본문 제5·6·7·12·15조, 별표 1~5 사용료)",
+  "진천군 체육진흥과 화랑관안내 https://www.jincheon.go.kr/sisul/sub.do?menukey=803 (소개·주소만, 대관 내용 없음 · 대관안내 menukey=805 는 본문 비어 있음)",
+  "극장DB https://www.kocacadb.or.kr (theaId 2013-018)",
+  "refs/kocacadb/r12_kocacadb_HWARANG.pdf (평면+단면 1/100 A0, 2013.12 — 39.37px/m@100dpi, 라인셋 거리로 확인)",
+  "refs/kocacadb/r12_kocacadb_report_ALL.json (극장DB 2013-018)",
+  "refs/kocacadb/r12_kocacadb_diagram-hwarang.pdf",
+  "refs/kocacadb/*.dwg (못 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 420석 (spec seats_total=420)",
+  "라인셋 12개 (배튼 높이 [가정] 9.31m)",
+  "[가정] 조명봉 1 높이 없음 → 9.31m",
+  "[가정] 조명봉 2 높이 없음 → 9.31m",
+  "[가정] 조명봉 3 높이 없음 → 9.31m",
+  "[가정] 조명봉 4 높이 없음 → 9.31m",
+  "[가정] 하늘막상단조명 높이 없음 → 9.31m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 245"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명 1",
+   "kind": "light",
+   "z": 3.0,
+   "y": 9.0,
+   "x0": -7.3,
+   "x1": 7.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 2",
+   "kind": "light",
+   "z": 9.16,
+   "y": 9.0,
+   "x0": -7.3,
+   "x1": 7.3,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 3",
+   "kind": "light",
+   "z": 10.17,
+   "y": 9.0,
+   "x0": -7.3,
+   "x1": 7.3,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.18,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -1.77,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -4.36,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4",
+   "kind": "light",
+   "z": -5.9,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명",
+   "kind": "light",
+   "z": -6.48,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "현수막봉",
+   "kind": "fly",
+   "z": -0.29,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1",
+   "kind": "fly",
+   "z": -0.6,
+   "y": 9.31,
+   "x0": -11.6,
+   "x1": 11.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -2.34,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -2.88,
+   "y": 9.31,
+   "x0": -11.6,
+   "x1": 11.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -3.35,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -3.91,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -4.87,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3",
+   "kind": "fly",
+   "z": -5.4,
+   "y": 9.31,
+   "x0": -11.6,
+   "x1": 11.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -6.96,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -7.3,
+   "y": 9.31,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 4",
+   "kind": "fly",
+   "z": -7.57,
+   "y": 9.31,
+   "x0": -11.6,
+   "x1": 11.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막",
+   "kind": "fly",
+   "z": -8.125,
+   "y": 9.31,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.21,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 6.21,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano Convex 1kW",
+   "c": 18,
+   "k": ""
+  },
+  {
+   "t": "Fresnel 1kW",
+   "c": 95,
+   "k": "fresnel"
+  },
+  {
+   "t": "Source Four 26°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "Source Four 50°",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "CYC Light 500W",
+   "c": 48,
+   "k": "cyc"
+  },
+  {
+   "t": "Follow Spot Xenon 2kW",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "PAR64",
+   "c": 54,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 18,
+   "k": "par"
+  }
+ ]
+}

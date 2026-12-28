@@ -1,0 +1,312 @@
+{
+ "id": "okcheon_arts",
+ "name": "옥천문화예술회관 공연장 (Okcheon Arts Center)",
+ "glb": "venues/okcheon_arts/okcheon_arts.glb",
+ "region": "충북 옥천군",
+ "kind": "proscenium",
+ "seats_spec": 478,
+ "seats_built": 481,
+ "fixtures_built": 0,
+ "info": "옥천문화예술회관 공연장 (Okcheon Arts Center) — 조사(spec.json) 기반 자동 생성. 좌석 481석. ⚠️ 실측 아님. ⚠️ 2005~2007 설계 도면 판독값. 피트(64석)는 객석 바닥으로 둠, 배튼 높이는 빌더 기본값",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 보유 목록 없음(조명배치도 그림만) → 걸이만, 조명기 0대",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.9,
+ "screen": [
+  0,
+  2.6500000000000004,
+  -6.3
+ ],
+ "dims": {
+  "name": "옥천문화예술회관 공연장 (Okcheon Arts Center)",
+  "stageW": 24.0,
+  "stageD": 12.6,
+  "stageH": 1.05,
+  "apronD": 0.0,
+  "proW": 15.0,
+  "proH": 8.0,
+  "houseW": 24.0,
+  "houseD": 20.4,
+  "ceilH": 10.5,
+  "stageX": [
+   -18.6,
+   16.5
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 20.4,
+ "hang_h": 19.05,
+ "assumed_keys": [],
+ "assumption_count": 7,
+ "sources": [
+  "무대설비 평면도(무대설비_평면도.jpg, YS-03, 2007.02, 4965px)",
+  "무대설비 종단면도(무대설비_종단면도.jpg, YS-02, 2007.04)",
+  "무대설비 횡단면도(횡단면도_jpg.zip 안 JA-03, 2005.09)",
+  "공연장 평면도(공연장_평면도.jpg, AS-102)",
+  "공연장_주단면도.jpg",
+  "rigging_stage_plan.jpg",
+  "조명배치도_stage·seat.jpg",
+  "공식 누리집 https://ocac.oc.go.kr/2012/sub/01/sub03.do"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 24.0 (spec) · 날개 바깥 x -18.6 ~ 16.5 (프로시니엄 15.0 + 날개 11.1/9.0)",
+  "좌석 생성 481석 (spec seats_total=478)",
+  "라인셋 6개 (배튼 높이 [가정] 10.25m)",
+  "[가정] 1.05 Proscenium L/B 높이 없음 → 10.25m",
+  "[가정] 1.11 Suspension L/B 1 높이 없음 → 10.25m",
+  "[가정] 1.11 Suspension L/B 2 높이 없음 → 10.25m",
+  "[가정] 1.11 Suspension L/B 3 높이 없음 → 10.25m",
+  "[가정] 1.12 Upper Horizont L/B 높이 없음 → 10.25m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "1.05 Proscenium L/B",
+   "kind": "light",
+   "z": -1.37,
+   "y": 10.25,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1.11 Suspension L/B 1",
+   "kind": "light",
+   "z": -3.93,
+   "y": 10.25,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1.11 Suspension L/B 2",
+   "kind": "light",
+   "z": -5.62,
+   "y": 10.25,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1.11 Suspension L/B 3",
+   "kind": "light",
+   "z": -7.95,
+   "y": 10.25,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1.12 Upper Horizont L/B",
+   "kind": "light",
+   "z": -9.09,
+   "y": 10.25,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 제1투광실",
+   "kind": "light",
+   "z": 10.8,
+   "y": 12.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 제2투광실",
+   "kind": "light",
+   "z": 17.2,
+   "y": 11.4,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1.04 Contour Curtain",
+   "kind": "fly",
+   "z": -0.55,
+   "y": 10.25,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1.06 Front Screen",
+   "kind": "fly",
+   "z": -2.1,
+   "y": 10.25,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1.09 No.1 Ceiling Sound R/B",
+   "kind": "fly",
+   "z": -3.29,
+   "y": 10.25,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1.08 Draw Curtain",
+   "kind": "fly",
+   "z": -5.02,
+   "y": 10.25,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1.10 No.2 Ceiling Sound R/B",
+   "kind": "fly",
+   "z": -6.85,
+   "y": 10.25,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1.14 Front Sound R/B",
+   "kind": "fly",
+   "z": -8.54,
+   "y": 10.25,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.6,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 11.1,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 9.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

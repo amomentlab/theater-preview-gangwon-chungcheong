@@ -1,0 +1,434 @@
+{
+ "id": "chuncheon_puppet",
+ "name": "춘천인형극장 대극장 (Chuncheon Puppet Theater)",
+ "glb": "venues/chuncheon_puppet/chuncheon_puppet.glb",
+ "region": "강원 춘천시",
+ "kind": "proscenium",
+ "seats_spec": 485,
+ "seats_built": 485,
+ "fixtures_built": 0,
+ "info": "춘천인형극장 대극장 (Chuncheon Puppet Theater) — 조사(spec.json) 기반 자동 생성. 좌석 485석. ⚠️ 실측 아님. ⚠️ 가정 많음: 객석 폭·열별 좌석 수·천장 높이. 자료는 2021.7 한문연 표준(공식 누리집 자료 못 봄)",
+ "light_note": "조명: 보유 149대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.71,
+  -5.9535
+ ],
+ "dims": {
+  "name": "춘천인형극장 대극장 (Chuncheon Puppet Theater)",
+  "stageW": 29.02,
+  "stageD": 11.91,
+  "stageH": 1.11,
+  "apronD": 1.09,
+  "proW": 11.88,
+  "proH": 6.48,
+  "houseW": 22.0,
+  "houseD": 20.9,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 149,
+ "fit_depth": null,
+ "grid_h": 16.95,
+ "hang_h": 13.69,
+ "assumed_keys": [],
+ "assumption_count": 12,
+ "sources": [
+  "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7)",
+  "refs/unzip/kocaca_표준도면_staffseoul/PUPPET-CC-S-A2.pdf (단면 1/100, 74.7px/m@300dpi 판독)",
+  "refs/unzip/kocaca_표준도면_staffseoul/PUPPET-CC-G-A2.pdf (무대 평면 1/100 — 객석 없음)",
+  "refs/unzip/kocaca_표준도면_staffseoul/diagram_Chuncheon-Puppet-202107.pdf",
+  "refs/unzip/kocaca_표준도면_staffseoul/PUPPET-CC.dwg (열지 못함)"
+ ],
+ "build_log": [
+  "좌석 생성 485석 (spec seats_total=485)",
+  "라인셋 21개 (배튼 높이 [가정] 8.79m)",
+  "[가정] 앞무대조명(Apron Light) 높이 없음 → 8.79m",
+  "[가정] 보더라이트 머리막 1 + 2(#1 Border Light + #2 House Border) 높이 없음 → 8.79m",
+  "[가정] 조명봉 1(#1 Light Batten) 높이 없음 → 8.79m",
+  "[가정] 보더라이트 머리막 2 + 3(#2 Border Light + #3 House Border) 높이 없음 → 8.79m",
+  "[가정] 조명봉 2(#2 Light Batten) 높이 없음 → 8.79m",
+  "[가정] 조명봉 3(#3 Light Batten) 높이 없음 → 8.79m",
+  "[가정] 하늘막상단조명 머리막 + 4(Sky CYC. Light + #4 House Border) 높이 없음 → 8.79m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 149"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 0.868,
+   "y": 8.793,
+   "x0": -6.01,
+   "x1": 6.01,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "보더라이트 머리막 1 + 2(#1 Border Light + #2 House Border)",
+   "kind": "light",
+   "z": -1.45,
+   "y": 8.793,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -1.799,
+   "y": 8.793,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "보더라이트 머리막 2 + 3(#2 Border Light + #3 House Border)",
+   "kind": "light",
+   "z": -4.413,
+   "y": 8.793,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -4.793,
+   "y": 8.793,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -7.76,
+   "y": 8.793,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 머리막 + 4(Sky CYC. Light + #4 House Border)",
+   "kind": "light",
+   "z": -10.508,
+   "y": 8.793,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 (Fixed Ceiling Room)",
+   "kind": "light",
+   "z": 9.0,
+   "y": 8.6,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "모양막(Contour Curtain)",
+   "kind": "fly",
+   "z": -0.889,
+   "y": 8.793,
+   "x0": -7.5025,
+   "x1": 7.5025,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -2.34,
+   "y": 8.793,
+   "x0": -9.539,
+   "x1": 9.539,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -2.737,
+   "y": 8.793,
+   "x0": -7.007,
+   "x1": 7.007,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -3.972,
+   "y": 8.793,
+   "x0": -7.0055,
+   "x1": 7.0055,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -5.286,
+   "y": 8.793,
+   "x0": -9.5395,
+   "x1": 9.5395,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -5.565,
+   "y": 8.793,
+   "x0": -7.0135,
+   "x1": 7.0135,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -5.856,
+   "y": 8.793,
+   "x0": -7.009,
+   "x1": 7.009,
+   "assumed": true,
+   "count": null,
+   "load": 800
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -6.621,
+   "y": 8.793,
+   "x0": -7.008,
+   "x1": 7.008,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "끌막 3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -8.19,
+   "y": 8.793,
+   "x0": -9.534,
+   "x1": 9.534,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -9.274,
+   "y": 8.793,
+   "x0": -6.787,
+   "x1": 6.787,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -11.245,
+   "y": 8.793,
+   "x0": -9.2125,
+   "x1": 9.2125,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.245,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 11.081,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7) «무대 좌측 벽 17,023» − 5,942 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.516,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7) «무대 우측 벽 11,458» − 5,942 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel PyongAn 1kW",
+   "c": 5,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel 1kW",
+   "c": 7,
+   "k": "fresnel"
+  },
+  {
+   "t": "Fresnel Rainbow 1kW",
+   "c": 13,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS LED Voga HN-830",
+   "c": 9,
+   "k": "ers"
+  },
+  {
+   "t": "ERS LED EK Profile Spot",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Source Four 15~30°",
+   "c": 11,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 CP61",
+   "c": 12,
+   "k": "par"
+  },
+  {
+   "t": "PAR64 CP62",
+   "c": 17,
+   "k": "par"
+  },
+  {
+   "t": "LED PAR Voga HN-250",
+   "c": 22,
+   "k": "par"
+  },
+  {
+   "t": "CYC PyongAn Horizont 500W",
+   "c": 38,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Terbly GLW3QZ LED Wash",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Follow Xenon 1kW",
+   "c": 1,
+   "k": "follow"
+  }
+ ]
+}

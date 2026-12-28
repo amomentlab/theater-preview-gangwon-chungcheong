@@ -1,0 +1,191 @@
+{
+ "id": "hoengseong_arts_small",
+ "name": "횡성문화예술회관 소공연장 (Hoengseong Culture & Arts Center Small Hall)",
+ "glb": "venues/hoengseong_arts_small/hoengseong_arts_small.glb",
+ "region": "강원 횡성군",
+ "kind": "proscenium",
+ "seats_spec": 80,
+ "seats_built": 80,
+ "fixtures_built": 0,
+ "info": "횡성문화예술회관 소공연장 (Hoengseong Culture & Arts Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 80석. ⚠️ 실측 아님. ⚠️ 글자층이 깨져 있어 치수는 그림의 숫자를 눈으로 읽고 축척으로 쟀다. 무대 깊이가 누리집과 0.9 다르다. 마감 가정",
+ "light_note": "조명: 보유 6대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 목록 자료 없음",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 3.65,
+ "screen": [
+  0,
+  2.0500000000000003,
+  -2.0
+ ],
+ "dims": {
+  "name": "횡성문화예술회관 소공연장 (Hoengseong Culture & Arts Center Small Hall)",
+  "stageW": 9.6,
+  "stageD": 4.0,
+  "stageH": 0.45,
+  "apronD": 0.0,
+  "proW": 9.6,
+  "proH": 2.9,
+  "houseW": 9.6,
+  "houseD": 8.8,
+  "ceilH": 5.4
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#6e6e6e",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 6,
+ "fit_depth": null,
+ "grid_h": 3.8,
+ "hang_h": 4.25,
+ "assumed_keys": [],
+ "assumption_count": 8,
+ "sources": [
+  "누리집 https://hscf.or.kr/bbs/content.php?co_id=sub_06_04",
+  "배관배선도(refs/20.소공연장 무대장치 배관배선도.pdf, 평면, A3 1/60 — 기둥열 Y2–Y3–Y4 6,300 으로 맞춤 46.0pt/m)",
+  "단면도(refs/19.소공연장 무대장치 단면도&LIST.pdf, 같은 축척, 치수 450·2,900·2,020·3,800·1,120·5,600)"
+ ],
+ "build_log": [
+  "좌석 생성 80석 (spec seats_total=80)",
+  "라인셋 1.막 높이 4.55 → 3.95 (그리드 무대+3.80=4.25m(spec stage.grid_height)−0.3)",
+  "라인셋 1개 (배튼 높이 [가정] 4.55m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 6"
+ ],
+ "rig": [
+  {
+   "name": "무대 조명 파이프 1",
+   "kind": "light",
+   "z": -1.4,
+   "y": 4.25,
+   "x0": -4.2,
+   "x1": 4.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 조명 파이프 2",
+   "kind": "light",
+   "z": -2.9,
+   "y": 4.25,
+   "x0": -4.2,
+   "x1": 4.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1. 막",
+   "kind": "fly",
+   "z": -1.0,
+   "y": 3.95,
+   "x0": -4.8,
+   "x1": 4.8,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 4.55,
+   "clamp_by": "그리드 무대+3.80=4.25m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -4.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Ceiling Down Light (단면도 LIST)",
+   "c": 6,
+   "k": ""
+  }
+ ]
+}

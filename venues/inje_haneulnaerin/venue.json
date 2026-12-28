@@ -1,0 +1,853 @@
+{
+ "id": "inje_haneulnaerin",
+ "name": "하늘내린센터 대공연장 (Haneulnaerin Center Main Hall)",
+ "glb": "venues/inje_haneulnaerin/inje_haneulnaerin.glb",
+ "region": "강원 인제군",
+ "kind": "proscenium",
+ "seats_spec": 663,
+ "seats_built": 663,
+ "fixtures_built": 0,
+ "info": "하늘내린센터 대공연장 (Haneulnaerin Center Main Hall) — 조사(spec.json) 기반 자동 생성. 좌석 663석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 3열 이후·2층 석수와 구역은 공식 층별 수에 맞춘 가정이다. 객석 뒤쪽 폭은 벽 기울기 연장 가정. 천장은 곡면이지만 빌더는 평천장. 마감색 가정",
+ "light_note": "조명: 보유 202대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 천장투광실 1·2 에 Robert Juliet 710SX 각 16대 고정(ktti p15). 나머지 걸이별 배분 자료 없음. 측면투광실·갤러리 월박스는 x 방향 걸이가 아니어서 뺌",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.9,
+ "screen": [
+  0,
+  2.59,
+  -8.25
+ ],
+ "dims": {
+  "name": "하늘내린센터 대공연장 (Haneulnaerin Center Main Hall)",
+  "stageW": 19.06,
+  "stageD": 16.5,
+  "stageH": 0.99,
+  "apronD": 1.48,
+  "proW": 11.83,
+  "proH": 8.43,
+  "houseW": 27.8,
+  "houseD": 27.5,
+  "ceilH": 13.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a7a68",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f61",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 202,
+ "fit_depth": 14.9,
+ "grid_h": 21.84,
+ "hang_h": 20.8,
+ "assumed_keys": [],
+ "assumption_count": 11,
+ "sources": [
+  "ktti(refs/극장기술정보_하늘내린센터-대공연장.pdf, 도면 2025.01)",
+  "평면도(refs/HANEULNAERIN-M-G.pdf)",
+  "단면도(refs/HANEULNAERIN-M-S.pdf)",
+  "계통도(refs/diagram)"
+ ],
+ "build_log": [
+  "피트 13.5×3.95 아래 3.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 663석 (spec seats_total=663)",
+  "라인셋 43개 (배튼 높이 [가정] 10.62m)",
+  "[가정] 조명봉 1 높이 없음 → 10.62m",
+  "[가정] 장치봉 5 (조명봉) 높이 없음 → 10.62m",
+  "[가정] 장치봉 11 (조명봉) 높이 없음 → 10.62m",
+  "[가정] 조명봉 2 높이 없음 → 10.62m",
+  "[가정] 장치봉 21 (조명봉) 높이 없음 → 10.62m",
+  "[가정] 장치봉 27 (조명봉) 높이 없음 → 10.62m",
+  "[가정] 조명봉 3 높이 없음 → 10.62m",
+  "[가정] 장치봉 36 (조명봉) 높이 없음 → 10.62m",
+  "[가정] 하늘막상단조명 (장치봉 39) 높이 없음 → 10.62m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 202"
+ ],
+ "rig": [
+  {
+   "name": "천장투광실 1 (#1 Ceiling Room)",
+   "kind": "light",
+   "z": 14.0,
+   "y": 14.2,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 2 (#2 Ceiling Room)",
+   "kind": "light",
+   "z": 20.0,
+   "y": 14.6,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 2 (#2 Apron Light)",
+   "kind": "light",
+   "z": 2.006,
+   "y": 10.9,
+   "x0": -5.86,
+   "x1": 5.86,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 1 (#1 Apron Light)",
+   "kind": "light",
+   "z": 1.204,
+   "y": 10.9,
+   "x0": -5.86,
+   "x1": 5.86,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.6,
+   "y": 10.623,
+   "x0": -7.03,
+   "x1": 7.03,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 5 (조명봉)",
+   "kind": "light",
+   "z": -3.958,
+   "y": 10.623,
+   "x0": -7.3,
+   "x1": 7.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 11 (조명봉)",
+   "kind": "light",
+   "z": -5.339,
+   "y": 10.623,
+   "x0": -7.19,
+   "x1": 7.19,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -7.241,
+   "y": 10.623,
+   "x0": -6.91,
+   "x1": 6.91,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 21 (조명봉)",
+   "kind": "light",
+   "z": -8.886,
+   "y": 10.623,
+   "x0": -7.12,
+   "x1": 7.12,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 27 (조명봉)",
+   "kind": "light",
+   "z": -10.256,
+   "y": 10.623,
+   "x0": -7.19,
+   "x1": 7.19,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -11.444,
+   "y": 10.623,
+   "x0": -6.91,
+   "x1": 6.91,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 36 (조명봉)",
+   "kind": "light",
+   "z": -13.093,
+   "y": 10.623,
+   "x0": -7.08,
+   "x1": 7.08,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 (장치봉 39)",
+   "kind": "light",
+   "z": -13.776,
+   "y": 10.623,
+   "x0": -7.07,
+   "x1": 7.07,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1. 방화막",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 10.623,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "2. 현수막봉",
+   "kind": "fly",
+   "z": -0.61,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "3. 프로시니엄 배튼 1 (흑막)",
+   "kind": "fly",
+   "z": -0.969,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "4. 프로시니엄 배튼 2",
+   "kind": "fly",
+   "z": -1.22,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "6. 프로시니엄 배튼 3",
+   "kind": "fly",
+   "z": -1.927,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "7. 장치봉 1",
+   "kind": "fly",
+   "z": -3.046,
+   "y": 10.623,
+   "x0": -7.07,
+   "x1": 7.07,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "8. 장치봉 2",
+   "kind": "fly",
+   "z": -3.201,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "9. 장치봉 3",
+   "kind": "fly",
+   "z": -3.503,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "10. 장치봉 4",
+   "kind": "fly",
+   "z": -3.745,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "12. 장치봉 6",
+   "kind": "fly",
+   "z": -4.204,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "13. 장치봉 7",
+   "kind": "fly",
+   "z": -4.414,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "14. 장치봉 8",
+   "kind": "fly",
+   "z": -4.649,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "15. 장치봉 9",
+   "kind": "fly",
+   "z": -4.896,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "16. 장치봉 10",
+   "kind": "fly",
+   "z": -5.12,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "18. 장치봉 12",
+   "kind": "fly",
+   "z": -5.826,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "19. 장치봉 13",
+   "kind": "fly",
+   "z": -6.053,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "20. 장치봉 14",
+   "kind": "fly",
+   "z": -6.29,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "21. 장치봉 15",
+   "kind": "fly",
+   "z": -6.51,
+   "y": 10.623,
+   "x0": -7.045,
+   "x1": 7.045,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "22. 장치봉 16",
+   "kind": "fly",
+   "z": -6.775,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "24. 장치봉 17",
+   "kind": "fly",
+   "z": -7.645,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "25. 장치봉 18",
+   "kind": "fly",
+   "z": -7.941,
+   "y": 10.623,
+   "x0": -7.07,
+   "x1": 7.07,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "26. 장치봉 19",
+   "kind": "fly",
+   "z": -8.18,
+   "y": 10.623,
+   "x0": -7.06,
+   "x1": 7.06,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "27. 장치봉 20",
+   "kind": "fly",
+   "z": -8.637,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "29. 장치봉 22",
+   "kind": "fly",
+   "z": -9.102,
+   "y": 10.623,
+   "x0": -7.07,
+   "x1": 7.07,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "30. 장치봉 23",
+   "kind": "fly",
+   "z": -9.344,
+   "y": 10.623,
+   "x0": -7.07,
+   "x1": 7.07,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "31. 장치봉 24",
+   "kind": "fly",
+   "z": -9.564,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "32. 장치봉 25",
+   "kind": "fly",
+   "z": -9.797,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "33. 장치봉 26",
+   "kind": "fly",
+   "z": -10.02,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "35. 장치봉 28",
+   "kind": "fly",
+   "z": -10.493,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "36. 장치봉 29",
+   "kind": "fly",
+   "z": -10.734,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "37. 장치봉 30",
+   "kind": "fly",
+   "z": -10.942,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "39. 장치봉 31",
+   "kind": "fly",
+   "z": -11.925,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "40. 장치봉 32",
+   "kind": "fly",
+   "z": -12.193,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "41. 장치봉 33",
+   "kind": "fly",
+   "z": -12.383,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "42. 장치봉 34",
+   "kind": "fly",
+   "z": -12.636,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "43. 장치봉 35",
+   "kind": "fly",
+   "z": -12.855,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "45. 장치봉 37",
+   "kind": "fly",
+   "z": -13.318,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "46. 장치봉 38",
+   "kind": "fly",
+   "z": -13.556,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "48. 장치봉 40",
+   "kind": "fly",
+   "z": -14.242,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "49. 장치봉 41",
+   "kind": "fly",
+   "z": -14.476,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "50. 장치봉 42",
+   "kind": "fly",
+   "z": -14.714,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "51. 장치봉 43",
+   "kind": "fly",
+   "z": -14.905,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "52. 장치봉 44",
+   "kind": "fly",
+   "z": -15.164,
+   "y": 10.623,
+   "x0": -7.065,
+   "x1": 7.065,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -14.9,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.78,
+   "src": "9.695 − 5.914 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.45,
+   "src": "9.368 − 5.914 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Marumo FQB-1500WS1-T5 1.5kW",
+   "c": 60,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 19°",
+   "c": 15,
+   "k": "ers"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 26°",
+   "c": 15,
+   "k": "ers"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 36°",
+   "c": 15,
+   "k": "ers"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 50°",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ETC Source Four Zoom 15~30° (천장투광실 1 고정)",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Robert Juliet 710SX 2.5kW 10~25° (천장투광실 2 고정)",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 1kW",
+   "c": 35,
+   "k": "par"
+  },
+  {
+   "t": "PAR46 28V 250W",
+   "c": 16,
+   "k": "par"
+  },
+  {
+   "t": "CYC Light HL 500W 8등",
+   "c": 7,
+   "k": "cyc"
+  },
+  {
+   "t": "Follow Spot Ushio XPS-2009SR/e",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Strobe 1.5kW",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "Dry ice City Theatrical Aquafog 3300",
+   "c": 2,
+   "k": "haze"
+  }
+ ]
+}

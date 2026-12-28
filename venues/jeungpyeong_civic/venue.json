@@ -1,0 +1,442 @@
+{
+ "id": "jeungpyeong_civic",
+ "name": "증평문화회관 공연장",
+ "glb": "venues/jeungpyeong_civic/jeungpyeong_civic.glb",
+ "region": "충북 증평군",
+ "kind": "proscenium",
+ "seats_spec": 492,
+ "seats_built": 492,
+ "fixtures_built": 0,
+ "info": "증평문화회관 공연장 — 조사(spec.json) 기반 자동 생성. 좌석 492석. ⚠️ 실측 아님. ⚠️ 평면에 객석은 앞 2열만 그려져 있어 나머지 열 z 는 간격 연장. 2층 4열 위치 가정. 객석 뒤 폭 가정. 2017 도면 기준 — 신축 복합문화예술회관(2027 예정) 반영 안 됨.",
+ "light_note": "조명: 보유 171대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.9,
+ "screen": [
+  0,
+  2.67,
+  -4.1
+ ],
+ "dims": {
+  "name": "증평문화회관 공연장",
+  "stageW": 26.1,
+  "stageD": 8.2,
+  "stageH": 1.07,
+  "apronD": 4.2,
+  "proW": 15.37,
+  "proH": 7.97,
+  "houseW": 22.0,
+  "houseD": 20.4,
+  "ceilH": 10.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4a3e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 171,
+ "fit_depth": null,
+ "grid_h": 11.6,
+ "hang_h": 12.67,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 6,
+ "sources": [
+  "증평군 시설 누리집 https://jp.go.kr/facility/sub02_01.do · 대관신청 https://jp.go.kr/facility/sub03_03.do",
+  "공유누리 https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BB12Q1755225",
+  "극장DB https://www.kocacadb.or.kr (theaId 2016-013)",
+  "refs/kocacadb/r12_kocacadb_JEUNGPYEONG_ground.pdf (평면 2017.4, 라인셋 거리로 축척 27.93px/m@100dpi 판독)",
+  "refs/kocacadb/r12_kocacadb_JEUNGPYEONG_section.pdf (단면, 같은 축척)",
+  "refs/kocacadb/r12_kocacadb_report_ALL.json (극장DB 2016-013)",
+  "refs/r12_daumcafe_좌석배치도_2018.jpg (열별 좌석번호, R176+S316)",
+  "refs/r12_jp_sub02_01_img01.jpg·r12_eshare_1.png (외관)",
+  "refs/kocacadb/*.dwg (못 읽음)",
+  "refs/kocacadb/r12_kocacadb_diagram-jeungpyeong.pdf"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 492석 (spec seats_total=492)",
+  "라인셋 11개 (배튼 높이 [가정] 10.24m)",
+  "[가정] 조명봉 1 높이 없음 → 10.24m",
+  "[가정] 조명봉 2 높이 없음 → 10.24m",
+  "[가정] 조명봉 3 높이 없음 → 10.24m",
+  "[가정] 조명봉 4 높이 없음 → 10.24m",
+  "[가정] 측면투광실(BOX BOOM) 하수 높이 없음 → 10.93m",
+  "걸이 측면투광실(BOX BOOM) 하수 높이 10.93 → 10.3 (객석 천장 10.50m(spec house.ceiling_height)−0.2)",
+  "[가정] 측면투광실(BOX BOOM) 상수 높이 없음 → 10.93m",
+  "걸이 측면투광실(BOX BOOM) 상수 높이 10.93 → 10.3 (객석 천장 10.50m(spec house.ceiling_height)−0.2)",
+  "[가정] 조명사다리 1 상수 높이 없음 → 10.93m",
+  "[가정] 조명사다리 2 상수 높이 없음 → 10.93m",
+  "[가정] 조명사다리 3 하수 높이 없음 → 10.93m",
+  "[가정] 조명사다리 4 하수 높이 없음 → 10.93m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 171"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 0.93,
+   "y": 8.7,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.226,
+   "y": 10.24,
+   "x0": -7.24,
+   "x1": 7.24,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -2.227,
+   "y": 10.24,
+   "x0": -7.22,
+   "x1": 7.22,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -3.704,
+   "y": 10.24,
+   "x0": -7.22,
+   "x1": 7.22,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4",
+   "kind": "light",
+   "z": -6.232,
+   "y": 10.24,
+   "x0": -7.23,
+   "x1": 7.23,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉 1",
+   "kind": "light",
+   "z": 7.76,
+   "y": 9.0,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉 2",
+   "kind": "light",
+   "z": 14.089,
+   "y": 9.7,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실(BOX BOOM) 하수",
+   "kind": "boom",
+   "z": 9.4,
+   "y": 10.3,
+   "x0": -10.9,
+   "x1": -10.4,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 10.93,
+   "clamp_by": "객석 천장 10.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "측면투광실(BOX BOOM) 상수",
+   "kind": "boom",
+   "z": 9.4,
+   "y": 10.3,
+   "x0": 10.4,
+   "x1": 10.9,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 10.93,
+   "clamp_by": "객석 천장 10.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "조명사다리 1 상수",
+   "kind": "boom",
+   "z": -1.228,
+   "y": 10.93,
+   "x0": 7.6,
+   "x1": 7.9,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 2 상수",
+   "kind": "boom",
+   "z": -4.265,
+   "y": 10.93,
+   "x0": 7.6,
+   "x1": 7.9,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 3 하수",
+   "kind": "boom",
+   "z": -1.413,
+   "y": 10.93,
+   "x0": -7.9,
+   "x1": -7.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 4 하수",
+   "kind": "boom",
+   "z": -4.267,
+   "y": 10.93,
+   "x0": -7.9,
+   "x1": -7.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "현수막봉",
+   "kind": "fly",
+   "z": -0.273,
+   "y": 10.24,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "모양막 2",
+   "kind": "fly",
+   "z": -0.459,
+   "y": 10.24,
+   "x0": -8.28,
+   "x1": 8.28,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1",
+   "kind": "fly",
+   "z": -2.988,
+   "y": 10.24,
+   "x0": -9.085,
+   "x1": 9.085,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -5.206,
+   "y": 10.24,
+   "x0": -7.235,
+   "x1": 7.235,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -6.653,
+   "y": 10.24,
+   "x0": -7.23,
+   "x1": 7.23,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -6.998,
+   "y": 10.24,
+   "x0": -8.91,
+   "x1": 8.91,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막",
+   "kind": "fly",
+   "z": -7.197,
+   "y": 10.24,
+   "x0": -8.82,
+   "x1": 8.82,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.37,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.37,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano Convex 1kW",
+   "c": 36,
+   "k": ""
+  },
+  {
+   "t": "Fresnel 1kW",
+   "c": 56,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS 575W 19°",
+   "c": 36,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom SS10 12~26°",
+   "c": 15,
+   "k": "ers"
+  },
+  {
+   "t": "Moving Light Varyscan P6",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Follow Spot KSX-2000",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "PAR64",
+   "c": 23,
+   "k": "par"
+  }
+ ]
+}

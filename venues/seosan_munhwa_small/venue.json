@@ -1,0 +1,165 @@
+{
+ "id": "seosan_munhwa_small",
+ "name": "서산시문화회관 소공연장 (Seosan City Cultural Center Small Hall)",
+ "glb": "venues/seosan_munhwa_small/seosan_munhwa_small.glb",
+ "region": "충남 서산시",
+ "kind": "blackbox",
+ "seats_spec": 108,
+ "seats_built": 108,
+ "fixtures_built": 0,
+ "info": "서산시문화회관 소공연장 (Seosan City Cultural Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 108석. ⚠️ 실측 아님. ⚠️ 무대 위 걸이·그리드 높이 가정, 마감색 가정. 단면도 축척 1/80 판독",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 목록 자료 없음(인테리어 도면의 등기구 표는 객석등) — 걸이 위치만",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.7,
+ "screen": [
+  0,
+  1.6,
+  -2.975
+ ],
+ "dims": {
+  "name": "서산시문화회관 소공연장 (Seosan City Cultural Center Small Hall)",
+  "stageW": 9.0,
+  "stageD": 5.95,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 9.0,
+  "proH": 5.8,
+  "houseW": 9.0,
+  "houseD": 11.8,
+  "ceilH": 5.8
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3030",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3030",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3230",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e7445b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 5.3,
+ "hang_h": 5.3,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 13,
+ "sources": [
+  "평면도(변경후)(refs/서산시문화회관 소공연장 인테리어 도면.pdf p4, IN-004, 2017.02, 1/100)",
+  "단면도(변경후)(같은 PDF p8, IN-008, 1/80)",
+  "같은 PDF 나머지 30쪽(상세·전개·전기)"
+ ],
+ "build_log": [
+  "좌석 생성 108석 (spec seats_total=108)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "무대 조명봉 1",
+   "kind": "light",
+   "z": -1.4,
+   "y": 4.4,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 조명봉 2",
+   "kind": "light",
+   "z": -2.15,
+   "y": 4.4,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 조명봉 3",
+   "kind": "light",
+   "z": -2.95,
+   "y": 4.4,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 조명봉 4",
+   "kind": "light",
+   "z": -3.74,
+   "y": 4.4,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -5.95,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

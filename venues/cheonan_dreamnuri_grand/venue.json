@@ -1,0 +1,386 @@
+{
+ "id": "cheonan_dreamnuri_grand",
+ "name": "천안어린이꿈누리터 꿈누리대공연장 (Cheonan Children Dreamnuri Grand Theater)",
+ "glb": "venues/cheonan_dreamnuri_grand/cheonan_dreamnuri_grand.glb",
+ "region": "충남 천안시",
+ "kind": "proscenium",
+ "seats_spec": 296,
+ "seats_built": 293,
+ "fixtures_built": 0,
+ "info": "천안어린이꿈누리터 꿈누리대공연장 (Cheonan Children Dreamnuri Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 293석. ⚠️ 실측 아님. ⚠️ 도면 없음(DWG 못 엶) — 좌석배치도+무대 치수 3개+장비표+사진. 객석 치수·경사·걸이 위치는 가정",
+ "light_note": "조명: 보유 62대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 바튼 5줄(장비리스트 무대기계 표) 위치는 [가정]. 바튼별 조명기 배분 자료 없음 → 보유 목록만",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.0,
+ "screen": [
+  0,
+  2.2,
+  -2.85
+ ],
+ "dims": {
+  "name": "천안어린이꿈누리터 꿈누리대공연장 (Cheonan Children Dreamnuri Grand Theater)",
+  "stageW": 16.0,
+  "stageD": 5.7,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 14.0,
+  "proH": 6.5,
+  "houseW": 18.4,
+  "houseD": 17.4,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#fff8b7",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#fff8b7",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f564b",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#141418",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#14182a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ab6eff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffac4b",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 62,
+ "fit_depth": null,
+ "grid_h": 8.0,
+ "hang_h": 8.1,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 34,
+ "sources": [
+  "좌석배치도(refs/꿈누리대공연장 좌석배치도.png)",
+  "장비리스트(refs/대공연장_장비리스트FE_홈페이지.xlsx: 음향·영상·무대기계·조명)",
+  "사진(refs/big_img1.jpg 객석→무대, big_img2.jpg 무대→객석)",
+  "천안어린이꿈누리터 누리집 https://cachildren.kr/kor/sub06_03_02.do (296석·무대 14,000×5,700×6,500)",
+  "대관 https://cachildren.kr/kor/sub06_03_01.do",
+  "refs/대공연장.dwg — 맥에서 못 엶(안 씀)"
+ ],
+ "build_log": [
+  "좌석 생성 293석 (spec seats_total=296)",
+  "라인셋 13개 (배튼 높이 [가정] 8.3m)",
+  "[가정] APRON LIGHT BATTEN 높이 없음 → 8.3m",
+  "[가정] BORDER LIGHT BATTEN 높이 없음 → 8.3m",
+  "[가정] NO.1 LIGHT BATTEN 높이 없음 → 8.3m",
+  "[가정] NO.2 LIGHT BATTEN 높이 없음 → 8.3m",
+  "[가정] CEILING LIGHT BATTEN 높이 없음 → 8.3m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 62"
+ ],
+ "rig": [
+  {
+   "name": "APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": -0.5,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BORDER LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.7,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 LIGHT BATTEN",
+   "kind": "light",
+   "z": -2.9,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.4,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": -5.3,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "PLACARD BATTEN (L 13,000)",
+   "kind": "fly",
+   "z": -0.2,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 DRAW CURTAIN (16,000W×6,000H)",
+   "kind": "fly",
+   "z": -0.8,
+   "y": 8.3,
+   "x0": -7.7,
+   "x1": 7.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 SET BATTEN",
+   "kind": "fly",
+   "z": -1.1,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 SET BATTEN",
+   "kind": "fly",
+   "z": -1.4,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 SET BATTEN",
+   "kind": "fly",
+   "z": -2.0,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 SET BATTEN",
+   "kind": "fly",
+   "z": -2.3,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 DRAW CURTAIN (18,000W×6,000H)",
+   "kind": "fly",
+   "z": -2.6,
+   "y": 8.3,
+   "x0": -7.7,
+   "x1": 7.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.5 SET BATTEN",
+   "kind": "fly",
+   "z": -3.2,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.6 SET BATTEN",
+   "kind": "fly",
+   "z": -3.5,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "ROLL SCREEN (6,000W×6,000H)",
+   "kind": "fly",
+   "z": -3.8,
+   "y": 8.3,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 DRAW CURTAIN (18,000W×6,000H)",
+   "kind": "fly",
+   "z": -4.1,
+   "y": 8.3,
+   "x0": -7.7,
+   "x1": 7.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.7 SET BATTEN",
+   "kind": "fly",
+   "z": -4.7,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.8 SET BATTEN",
+   "kind": "fly",
+   "z": -5.0,
+   "y": 8.3,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -5.7,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "LED SPOT LIGHT 150W",
+   "c": 22,
+   "k": ""
+  },
+  {
+   "t": "LED BORDER LIGHT RGBW 200W",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "LED PAR LIGHT 180W",
+   "c": 8,
+   "k": "par"
+  },
+  {
+   "t": "LED FLUX LIGHT 180W",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "LED ELLIPSOID LIGHT 200W",
+   "c": 12,
+   "k": ""
+  }
+ ]
+}

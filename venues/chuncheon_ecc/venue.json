@@ -1,0 +1,149 @@
+{
+ "id": "chuncheon_ecc",
+ "name": "춘천교육문화관 공연장 (Chuncheon Education & Culture Center Hall)",
+ "glb": "venues/chuncheon_ecc/chuncheon_ecc.glb",
+ "region": "강원 춘천시",
+ "kind": "proscenium",
+ "seats_spec": 480,
+ "seats_built": 489,
+ "fixtures_built": 0,
+ "info": "춘천교육문화관 공연장 (Chuncheon Education & Culture Center Hall) — 조사(spec.json) 기반 자동 생성. 좌석 489석. ⚠️ 실측 아님. ⚠️ 가정 많음 — 좌석배치도(축척 없음)+사진 4장 판독, 도면·무대 치수 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 자료 없음",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.4,
+ "screen": [
+  0,
+  2.6,
+  -4.5
+ ],
+ "dims": {
+  "name": "춘천교육문화관 공연장 (Chuncheon Education & Culture Center Hall)",
+  "stageW": 12.0,
+  "stageD": 9.0,
+  "stageH": 1.0,
+  "apronD": 0.0,
+  "proW": 9.5,
+  "proH": 6.0,
+  "houseW": 24.0,
+  "houseD": 23.0,
+  "ceilH": 10.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#9a7a5a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#9a7a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#e0e0e0",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 9.0,
+ "hang_h": 9.5,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 11,
+ "sources": [
+  "refs/좌석배치도.pdf (가~바 6구역, 축척 없음 — 좌석 칸 26.2px@330dpi = 0.5m 로 가로 52.4px/m, 열 간격은 좌석 폭과 같게 그려 축척 아님)",
+  "refs/실내사진_*.jpg 4장 (kado·gwnews·참뉴스·강원일보: 앞 구역·가로 난간·뒤 급경사 구역·뒤 가운데 조정석·프로시니엄)",
+  "https://lib.gwe.go.kr/chuncheonecc/menu/4767/content",
+  "refs/사용허가조건.hwp · refs/공연장_운영규정집.hwp (대관 조건)"
+ ],
+ "build_log": [
+  "좌석 생성 489석 (spec seats_total=480)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

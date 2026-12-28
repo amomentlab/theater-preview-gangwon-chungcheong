@@ -1,0 +1,554 @@
+{
+ "id": "samcheok_arts_grand",
+ "name": "삼척문화예술회관 대공연장 (Samcheok Culture & Arts Center Grand Hall)",
+ "glb": "venues/samcheok_arts_grand/samcheok_arts_grand.glb",
+ "region": "강원 삼척시",
+ "kind": "proscenium",
+ "seats_spec": 932,
+ "seats_built": 932,
+ "fixtures_built": 0,
+ "info": "삼척문화예술회관 대공연장 (Samcheok Culture & Arts Center Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 932석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 1층 2열 이후·2층 열 수와 석수는 공식 층별 수에 맞춘 가정이다. 무대 뒷벽은 실제 곡선(빌더는 네모). 피트·회전무대는 «철거 예정»(2020판). 마감색은 가정",
+ "light_note": "조명: 보유 289대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만. 측면투광실(DW105 12·DN205 28)·월박스는 x 방향 걸이가 아니어서 뺌",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.7,
+ "screen": [
+  0,
+  2.59,
+  -6.925
+ ],
+ "dims": {
+  "name": "삼척문화예술회관 대공연장 (Samcheok Culture & Arts Center Grand Hall)",
+  "stageW": 23.61,
+  "stageD": 13.85,
+  "stageH": 0.99,
+  "apronD": 0.64,
+  "proW": 13.94,
+  "proH": 7.87,
+  "houseW": 27.0,
+  "houseD": 20.9,
+  "ceilH": 10.3
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856868",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#8a7a68",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#79533a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 289,
+ "fit_depth": 11.7,
+ "grid_h": 19.29,
+ "hang_h": 16.99,
+ "assumed_keys": [],
+ "assumption_count": 13,
+ "sources": [
+  "ktti(refs/ktti_samcheok-202007.pdf, 2020.07)",
+  "평면도(refs/SCAG-G-A1.pdf)",
+  "단면도(refs/SCAG-S-A1.pdf)",
+  "계통도(refs/diagram-samcheok_grand.pdf)"
+ ],
+ "build_log": [
+  "피트 10.98×3.0 아래 2.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 932석 (spec seats_total=932)",
+  "라인셋 21개 (배튼 높이 [가정] 10.06m)",
+  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 10.06m",
+  "[가정] 조명봉 1 높이 없음 → 10.06m",
+  "[가정] 조명봉 2 높이 없음 → 10.06m",
+  "[가정] 하늘막상단조명 1 높이 없음 → 10.06m",
+  "[가정] 조명봉 3 높이 없음 → 10.06m",
+  "[가정] 조명봉 4 높이 없음 → 10.06m",
+  "[가정] 하늘막상단조명 2 높이 없음 → 10.06m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 289"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명 (Apron Light)",
+   "kind": "light",
+   "z": 1.309,
+   "y": 10.06,
+   "x0": -6.76,
+   "x1": 6.76,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.613,
+   "y": 10.06,
+   "x0": -9.02,
+   "x1": 9.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -4.233,
+   "y": 10.06,
+   "x0": -9.02,
+   "x1": 9.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 1",
+   "kind": "light",
+   "z": -4.913,
+   "y": 10.06,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -7.034,
+   "y": 10.06,
+   "x0": -9.02,
+   "x1": 9.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4",
+   "kind": "light",
+   "z": -8.304,
+   "y": 10.06,
+   "x0": -9.02,
+   "x1": 9.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 2",
+   "kind": "light",
+   "z": -9.763,
+   "y": 10.06,
+   "x0": -6.31,
+   "x1": 6.31,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 (Ceiling Room)",
+   "kind": "light",
+   "z": 11.6,
+   "y": 10.6,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1. 현수막봉",
+   "kind": "fly",
+   "z": -0.044,
+   "y": 10.06,
+   "x0": -7.37,
+   "x1": 7.37,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "2. 모양막(면막)",
+   "kind": "fly",
+   "z": -0.455,
+   "y": 10.06,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "3. 장치봉 1 + 머리막 1",
+   "kind": "fly",
+   "z": -1.16,
+   "y": 10.06,
+   "x0": -7.585,
+   "x1": 7.585,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "5. 끌막 1",
+   "kind": "fly",
+   "z": -2.025,
+   "y": 10.06,
+   "x0": -8.595,
+   "x1": 8.595,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "6. 장치봉 2",
+   "kind": "fly",
+   "z": -2.529,
+   "y": 10.06,
+   "x0": -6.06,
+   "x1": 6.06,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "7. 천장음향반사판 1",
+   "kind": "fly",
+   "z": -3.005,
+   "y": 10.06,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "8. 장치봉 3 + 머리막 2",
+   "kind": "fly",
+   "z": -3.696,
+   "y": 10.06,
+   "x0": -7.015,
+   "x1": 7.015,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "11. 장치봉 4",
+   "kind": "fly",
+   "z": -5.291,
+   "y": 10.06,
+   "x0": -6.065,
+   "x1": 6.065,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "12. 끌막 2",
+   "kind": "fly",
+   "z": -5.582,
+   "y": 10.06,
+   "x0": -10.33,
+   "x1": 10.33,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "13. 영사막",
+   "kind": "fly",
+   "z": -5.868,
+   "y": 10.06,
+   "x0": -7.105,
+   "x1": 7.105,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "14. 천장음향반사판 2",
+   "kind": "fly",
+   "z": -6.455,
+   "y": 10.06,
+   "x0": -6.41,
+   "x1": 6.41,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "16. 장치봉 5 + 머리막 4",
+   "kind": "fly",
+   "z": -7.594,
+   "y": 10.06,
+   "x0": -6.065,
+   "x1": 6.065,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "17. 장치봉 6",
+   "kind": "fly",
+   "z": -7.887,
+   "y": 10.06,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "19. 장치봉 7",
+   "kind": "fly",
+   "z": -8.906,
+   "y": 10.06,
+   "x0": -6.37,
+   "x1": 6.37,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "20. 장치봉 8",
+   "kind": "fly",
+   "z": -9.312,
+   "y": 10.06,
+   "x0": -7.045,
+   "x1": 7.045,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "22. 끌막 3",
+   "kind": "fly",
+   "z": -10.053,
+   "y": 10.06,
+   "x0": -10.33,
+   "x1": 10.33,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "23. 장치봉 9",
+   "kind": "fly",
+   "z": -10.324,
+   "y": 10.06,
+   "x0": -7.175,
+   "x1": 7.175,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "24. 장치봉 10",
+   "kind": "fly",
+   "z": -10.665,
+   "y": 10.06,
+   "x0": -7.025,
+   "x1": 7.025,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "25. 장치봉 11",
+   "kind": "fly",
+   "z": -11.134,
+   "y": 10.06,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "26. 검정 하늘막",
+   "kind": "fly",
+   "z": -11.7,
+   "y": 10.06,
+   "x0": -8.51,
+   "x1": 8.51,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  },
+  {
+   "name": "27. 하늘막",
+   "kind": "fly",
+   "z": -12.113,
+   "y": 10.06,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 250
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.7,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.83,
+   "src": "11.80 − 6.97 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.84,
+   "src": "11.81 − 6.97 [계산]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano-Convex ADB C101 1.2kW",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "Fresnel ADB F101 1.2kW",
+   "c": 80,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 19°",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 26°",
+   "c": 15,
+   "k": "ers"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 36°",
+   "c": 11,
+   "k": "ers"
+  },
+  {
+   "t": "ERS ETC Source Four 750W 50°",
+   "c": 35,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Robert Juliat 710SX 2kW",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ADB DW105 1.2kW (측면투광실)",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ADB DN205 2kW (천장투광실)",
+   "c": 28,
+   "k": "ers"
+  },
+  {
+   "t": "LED PAR Light 200W",
+   "c": 28,
+   "k": "par"
+  },
+  {
+   "t": "CYC Light 300W",
+   "c": 47,
+   "k": "cyc"
+  },
+  {
+   "t": "Follow Spotlight San-Ei XPS-2008SR1",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Follow Spotlight Ushio XPS-2008SR",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Fog High End F-100",
+   "c": 2,
+   "k": "haze"
+  }
+ ]
+}

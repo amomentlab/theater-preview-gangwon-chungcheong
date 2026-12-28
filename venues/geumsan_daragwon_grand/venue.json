@@ -1,0 +1,477 @@
+{
+ "id": "geumsan_daragwon_grand",
+ "name": "금산다락원 생명의집 대공연장 (Geumsan Daragwon Grand Hall)",
+ "glb": "venues/geumsan_daragwon_grand/geumsan_daragwon_grand.glb",
+ "region": "충남 금산군",
+ "kind": "proscenium",
+ "seats_spec": 704,
+ "seats_built": 704,
+ "fixtures_built": 0,
+ "info": "금산다락원 생명의집 대공연장 (Geumsan Daragwon Grand Hall) — 조사(spec.json) 기반 자동 생성. 좌석 704석. ⚠️ 실측 아님. ⚠️ 객석 폭·열별 좌석 수·구역은 좌석배치도가 없어 가정. 마감색 가정",
+ "light_note": "조명: 보유 72대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 걸이별 조명기 배분 자료 없음 → 걸이만",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.9,
+ "screen": [
+  0,
+  2.62,
+  -4.355
+ ],
+ "dims": {
+  "name": "금산다락원 생명의집 대공연장 (Geumsan Daragwon Grand Hall)",
+  "stageW": 24.51,
+  "stageD": 8.71,
+  "stageH": 1.02,
+  "apronD": 2.23,
+  "proW": 15.98,
+  "proH": 6.77,
+  "houseW": 22.8,
+  "houseD": 25.44,
+  "ceilH": 13.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685656",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685656",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#635146",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#cfc6b8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a2c24",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e7445b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 72,
+ "fit_depth": 7.654,
+ "grid_h": 16.87,
+ "hang_h": 16.72,
+ "assumed_keys": [],
+ "assumption_count": 17,
+ "sources": [
+  "KOCACA 극장기술정보(refs/unzip/ktti_geumsandaragwon.pdf, 2020.12)",
+  "단면도(refs/unzip/GEUMSAN-S.pdf, 1/100 2020.12)",
+  "평면도 refs/unzip/GEUMSAN-G.pdf",
+  "공식 누리집 https://www.geumsan.go.kr/daragwon/html/sub02/020201.html"
+ ],
+ "build_log": [
+  "좌석 생성 704석 (spec seats_total=704)",
+  "라인셋 25개 (배튼 높이 [가정] 8.99m)",
+  "[가정] 천장조명봉 높이 없음 → 8.99m",
+  "[가정] 앞무대조명 높이 없음 → 8.99m",
+  "[가정] 조명봉 1 높이 없음 → 8.99m",
+  "[가정] 조명봉 2 높이 없음 → 8.99m",
+  "[가정] 조명봉 3 높이 없음 → 8.99m",
+  "[가정] 하늘막상단조명 높이 없음 → 8.99m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 72"
+ ],
+ "rig": [
+  {
+   "name": "천장조명봉",
+   "kind": "light",
+   "z": 5.627,
+   "y": 8.99,
+   "x0": -8.82,
+   "x1": 8.82,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명",
+   "kind": "light",
+   "z": 1.456,
+   "y": 8.99,
+   "x0": -6.72,
+   "x1": 6.72,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.068,
+   "y": 8.99,
+   "x0": -8.52,
+   "x1": 8.52,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -3.51,
+   "y": 8.99,
+   "x0": -8.52,
+   "x1": 8.52,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -5.612,
+   "y": 8.99,
+   "x0": -8.52,
+   "x1": 8.52,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명",
+   "kind": "light",
+   "z": -7.345,
+   "y": 8.99,
+   "x0": -8.52,
+   "x1": 8.52,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 (Ceiling Room)",
+   "kind": "light",
+   "z": 14.0,
+   "y": 12.6,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -0.362,
+   "y": 8.99,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -0.666,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -1.406,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -1.651,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -1.902,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -2.379,
+   "y": 8.99,
+   "x0": -8.4,
+   "x1": 8.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -3.161,
+   "y": 8.99,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -3.85,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -4.169,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -4.51,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -4.872,
+   "y": 8.99,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -5.197,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -6.074,
+   "y": 8.99,
+   "x0": -7.7,
+   "x1": 7.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9(#9 Set Batten)",
+   "kind": "fly",
+   "z": -6.719,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10(#10 Set Batten)",
+   "kind": "fly",
+   "z": -6.905,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11(#11 Set Batten)",
+   "kind": "fly",
+   "z": -7.164,
+   "y": 8.99,
+   "x0": -8.515,
+   "x1": 8.515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -7.654,
+   "y": 8.99,
+   "x0": -9.355,
+   "x1": 9.355,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 4(#4 Draw Curtain)",
+   "kind": "fly",
+   "z": -8.161,
+   "y": 8.99,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -7.654,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.19,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.34,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ERS Zoom ETC Source Four Zoom 15~30",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light Prolights Stark Bar1000",
+   "c": 10,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light Prolights Stark 1000",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Prolights RA 2000 Profile",
+   "c": 7,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Robe Tarrantula",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Robe ColorSpot 1200 AT",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Robe ColorSpot 2500E AT",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight Ushio XPS-2008SR",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

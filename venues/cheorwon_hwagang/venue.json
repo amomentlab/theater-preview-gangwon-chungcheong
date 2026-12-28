@@ -1,0 +1,174 @@
+{
+ "id": "cheorwon_hwagang",
+ "name": "화강문화센터 공연장 (Cheorwon Hwagang Culture Center Hall)",
+ "glb": "venues/cheorwon_hwagang/cheorwon_hwagang.glb",
+ "region": "강원 철원군",
+ "kind": "proscenium",
+ "seats_spec": 348,
+ "seats_built": 348,
+ "fixtures_built": 0,
+ "info": "화강문화센터 공연장 (Cheorwon Hwagang Culture Center Hall) — 조사(spec.json) 기반 자동 생성. 좌석 348석. ⚠️ 실측 아님. ⚠️ 가정 많음 — 좌석배치도+객석 사진 1장 판독, 도면·무대 치수·무대 사진 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 보유 목록 자료 없음(사진에 무빙·스폿 약 15대)",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.3,
+ "screen": [
+  0,
+  2.5,
+  -4.5
+ ],
+ "dims": {
+  "name": "화강문화센터 공연장 (Cheorwon Hwagang Culture Center Hall)",
+  "stageW": 15.0,
+  "stageD": 9.0,
+  "stageH": 0.9,
+  "apronD": 0.0,
+  "proW": 12.0,
+  "proH": 6.0,
+  "houseW": 15.0,
+  "houseD": 16.0,
+  "ceilH": 9.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#b08850",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#b08850",
+   "seat": false
+  },
+  "벽": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d8c8a8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 8.0,
+ "hang_h": 8.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 16,
+ "sources": [
+  "refs/객석안내_좌석도.jpg (재단 «객석안내» 좌석도: 1층 A~L·2층 M~P, 5|12|5석, 축척 없음)",
+  "refs/실내사진_공연장객석_시설현황_1.jpg (무대에서 객석을 본 사진: 1층 계단 객석·2층 발코니 4열·객석 위 조명봉 2줄)",
+  "https://gcwcf.or.kr/w3_c_7/1 «공연장 582㎡·348석·무대·조명·음향 시설완비»",
+  "https://gcwcf.or.kr/w3_c_2/2 (대관 신청·요금)"
+ ],
+ "build_log": [
+  "좌석 생성 348석 (spec seats_total=348)",
+  "라인셋 0개 (배튼 높이 [가정] 8.1m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "객석 조명봉 1 (사진)",
+   "kind": "light",
+   "z": 1.5,
+   "y": 7.2,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 조명봉 2 (사진)",
+   "kind": "light",
+   "z": 4.0,
+   "y": 7.4,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

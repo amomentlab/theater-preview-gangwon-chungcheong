@@ -1,0 +1,427 @@
+{
+ "id": "gwanjeo_munye",
+ "name": "대전 서구 관저문예회관 공연장 (Daejeon Seogu Gwanjeo Culture & Art Center)",
+ "glb": "venues/gwanjeo_munye/gwanjeo_munye.glb",
+ "region": "대전 서구",
+ "kind": "proscenium",
+ "seats_spec": 254,
+ "seats_built": 254,
+ "fixtures_built": 0,
+ "info": "대전 서구 관저문예회관 공연장 (Daejeon Seogu Gwanjeo Culture & Art Center) — 조사(spec.json) 기반 자동 생성. 좌석 254석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 123대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.31,
+ "screen": [
+  0,
+  2.2,
+  -3.605
+ ],
+ "dims": {
+  "name": "대전 서구 관저문예회관 공연장 (Daejeon Seogu Gwanjeo Culture & Art Center)",
+  "stageW": 14.34,
+  "stageD": 7.21,
+  "stageH": 0.6,
+  "apronD": 1.04,
+  "proW": 14.34,
+  "proH": 5.36,
+  "houseW": 14.0,
+  "houseD": 15.35,
+  "ceilH": 7.3
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a3a3a",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a3a3a",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f63",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 123,
+ "fit_depth": 6.425,
+ "grid_h": 6.31,
+ "hang_h": 6.06,
+ "assumed_keys": [],
+ "assumption_count": 8,
+ "sources": [
+  "refs/kocacadb/report_ALL.json (한문연 극장기술정보DB 2020-005 원자료)",
+  "refs/kocacadb/GWANJEO-T-S.pdf (단면 1/100, 2020.10 — 렌더 110dpi 43.4px/m: 무대 앞선 −1,040~뒷벽 7,210 = 357.8px)",
+  "refs/kocacadb/GWANJEO-T-G.pdf (평면, 1열만 그려짐 — 330dpi 91.8px/m: 앞무대 1,040 = 92px)",
+  "refs/kocacadb/diagram-DaejeonSeoguGwanjeo.pdf (음향 계통도)",
+  "refs/kocacadb/GWANJEO-T.dwg (열지 못함)"
+ ],
+ "build_log": [
+  "좌석 생성 254석 (spec seats_total=254)",
+  "라인셋 모양막 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 조명봉1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 머리막1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 끌막1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 조명봉2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 머리막2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 조명봉3 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 장치봉1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 머리막3 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 끌막2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 조명봉4 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 머리막4 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 하늘막상단조명 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 롤스크린 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 장치봉2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 끌막3 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 하늘막 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
+  "라인셋 20개 (배튼 높이 [가정] 7.16m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 123"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 1.258,
+   "y": 6.6,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉(Ceiling Light Batten)",
+   "kind": "light",
+   "z": 6.425,
+   "y": 6.9,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -0.72,
+   "y": 6.06,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -1.958,
+   "y": 6.06,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -2.98,
+   "y": 6.06,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4(#4 Light Batten)",
+   "kind": "light",
+   "z": -4.281,
+   "y": 6.06,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명(Upper CYC. Light)",
+   "kind": "light",
+   "z": -5.068,
+   "y": 6.06,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "모양막(Contour Curtain)",
+   "kind": "fly",
+   "z": -0.03,
+   "y": 6.61,
+   "x0": -7.16,
+   "x1": 7.16,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "머리막 1(#1 House Border)",
+   "kind": "fly",
+   "z": -1.258,
+   "y": 6.61,
+   "x0": -6.865,
+   "x1": 6.865,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -1.553,
+   "y": 6.61,
+   "x0": -6.615,
+   "x1": 6.615,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "머리막 2(#2 House Border)",
+   "kind": "fly",
+   "z": -2.78,
+   "y": 6.61,
+   "x0": -6.865,
+   "x1": 6.865,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -3.473,
+   "y": 6.61,
+   "x0": -6.005,
+   "x1": 6.005,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "머리막 3(#3 House Border)",
+   "kind": "fly",
+   "z": -3.631,
+   "y": 6.61,
+   "x0": -6.865,
+   "x1": 6.865,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -3.803,
+   "y": 6.61,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "머리막 4(#4 House Border)",
+   "kind": "fly",
+   "z": -4.783,
+   "y": 6.61,
+   "x0": -6.865,
+   "x1": 6.865,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "롤스크린(Roll Screen)",
+   "kind": "fly",
+   "z": -5.43,
+   "y": 6.61,
+   "x0": -3.07,
+   "x1": 3.07,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -5.775,
+   "y": 6.61,
+   "x0": -6.005,
+   "x1": 6.005,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "끌막 3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -6.095,
+   "y": 6.61,
+   "x0": -6.825,
+   "x1": 6.825,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -6.425,
+   "y": 6.61,
+   "x0": -6.48,
+   "x1": 6.48,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.16,
+   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.425,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight 1kW (HankukSystem)",
+   "c": 80,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Profile Spot 750W 26°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light Horizont 300W",
+   "c": 30,
+   "k": "cyc"
+  },
+  {
+   "t": "Strobe CH.RO 1500W",
+   "c": 1,
+   "k": ""
+  }
+ ]
+}

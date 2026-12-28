@@ -1,0 +1,264 @@
+{
+ "id": "cheonan_seonghwan_small",
+ "name": "천안시 성환문화회관 소공연장 (Seonghwan Cultural Center Small Hall)",
+ "glb": "venues/cheonan_seonghwan_small/cheonan_seonghwan_small.glb",
+ "region": "충남 천안시",
+ "kind": "proscenium",
+ "seats_spec": 186,
+ "seats_built": 186,
+ "fixtures_built": 0,
+ "info": "천안시 성환문화회관 소공연장 (Seonghwan Cultural Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 186석. ⚠️ 실측 아님. ⚠️ 열 수·1열 위치 [판독 근사]",
+ "light_note": "조명: 보유 91대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.4,
+ "screen": [
+  0,
+  2.09,
+  -2.4
+ ],
+ "dims": {
+  "name": "천안시 성환문화회관 소공연장 (Seonghwan Cultural Center Small Hall)",
+  "stageW": 10.68,
+  "stageD": 4.8,
+  "stageH": 0.49,
+  "apronD": 0.31,
+  "proW": 8.16,
+  "proH": 3.6,
+  "houseW": 10.4,
+  "houseD": 17.4,
+  "ceilH": 5.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 91,
+ "fit_depth": null,
+ "grid_h": 5.51,
+ "hang_h": 6.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 4,
+ "sources": [
+  "refs/극장기술정보_성환문화회관-소공연장.pdf",
+  "refs/SEOUNGHWAN-S-S.pdf(1/100)",
+  "refs/SEOUNGHWAN-S-G.pdf(1/100)",
+  "refs/diagram-CheonanSeonghwan-Small.pdf(음향 계통도)",
+  "refs/SEOUNGHWAN-S.dwg(열지 않음)"
+ ],
+ "build_log": [
+  "좌석 생성 186석 (spec seats_total=186)",
+  "라인셋 6개 (배튼 높이 [가정] 5.29m)",
+  "[가정] 보더라이트(Border Light) 높이 없음 → 5.29m",
+  "[가정] 하늘막상단조명(Upper CYC. Light) 높이 없음 → 5.29m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 91"
+ ],
+ "rig": [
+  {
+   "name": "보더라이트(Border Light)",
+   "kind": "light",
+   "z": -1.327,
+   "y": 5.295,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명(Upper CYC. Light)",
+   "kind": "light",
+   "z": -3.29,
+   "y": 5.295,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "현수막봉(Placard Batten)",
+   "kind": "fly",
+   "z": -0.799,
+   "y": 5.295,
+   "x0": -4.52,
+   "x1": 4.52,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "조명봉 + 다리막(Light Batten + House Leg)",
+   "kind": "fly",
+   "z": -1.945,
+   "y": 5.295,
+   "x0": -4.52,
+   "x1": 4.52,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "롤스크린(Roll Screen)",
+   "kind": "fly",
+   "z": -3.87,
+   "y": 5.295,
+   "x0": -2.765,
+   "x1": 2.765,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "태극기봉(Flag Batten)",
+   "kind": "fly",
+   "z": -4.09,
+   "y": 5.295,
+   "x0": -3.625,
+   "x1": 3.625,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -4.8,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.134,
+   "src": "refs/극장기술정보_성환문화회관-소공연장.pdf p6 우측(SR) 5214 − 4080",
+   "assumed": false
+  },
+  "R": {
+   "w": 1.39,
+   "src": "refs/극장기술정보_성환문화회관-소공연장.pdf p6 좌측(SL) 5470 − 4080",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "조명봉 + 다리막(Light Batten + House Leg)"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "PC 1kW",
+   "c": 9,
+   "k": ""
+  },
+  {
+   "t": "Fresnel",
+   "c": 12,
+   "k": "fresnel"
+  },
+  {
+   "t": "Colortran 5/50",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "Source Four",
+   "c": 1,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom DN105",
+   "c": 37,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64",
+   "c": 4,
+   "k": "par"
+  },
+  {
+   "t": "Border Light",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "CYC Flood",
+   "c": 9,
+   "k": "cyc"
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "chungnam_arts_hall",
+ "name": "충청남도 문화예술회관 (Chungnam Arts Center)",
+ "glb": "venues/chungnam_arts_hall/chungnam_arts_hall.glb",
+ "region": "충남 예산군",
+ "kind": "proscenium",
+ "seats_spec": 836,
+ "seats_built": 836,
+ "fixtures_built": 0,
+ "info": "충청남도 문화예술회관 (Chungnam Arts Center) — 조사(spec.json) 기반 자동 생성. 좌석 836석. ⚠️ 실측 아님. ⚠️ 좌석배치도 없음 → 열당 좌석 [가정]",
+ "light_note": "조명: 보유 209대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.9,
+ "screen": [
+  0,
+  2.424,
+  -7.6885
+ ],
+ "dims": {
+  "name": "충청남도 문화예술회관 (Chungnam Arts Center)",
+  "stageW": 28.64,
+  "stageD": 15.38,
+  "stageH": 0.82,
+  "apronD": 2.64,
+  "proW": 14.47,
+  "proH": 8.34,
+  "houseW": 26.5,
+  "houseD": 31.2,
+  "ceilH": 15.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 209,
+ "fit_depth": null,
+ "grid_h": 18.41,
+ "hang_h": 17.32,
+ "assumed_keys": [],
+ "assumption_count": 6,
+ "sources": [
+  "refs/충청남도 문화예술회관 무대기술자료(26. 2. 기준).pdf",
+  "refs/충청남도 문화예술회관 무대기술자료 요약본(26. 2. 기준).pdf",
+  "refs/무대도면-단면도2.pdf(1/200)",
+  "refs/무대도면-평면도2.pdf(1/200)",
+  "refs/무대도면-단면도1.pdf",
+  "refs/무대도면-평면도1.pdf",
+  "refs/충청남도 문화예술회관 조명회로 도면.pdf",
+  "refs/CHUNGNAM.dwg(열지 않음)"
+ ],
+ "build_log": [
+  "좌석 생성 836석 (spec seats_total=836)",
+  "라인셋 28개 (배튼 높이 [가정] 10.36m)",
+  "[가정] 앞무대조명(Apron Light) 높이 없음 → 10.36m",
+  "[가정] 머리막 1(#1 Light Batten + #1 House Border) 높이 없음 → 10.36m",
+  "[가정] 머리막 2(#2 Light Batten + #2 House Border) 높이 없음 → 10.36m",
+  "[가정] 머리막 3(#3 Light Batten + #3 House Border) 높이 없음 → 10.36m",
+  "[가정] 하늘막상단조명 + 머리막 4(Sky CYC. Light + #4 House Border) 높이 없음 → 10.36m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 209"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 1.349,
+   "y": 10.361,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "머리막 1(#1 Light Batten + #1 House Border)",
+   "kind": "light",
+   "z": -1.586,
+   "y": 10.361,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "머리막 2(#2 Light Batten + #2 House Border)",
+   "kind": "light",
+   "z": -5.382,
+   "y": 10.361,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "머리막 3(#3 Light Batten + #3 House Border)",
+   "kind": "light",
+   "z": -9.555,
+   "y": 10.361,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 + 머리막 4(Sky CYC. Light + #4 House Border)",
+   "kind": "light",
+   "z": -11.457,
+   "y": 10.361,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FOH (조정실 앞)",
+   "kind": "light",
+   "z": 30.0,
+   "y": 9.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막(Safety Curtain)",
+   "kind": "fly",
+   "z": -0.421,
+   "y": 10.361,
+   "x0": -8.036,
+   "x1": 8.036,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "모양막(Contour Curtain)",
+   "kind": "fly",
+   "z": -0.871,
+   "y": 10.361,
+   "x0": -7.9865,
+   "x1": 7.9865,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -2.074,
+   "y": 10.361,
+   "x0": -7.5075,
+   "x1": 7.5075,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -3.058,
+   "y": 10.361,
+   "x0": -7.49,
+   "x1": 7.49,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -3.475,
+   "y": 10.361,
+   "x0": -7.51,
+   "x1": 7.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -3.976,
+   "y": 10.361,
+   "x0": -7.5075,
+   "x1": 7.5075,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain)",
+   "kind": "fly",
+   "z": -4.413,
+   "y": 10.361,
+   "x0": -9.053,
+   "x1": 9.053,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -4.861,
+   "y": 10.361,
+   "x0": -8.006,
+   "x1": 8.006,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -5.958,
+   "y": 10.361,
+   "x0": -7.5135,
+   "x1": 7.5135,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -6.556,
+   "y": 10.361,
+   "x0": -6.9075,
+   "x1": 6.9075,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -7.067,
+   "y": 10.361,
+   "x0": -7.513,
+   "x1": 7.513,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -7.886,
+   "y": 10.361,
+   "x0": -7.5085,
+   "x1": 7.5085,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -8.334,
+   "y": 10.361,
+   "x0": -7.5085,
+   "x1": 7.5085,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain)",
+   "kind": "fly",
+   "z": -8.862,
+   "y": 10.361,
+   "x0": -9.0515,
+   "x1": 9.0515,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -9.983,
+   "y": 10.361,
+   "x0": -7.5105,
+   "x1": 7.5105,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9(#9 Set Batten)",
+   "kind": "fly",
+   "z": -10.587,
+   "y": 10.361,
+   "x0": -7.507,
+   "x1": 7.507,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10(#10 Set Batten)",
+   "kind": "fly",
+   "z": -10.983,
+   "y": 10.361,
+   "x0": -7.5075,
+   "x1": 7.5075,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11(#11 Set Batten)",
+   "kind": "fly",
+   "z": -11.873,
+   "y": 10.361,
+   "x0": -7.5095,
+   "x1": 7.5095,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 12(#12 Set Batten)",
+   "kind": "fly",
+   "z": -12.268,
+   "y": 10.361,
+   "x0": -7.5115,
+   "x1": 7.5115,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 13(#13 Set Batten)",
+   "kind": "fly",
+   "z": -12.668,
+   "y": 10.361,
+   "x0": -7.507,
+   "x1": 7.507,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3(#3 Draw Curtain)",
+   "kind": "fly",
+   "z": -13.063,
+   "y": 10.361,
+   "x0": -9.023,
+   "x1": 9.023,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -13.477,
+   "y": 10.361,
+   "x0": -8.003,
+   "x1": 8.003,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -15.377,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.98,
+   "src": "refs/충청남도 문화예술회관 무대기술자료(26. 2. 기준).pdf p6 우측(SR) 14217 − 7237",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.188,
+   "src": "refs/충청남도 문화예술회관 무대기술자료(26. 2. 기준).pdf p6 좌측(SL) 14425 − 7237",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ESPRITE",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "V6",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "SPIIDER",
+   "c": 12,
+   "k": "mvw"
+  },
+  {
+   "t": "Fresnel 2kW",
+   "c": 32,
+   "k": "fresnel"
+  },
+  {
+   "t": "LED Fresnel",
+   "c": 24,
+   "k": "fresnel"
+  },
+  {
+   "t": "Upper Horizont 500W",
+   "c": 48,
+   "k": ""
+  },
+  {
+   "t": "Source Four 26°",
+   "c": 48,
+   "k": "ers"
+  },
+  {
+   "t": "LED Zoom 25-50°",
+   "c": 14,
+   "k": ""
+  },
+  {
+   "t": "LED Zoom 15-30°",
+   "c": 22,
+   "k": ""
+  },
+  {
+   "t": "Follow HMI 2.5kW",
+   "c": 1,
+   "k": "follow"
+  }
+ ]
+}

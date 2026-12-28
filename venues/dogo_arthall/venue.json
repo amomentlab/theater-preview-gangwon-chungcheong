@@ -1,0 +1,261 @@
+{
+ "id": "dogo_arthall",
+ "name": "도고아트홀 (Dogo Art Hall)",
+ "glb": "venues/dogo_arthall/dogo_arthall.glb",
+ "region": "충남 아산시",
+ "kind": "proscenium",
+ "seats_spec": 169,
+ "seats_built": 172,
+ "fixtures_built": 40,
+ "info": "도고아트홀 (Dogo Art Hall) — 조사(spec.json) 기반 자동 생성. 좌석 172석. ⚠️ 실측 아님. ⚠️ 도면·실내 사진 없음 — 좌석배치도+장비표 판독. 무대·객석 치수·경사·마감은 가정, 바튼 길이·조명기는 자료",
+ "light_note": "조명: 보유 40대 · 모델에 40대 작도 · 걸이별 대수 = 무대시설.pdf p3 바튼 도면 표(합 40 = 조명기 목록 40과 같음)",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.9,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -3.5
+ ],
+ "dims": {
+  "name": "도고아트홀 (Dogo Art Hall)",
+  "stageW": 12.0,
+  "stageD": 7.0,
+  "stageH": 0.8,
+  "apronD": 0.0,
+  "proW": 10.0,
+  "proH": 5.0,
+  "houseW": 13.6,
+  "houseD": 13.4,
+  "ceilH": 6.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a2685d",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a2685d",
+   "seat": false
+  },
+  "벽": {
+   "set": "fabric_upholstery",
+   "tile": 0.5,
+   "tint": "#8c6e5b",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a3a3e",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 40,
+ "fit_depth": null,
+ "grid_h": 6.0,
+ "hang_h": 6.3,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 28,
+ "sources": [
+  "공연장 무대시설(refs/2. 공연장 무대시설.pdf, 3쪽: 막·무대기계·조명기 목록·바튼 도면)",
+  "좌석배치도(refs/3. 공연장 좌석배치도.png)",
+  "도고아트홀 누리집 https://www.dogoarthall.co.kr/ko/030103/content/facility_information/ (169석)"
+ ],
+ "build_log": [
+  "좌석 생성 172석 (spec seats_total=169)",
+  "라인셋 현수막바튼 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
+  "라인셋 백스크린 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
+  "라인셋 2개 (배튼 높이 [가정] 7.0m)",
+  "[가정] NO.1 조명 바튼(4.1m) 높이 없음 → 7.0m",
+  "걸이 NO.1 조명 바튼(4.1m) 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
+  "[가정] NO.2 조명 바튼(8.1m) 높이 없음 → 7.0m",
+  "걸이 NO.2 조명 바튼(8.1m) 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
+  "[가정] NO.3 조명 바튼(8.1m) 높이 없음 → 7.0m",
+  "걸이 NO.3 조명 바튼(8.1m) 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
+  "조명기 40대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 40"
+ ],
+ "rig": [
+  {
+   "name": "NO.1 조명 바튼(4.1m)",
+   "kind": "light",
+   "z": -0.8,
+   "y": 6.5,
+   "x0": -2.05,
+   "x1": 2.05,
+   "assumed": true,
+   "count": 9,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 7.0,
+   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "NO.2 조명 바튼(8.1m)",
+   "kind": "light",
+   "z": -2.8,
+   "y": 6.5,
+   "x0": -4.05,
+   "x1": 4.05,
+   "assumed": true,
+   "count": 15,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 7.0,
+   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "NO.3 조명 바튼(8.1m)",
+   "kind": "light",
+   "z": -4.8,
+   "y": 6.5,
+   "x0": -4.05,
+   "x1": 4.05,
+   "assumed": true,
+   "count": 16,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 7.0,
+   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "현수막 바튼(전동)",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 6.5,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.0,
+   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "백 스크린(전동, 4.6×6m)",
+   "kind": "fly",
+   "z": -6.6,
+   "y": 6.5,
+   "x0": -3.2,
+   "x1": 3.2,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 7.0,
+   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -7.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "LED PAR LIGHT 200W",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "LED SPOT 200W",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "LED ELLIPSOID LIGHT 200W",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "LED MOVING LIGHT 200W",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "LED SPOT MOVING LIGHT 200W",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "LED FLUX LIGHT 400W",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "LED STROBE LIGHT 200W",
+   "c": 2,
+   "k": ""
+  }
+ ]
+}

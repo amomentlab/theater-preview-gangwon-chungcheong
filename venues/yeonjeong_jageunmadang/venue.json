@@ -1,0 +1,317 @@
+{
+ "id": "yeonjeong_jageunmadang",
+ "name": "대전시립연정국악원 작은마당 (Yeonjeong Gugak Center Small Hall)",
+ "glb": "venues/yeonjeong_jageunmadang/yeonjeong_jageunmadang.glb",
+ "region": "대전 서구",
+ "kind": "proscenium",
+ "seats_spec": 338,
+ "seats_built": 338,
+ "fixtures_built": 0,
+ "info": "대전시립연정국악원 작은마당 (Yeonjeong Gugak Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 338석. ⚠️ 실측 아님. ⚠️ 배튼 z [가정], 프로시니엄 높이 [가정]",
+ "light_note": "조명: 보유 222대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.16,
+ "screen": [
+  0,
+  2.56,
+  -4.5
+ ],
+ "dims": {
+  "name": "대전시립연정국악원 작은마당 (Yeonjeong Gugak Center Small Hall)",
+  "stageW": 16.0,
+  "stageD": 9.0,
+  "stageH": 0.96,
+  "apronD": 0.0,
+  "proW": 16.0,
+  "proH": 9.0,
+  "houseW": 17.9,
+  "houseD": 17.5,
+  "ceilH": 11.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 222,
+ "fit_depth": null,
+ "grid_h": 9.8,
+ "hang_h": 10.76,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 9,
+ "sources": [
+  "refs/작은마당_기술자료 1.pdf",
+  "refs/작은마당 단면도.pdf",
+  "refs/작은마당 평면도.pdf(1/60 2014.11)",
+  "refs/작은마당 회로도.pdf",
+  "refs/작은마당_기술자료 1.hwp(같은 내용)"
+ ],
+ "build_log": [
+  "좌석 생성 338석 (spec seats_total=338)",
+  "라인셋 SetBatten1 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "라인셋 SetBatten2 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "라인셋 SetBatten3 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "라인셋 SetBatten4 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "라인셋 CYCLightBatten 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "라인셋 5개 (배튼 높이 [가정] 11.16m)",
+  "[가정] Light Batten 1 높이 없음 → 11.16m",
+  "걸이 Light Batten 1 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "[가정] Light Batten 2 높이 없음 → 11.16m",
+  "걸이 Light Batten 2 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "[가정] Light Batten 3 높이 없음 → 11.16m",
+  "걸이 Light Batten 3 높이 11.16 → 10.46 (그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 222"
+ ],
+ "rig": [
+  {
+   "name": "Light Batten 1",
+   "kind": "light",
+   "z": -1.0,
+   "y": 10.46,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 11.16,
+   "clamp_by": "그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Light Batten 2",
+   "kind": "light",
+   "z": -3.5,
+   "y": 10.46,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 11.16,
+   "clamp_by": "그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Light Batten 3",
+   "kind": "light",
+   "z": -6.0,
+   "y": 10.46,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 11.16,
+   "clamp_by": "그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Set Batten 1",
+   "kind": "fly",
+   "z": -1.5,
+   "y": 10.46,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 11.16,
+   "clamp_by": "그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Set Batten 3",
+   "kind": "fly",
+   "z": -5.5,
+   "y": 10.46,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 11.16,
+   "clamp_by": "그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "Set Batten 4",
+   "kind": "fly",
+   "z": -7.5,
+   "y": 10.46,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 11.16,
+   "clamp_by": "그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "CYC Light Batten",
+   "kind": "fly",
+   "z": -8.3,
+   "y": 10.46,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 11.16,
+   "clamp_by": "그리드 무대+9.80=10.76m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -9.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "날개 없음 [판독]",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "[판독]",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel 1.2kW",
+   "c": 40,
+   "k": "fresnel"
+  },
+  {
+   "t": "Source Four 19/26/36/50°",
+   "c": 40,
+   "k": "ers"
+  },
+  {
+   "t": "Zoom Source Four",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "711SX2 2kW",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Upper Horizont 500W",
+   "c": 32,
+   "k": ""
+  },
+  {
+   "t": "PAR CP61/62",
+   "c": 60,
+   "k": "par"
+  },
+  {
+   "t": "Follow 1kW",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "LED Par",
+   "c": 8,
+   "k": "par"
+  },
+  {
+   "t": "Sola Theatre",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Halcyon Titanium",
+   "c": 4,
+   "k": "mvp"
+  },
+  {
+   "t": "LED Source Four",
+   "c": 2,
+   "k": "ers"
+  },
+  {
+   "t": "Strobe",
+   "c": 2,
+   "k": ""
+  }
+ ]
+}

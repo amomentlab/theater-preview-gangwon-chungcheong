@@ -1,0 +1,162 @@
+{
+ "id": "djjunggu_ppurihall",
+ "name": "대전중구문화원 뿌리홀 (Daejeon Junggu Cultural Center Ppuri Hall)",
+ "glb": "venues/djjunggu_ppurihall/djjunggu_ppurihall.glb",
+ "region": "대전 중구",
+ "kind": "proscenium",
+ "seats_spec": 132,
+ "seats_built": 132,
+ "fixtures_built": 0,
+ "info": "대전중구문화원 뿌리홀 (Daejeon Junggu Cultural Center Ppuri Hall) — 조사(spec.json) 기반 자동 생성. 좌석 132석. ⚠️ 실측 아님. ⚠️ 가정 많음: 단면 없음 → 천장·조명 높이는 사진 축척 판독",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명기 보유 목록 자료 없음 (사진에 무빙·스폿 약 20대 보임)",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.4,
+ "screen": [
+  0,
+  2.0500000000000003,
+  -3.1
+ ],
+ "dims": {
+  "name": "대전중구문화원 뿌리홀 (Daejeon Junggu Cultural Center Ppuri Hall)",
+  "stageW": 13.3,
+  "stageD": 6.2,
+  "stageH": 0.45,
+  "apronD": 0.0,
+  "proW": 13.3,
+  "proH": 4.55,
+  "houseW": 13.3,
+  "houseD": 10.2,
+  "ceilH": 5.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#edb76c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#edb76c",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ffe1a4",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d8d0c0",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 4.55,
+ "hang_h": 4.6,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 6,
+ "sources": [
+  "refs/공연장_평면도.jpg (1층 강당 확대평면도 1/80, 격자 3,500 = 137px → 39.1px/m)",
+  "refs/공연장_좌석배치도_수정.jpg (가~아열, 휠체어 2)",
+  "refs/공연장_무대.jpg · 공연장_객석.jpg (사진)",
+  "https://djcc.or.kr/공간대관/대관안내/"
+ ],
+ "build_log": [
+  "좌석 생성 132석 (spec seats_total=132)",
+  "라인셋 0개 (배튼 높이 [가정] 6.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "무대 앞 조명 파이프 (사진)",
+   "kind": "light",
+   "z": -0.5,
+   "y": 4.6,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.2,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

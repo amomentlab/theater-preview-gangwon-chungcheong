@@ -1,0 +1,567 @@
+{
+ "id": "cheongju_arts_grand",
+ "name": "청주예술의전당 대공연장 (Cheongju Arts Center Main Hall)",
+ "glb": "venues/cheongju_arts_grand/cheongju_arts_grand.glb",
+ "region": "충북 청주시",
+ "kind": "proscenium",
+ "seats_spec": 1493,
+ "seats_built": 1493,
+ "fixtures_built": 0,
+ "info": "청주예술의전당 대공연장 (Cheongju Arts Center Main Hall) — 조사(spec.json) 기반 자동 생성. 좌석 1493석. ⚠️ 실측 아님. ⚠️ 객석 평면도가 없어 객석 폭·열 간격·발코니 박스 위치는 가정. 무대·플라이는 무대평면도 표 숫자",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 보유 목록 없음 → 걸이만, 조명기 0대. 평면도 표 «TOWER LIGHT 6 이동용»은 이동식이라 뺌",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 15.7,
+ "screen": [
+  0,
+  2.6,
+  -8.5
+ ],
+ "dims": {
+  "name": "청주예술의전당 대공연장 (Cheongju Arts Center Main Hall)",
+  "stageW": 21.3,
+  "stageD": 17.0,
+  "stageH": 1.0,
+  "apronD": 0.0,
+  "proW": 18.0,
+  "proH": 8.0,
+  "houseW": 31.0,
+  "houseD": 36.4,
+  "ceilH": 16.3,
+  "stageX": [
+   -25.8,
+   26.0
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 25.0,
+ "hang_h": 23.9,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 7,
+ "sources": [
+  "대공연장 무대평면도(대공연장평면도(REV3_수정) Model .pdf, 1/100)",
+  "대공연장 무대단면도(대공연장단면도(REV2_수정) Model .pdf, 1/125)",
+  "좌석배치도 1층(대공연장1층.jpg)",
+  "좌석배치도 2층(대공연장2층.jpg)",
+  "공식 누리집 https://www.cheongju.go.kr/ac/contents.do?key=16274"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 21.3 (spec) · 날개 바깥 x -25.8 ~ 26.0 (프로시니엄 18.0 + 날개 16.8/17.0)",
+  "피트 22.1×4.6 아래 0.8m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 1493석 (spec seats_total=1493)",
+  "라인셋 28개 (배튼 높이 [가정] 10.2m)",
+  "[가정] 06 조명봉 1 높이 없음 → 10.2m",
+  "[가정] 15 조명봉 2 높이 없음 → 10.2m",
+  "[가정] 21 조명봉 3 높이 없음 → 10.2m",
+  "[가정] 29 조명봉 4 높이 없음 → 10.2m",
+  "[가정] 34 조명봉 5 높이 없음 → 10.2m",
+  "[가정] 35 조명봉 6 높이 없음 → 10.2m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "06 조명봉 1",
+   "kind": "light",
+   "z": -2.16,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "15 조명봉 2",
+   "kind": "light",
+   "z": -5.35,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "21 조명봉 3",
+   "kind": "light",
+   "z": -7.77,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "29 조명봉 4",
+   "kind": "light",
+   "z": -10.95,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "34 조명봉 5",
+   "kind": "light",
+   "z": -13.56,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "35 조명봉 6",
+   "kind": "light",
+   "z": -14.01,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "41 앞무대조명 1(Apron Light Batten)",
+   "kind": "light",
+   "z": 0.6,
+   "y": 14.0,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "42 앞무대조명 2(Apron Light Batten)",
+   "kind": "light",
+   "z": 5.5,
+   "y": 15.0,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "03 장치봉 1",
+   "kind": "fly",
+   "z": -0.875,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "04 장치봉 2",
+   "kind": "fly",
+   "z": -1.125,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "07 장치봉 3",
+   "kind": "fly",
+   "z": -2.72,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "08 장치봉 4",
+   "kind": "fly",
+   "z": -2.97,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "11 장치봉 5",
+   "kind": "fly",
+   "z": -4.17,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "13 장치봉 6",
+   "kind": "fly",
+   "z": -4.72,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "14 장치봉 7",
+   "kind": "fly",
+   "z": -4.97,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "16 장치봉 8",
+   "kind": "fly",
+   "z": -5.815,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "17 장치봉 9",
+   "kind": "fly",
+   "z": -6.115,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "18 장치봉 10",
+   "kind": "fly",
+   "z": -6.415,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "19 장치봉 11",
+   "kind": "fly",
+   "z": -6.715,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "22 장치봉 12",
+   "kind": "fly",
+   "z": -8.335,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "27 장치봉 13",
+   "kind": "fly",
+   "z": -10.005,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "28 장치봉 14",
+   "kind": "fly",
+   "z": -10.455,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "32 장치봉 15",
+   "kind": "fly",
+   "z": -12.805,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "33 장치봉 16",
+   "kind": "fly",
+   "z": -13.105,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "36 장치봉 17",
+   "kind": "fly",
+   "z": -14.465,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "37 장치봉 18",
+   "kind": "fly",
+   "z": -14.765,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "38 장치봉 19",
+   "kind": "fly",
+   "z": -15.335,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "01 방화막",
+   "kind": "fly",
+   "z": -0.27,
+   "y": 10.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "02 면막",
+   "kind": "fly",
+   "z": -0.6,
+   "y": 10.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "05 끌막 1",
+   "kind": "fly",
+   "z": -1.59,
+   "y": 10.2,
+   "x0": -12.0,
+   "x1": 12.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "12 끌막 2",
+   "kind": "fly",
+   "z": -4.47,
+   "y": 10.2,
+   "x0": -14.5,
+   "x1": 14.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "20 끌막 3",
+   "kind": "fly",
+   "z": -7.2,
+   "y": 10.2,
+   "x0": -14.5,
+   "x1": 14.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "25 끌막 4",
+   "kind": "fly",
+   "z": -9.31,
+   "y": 10.2,
+   "x0": -14.5,
+   "x1": 14.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "26 후사막",
+   "kind": "fly",
+   "z": -9.66,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "39 흑막",
+   "kind": "fly",
+   "z": -15.6,
+   "y": 10.2,
+   "x0": -12.0,
+   "x1": 12.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "40 하늘막",
+   "kind": "fly",
+   "z": -16.1,
+   "y": 10.2,
+   "x0": -12.0,
+   "x1": 12.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -17.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 16.8,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 17.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

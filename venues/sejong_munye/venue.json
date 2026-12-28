@@ -1,0 +1,558 @@
+{
+ "id": "sejong_munye",
+ "name": "세종문화예술회관 공연장 (Sejong Culture & Arts Center)",
+ "glb": "venues/sejong_munye/sejong_munye.glb",
+ "region": "세종",
+ "kind": "proscenium",
+ "seats_spec": 830,
+ "seats_built": 824,
+ "fixtures_built": 0,
+ "info": "세종문화예술회관 공연장 (Sejong Culture & Arts Center) — 조사(spec.json) 기반 자동 생성. 좌석 824석. ⚠️ 실측 아님. ⚠️ 좌석 x 는 엑셀 칸 위치(칸 폭 0.52 가정), 객석 폭 [판독 근사]",
+ "light_note": "조명: 보유 228대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.4,
+ "screen": [
+  0,
+  2.5940000000000003,
+  -8.822
+ ],
+ "dims": {
+  "name": "세종문화예술회관 공연장 (Sejong Culture & Arts Center)",
+  "stageW": 39.81,
+  "stageD": 17.64,
+  "stageH": 0.99,
+  "apronD": 2.26,
+  "proW": 17.78,
+  "proH": 8.04,
+  "houseW": 27.5,
+  "houseD": 24.94,
+  "ceilH": 15.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#685d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 228,
+ "fit_depth": null,
+ "grid_h": 23.21,
+ "hang_h": 22.47,
+ "assumed_keys": [],
+ "assumption_count": 4,
+ "sources": [
+  "refs/1. 극장기술정보_세종문화예술회관-공연장.pdf(2025.1)",
+  "refs/2. 세종문화예술회관 공연장 현황.pdf",
+  "refs/3. 극장 도면.pdf(단면 1/100 2025.2)",
+  "refs/sejong_art_hall_seat.xlsx",
+  "refs/4. 세종문화예술회관 도면.dwg(열지 않음)"
+ ],
+ "build_log": [
+  "좌석 생성 824석 (spec seats_total=830)",
+  "라인셋 32개 (배튼 높이 [가정] 10.23m)",
+  "[가정] 앞무대조명(Apron Light) 높이 없음 → 10.23m",
+  "[가정] 조명봉 1(#1 Light Batten) 높이 없음 → 10.23m",
+  "[가정] 조명봉 2(#2 Light Batten) 높이 없음 → 10.23m",
+  "[가정] 조명봉 3(#3 Light Batten) 높이 없음 → 10.23m",
+  "[가정] 조명봉 4(#4 Light Batten) 높이 없음 → 10.23m",
+  "[가정] 조명봉 5(#5 Light Batten) 높이 없음 → 10.23m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 228"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명(Apron Light)",
+   "kind": "light",
+   "z": 1.132,
+   "y": 10.232,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -1.36,
+   "y": 10.232,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -5.298,
+   "y": 10.232,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -9.075,
+   "y": 10.232,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4(#4 Light Batten)",
+   "kind": "light",
+   "z": -12.67,
+   "y": 10.232,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 5(#5 Light Batten)",
+   "kind": "light",
+   "z": -14.2,
+   "y": 10.232,
+   "x0": -8.8,
+   "x1": 8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막(Safety Curtain)",
+   "kind": "fly",
+   "z": -0.124,
+   "y": 10.232,
+   "x0": -9.55,
+   "x1": 9.55,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -0.385,
+   "y": 10.232,
+   "x0": -10.012,
+   "x1": 10.012,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "면막(House Curtain)",
+   "kind": "fly",
+   "z": -0.873,
+   "y": 10.232,
+   "x0": -10.186,
+   "x1": 10.186,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -1.83,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -2.294,
+   "y": 10.232,
+   "x0": -8.9825,
+   "x1": 8.9825,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -3.06,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -3.482,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -3.772,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "1(#1 Draw Curtain + #1 House Border)",
+   "kind": "fly",
+   "z": -4.581,
+   "y": 10.232,
+   "x0": -13.135,
+   "x1": 13.135,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -6.033,
+   "y": 10.232,
+   "x0": -8.465,
+   "x1": 8.465,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -6.71,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -7.17,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -7.67,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -8.225,
+   "y": 10.232,
+   "x0": -8.9165,
+   "x1": 8.9165,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2(#2 Draw Curtain + #2 House Border)",
+   "kind": "fly",
+   "z": -8.633,
+   "y": 10.232,
+   "x0": -13.135,
+   "x1": 13.135,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판 3(#3 Acoustical Shell-Ceiling)",
+   "kind": "fly",
+   "z": -9.767,
+   "y": 10.232,
+   "x0": -8.025,
+   "x1": 8.025,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9(#9 Set Batten)",
+   "kind": "fly",
+   "z": -10.36,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10(#10 Set Batten)",
+   "kind": "fly",
+   "z": -10.765,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11(#11 Set Batten)",
+   "kind": "fly",
+   "z": -11.17,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후면음향반사판(Acoustical Shell-Back Wall)",
+   "kind": "fly",
+   "z": -11.664,
+   "y": 10.232,
+   "x0": -9.475,
+   "x1": 9.475,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3(#3 Draw Curtain + #3 House Border)",
+   "kind": "fly",
+   "z": -12.34,
+   "y": 10.232,
+   "x0": -13.135,
+   "x1": 13.135,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 12(#12 Set Batten)",
+   "kind": "fly",
+   "z": -13.281,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 13(#13 Set Batten)",
+   "kind": "fly",
+   "z": -13.838,
+   "y": 10.232,
+   "x0": -10.14,
+   "x1": 10.14,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "검정 하늘막(Black Cyclorama)",
+   "kind": "fly",
+   "z": -14.823,
+   "y": 10.232,
+   "x0": -12.52,
+   "x1": 12.52,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -15.4,
+   "y": 10.232,
+   "x0": -12.52,
+   "x1": 12.52,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -17.644,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 8.856,
+   "src": "refs/1. 극장기술정보_세종문화예술회관-공연장.pdf(2025.1) p6 우측(SR) 17745 − 8889",
+   "assumed": false
+  },
+  "R": {
+   "w": 13.181,
+   "src": "refs/1. 극장기술정보_세종문화예술회관-공연장.pdf(2025.1) p6 좌측(SL) 22070 − 8889",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "PC 1kW/2kW (투광실 고정)",
+   "c": 48,
+   "k": ""
+  },
+  {
+   "t": "Fresnel 1kW",
+   "c": 40,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four",
+   "c": 21,
+   "k": "ers"
+  },
+  {
+   "t": "Pacific Zoomspot",
+   "c": 21,
+   "k": ""
+  },
+  {
+   "t": "PAR64",
+   "c": 15,
+   "k": "par"
+  },
+  {
+   "t": "SL Bar 640",
+   "c": 5,
+   "k": ""
+  },
+  {
+   "t": "Horizont 500W",
+   "c": 56,
+   "k": ""
+  },
+  {
+   "t": "ESPRITE",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "LEDBeam 350",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Beam230",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Follow FORTE",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

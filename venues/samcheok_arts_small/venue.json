@@ -1,0 +1,148 @@
+{
+ "id": "samcheok_arts_small",
+ "name": "삼척문화예술회관 소공연장 (Samcheok Arts Center Small Hall)",
+ "glb": "venues/samcheok_arts_small/samcheok_arts_small.glb",
+ "region": "강원 삼척시",
+ "kind": "proscenium",
+ "seats_spec": 237,
+ "seats_built": 234,
+ "fixtures_built": 0,
+ "info": "삼척문화예술회관 소공연장 (Samcheok Arts Center Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 234석. ⚠️ 실측 아님. ⚠️ 가정 많음 — 객석도(xlsx)+무대 사진 4장, 도면 없음, 객석 사진 없음 → 객석 경사·높이·무대 크기 전부 가정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림 · 조명 자료 없음 (사용료표에 «조명» 항목만)",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.4,
+ "screen": [
+  0,
+  2.5,
+  -4.0
+ ],
+ "dims": {
+  "name": "삼척문화예술회관 소공연장 (Samcheok Arts Center Small Hall)",
+  "stageW": 14.0,
+  "stageD": 8.0,
+  "stageH": 0.9,
+  "apronD": 0.0,
+  "proW": 12.0,
+  "proH": 5.5,
+  "houseW": 17.0,
+  "houseD": 13.0,
+  "ceilH": 7.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#edb76c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#edb76c",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c8b090",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d8d0c0",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 7.0,
+ "hang_h": 7.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 15,
+ "sources": [
+  "refs/공연장_객석도.xlsx (소공연장 시트 «237석 · 휠체어석 3석포함», 칸=좌석, 가운데 Q·R 2칸 통로)",
+  "refs/무대사진_*.jpg 4장 (fpn119·강원일보: 무대 위 단체사진, 객석은 안 보임)",
+  "https://www.samcheok.go.kr/specialty/00468/00851.web (객석도) · 00850.web (사용료)"
+ ],
+ "build_log": [
+  "좌석 생성 234석 (spec seats_total=237)",
+  "라인셋 0개 (배튼 높이 [가정] 7.6m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}
