@@ -107,8 +107,10 @@
  "fit_depth": 10.859,
  "grid_h": 18.62,
  "hang_h": 16.06,
- "assumed_keys": [],
- "assumption_count": 33,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 35,
  "sources": [
   "KOCACA 극장기술정보(refs/unzip/tti_seosan-G.pdf, 2017.3)",
   "단면도(refs/unzip/SEOSAN-G_section.pdf, 1/100 2017.4)",
@@ -128,6 +130,7 @@
   "[가정] 조명봉 3 높이 없음 → 9.71m",
   "[가정] 하늘막상단조명 + 머리막 4 높이 없음 → 9.71m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 137"
  ],
  "rig": [
@@ -333,6 +336,17 @@
    "load": null
   },
   {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -2.275,
+   "y": 9.71,
+   "x0": -6.01,
+   "x1": 6.01,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
    "name": "장치봉 1(#1 Set Batten)",
    "kind": "fly",
    "z": -2.657,
@@ -483,12 +497,12 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 2.285,
+   "w": 2.205,
    "src": "spec stage.wing_left",
    "assumed": false
   },
   "R": {
-   "w": 2.205,
+   "w": 2.285,
    "src": "spec stage.wing_right",
    "assumed": false
   },

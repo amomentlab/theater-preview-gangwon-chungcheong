@@ -27,7 +27,11 @@
   "proH": 6.48,
   "houseW": 22.0,
   "houseD": 20.9,
-  "ceilH": 9.0
+  "ceilH": 9.0,
+  "stageX": [
+   -11.46,
+   17.02
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 16.95,
  "hang_h": 13.69,
- "assumed_keys": [],
- "assumption_count": 12,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 14,
  "sources": [
   "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7)",
   "refs/unzip/kocaca_표준도면_staffseoul/PUPPET-CC-S-A2.pdf (단면 1/100, 74.7px/m@300dpi 판독)",
@@ -117,6 +123,7 @@
   "refs/unzip/kocaca_표준도면_staffseoul/PUPPET-CC.dwg (열지 못함)"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -11.46 ~ 17.02 (프로시니엄 11.884 + 하수 5.516 / 상수 11.081)",
   "좌석 생성 485석 (spec seats_total=485)",
   "라인셋 21개 (배튼 높이 [가정] 8.79m)",
   "[가정] 앞무대조명(Apron Light) 높이 없음 → 8.79m",
@@ -127,6 +134,7 @@
   "[가정] 조명봉 3(#3 Light Batten) 높이 없음 → 8.79m",
   "[가정] 하늘막상단조명 머리막 + 4(Sky CYC. Light + #4 House Border) 높이 없음 → 8.79m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 149"
  ],
  "rig": [
@@ -355,13 +363,13 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 11.081,
-   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7) «무대 좌측 벽 17,023» − 5,942 [계산]",
+   "w": 5.516,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7) «무대 우측 벽 11,458» − 5,942 [계산]",
    "assumed": false
   },
   "R": {
-   "w": 5.516,
-   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7) «무대 우측 벽 11,458» − 5,942 [계산]",
+   "w": 11.081,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_chuncheonpuppet-202107.pdf (한문연 극장기술정보 2021.7) «무대 좌측 벽 17,023» − 5,942 [계산]",
    "assumed": false
   },
   "legs": null,

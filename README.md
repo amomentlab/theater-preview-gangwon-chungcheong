@@ -26,7 +26,7 @@
 - **테크니컬 라이더**(더 보기) — 무대에서 자동으로 채운 한국어·영어 라이더. 워드/PDF
 
 ### 단계별로 자세히
-- **1 극장** — 극장 선택 (처음엔 춘천문화예술회관이 열린다 · 목록에 없으면 «치수로 만들기»)
+- **1 극장** — 극장 선택 (처음엔 춘천문화예술회관 공연장이 열린다 · 목록에 없으면 «치수로 만들기»)
    - **이 공연을 다른 극장으로 옮기기** — 사람·세트·막·조명·장면을 통째로 옮기고 안 맞는 것을 알려 준다. «치수 그대로» / «무대에 맞춰»(간격만 줄임). «이 극장을 옮기기 전으로»로 되돌린다
 - **2 무대 ▸ 사람·국악기·세트** 올리기 — 버튼 → 무대 클릭으로 놓고 끌어서 이동, R 돌리기, ⌘D(Ctrl+D) 복제, ⌘Z(Ctrl+Z)·«↶ 되돌리기». 놓은 것을 클릭하면 오른쪽 위 편집 카드
    - 배우: 키(1.0~2.1m)·성별·서기/앉기(책상다리)·옷 색
@@ -55,35 +55,35 @@
 
 ## 극장 (89곳 — 강원 28 · 대전 16 · 세종 2 · 충북 14 · 충남 29)
 좌석 = 모델 좌석(공식 좌석) · 가정 = 공개 자료에 없어 [가정]으로 둔 값의 수 · 조사 노트 `venues/<id>/조사.md`. 공개 도면·기술자료·사진으로 세운 것이라 실제와 다를 수 있다 — 대관 전 극장 기술팀과 확인한다.
-다른 지역: [서울·경기·인천 극장은 여기](https://amomentlab.github.io/theater-preview/)
+다른 지역: [서울·경기·인천](https://amomentlab.github.io/theater-preview/) · [대구·경상·부산·울산](https://amomentlab.github.io/theater-preview-yeongnam/) · [전라·광주](https://amomentlab.github.io/theater-preview-honam/) · [제주](https://amomentlab.github.io/theater-preview-jeju/)
 
 ### 강원 (28곳)
-- 강릉단오제전수교육관 공연장 (Gangneung Danoje Training Center) · 강릉시 — 좌석 459석(공식 459) · 가정 11건 · `gangneung_danoje`
-- 강릉아트센터 사임당홀 (Saimdang Hall) · 강릉시 — 좌석 972석(공식 972) · 가정 16건 · `gangneung_arts`
+- 강릉단오제전수교육관 공연장 (Gangneung Danoje Training Center) · 강릉시 — 좌석 459석(공식 459) · 가정 13건 · `gangneung_danoje`
+- 강릉아트센터 사임당홀 (Saimdang Hall) · 강릉시 — 좌석 972석(공식 972) · 가정 18건 · `gangneung_arts`
 - 강릉아트센터 소공연장 (Small Hall) · 강릉시 — 좌석 385석(공식 385) · 가정 8건 · `gangneung_arts_small`
 - 강원대학교 강릉캠퍼스 해람문화관 · 강릉시 — 좌석 988석(공식 988) · 가정 49건 · `gangneung_gwnu_haeram`
-- 동해문화예술회관 대공연장 (Donghae Culture & Art Center) · 동해시 — 좌석 573석(공식 573) · 가정 21건 · `donghae_arts`
-- 삼척문화예술회관 대공연장 (Samcheok Culture & Arts Center Grand Hall) · 삼척시 — 좌석 932석(공식 932) · 가정 13건 · `samcheok_arts_grand`
+- 동해문화예술회관 대공연장 (Donghae Culture & Art Center) · 동해시 — 좌석 573석(공식 573) · 가정 23건 · `donghae_arts`
+- 삼척문화예술회관 대공연장 (Samcheok Culture & Arts Center Grand Hall) · 삼척시 — 좌석 932석(공식 932) · 가정 15건 · `samcheok_arts_grand`
 - 삼척문화예술회관 소공연장 (Samcheok Arts Center Small Hall) · 삼척시 — 좌석 234석(공식 237) · 가정 15건 · `samcheok_arts_small`
 - 속초문화예술회관 대공연장 · 속초시 — 좌석 580석(공식 579) · 가정 7건 · `sokcho_arts`
 - 영월문화예술회관 공연장 (Yeongwol Arts Center Hall) · 영월군 — 좌석 394석(공식 394) · 가정 46건 · `yeongwol_arts`
 - 원주 백운아트홀 (Baekun Art Hall) · 원주시 — 좌석 962석(공식 962) · 가정 52건 · `wonju_baekun`
 - 원주교육문화관 대강당 (Wonju Education & Culture Center Hall) · 원주시 — 좌석 289석(공식 289) · 가정 9건 · `wonju_ecc`
-- 치악예술관 (Chiak Arts Hall) · 원주시 — 좌석 606석(공식 606) · 가정 8건 · `wonju_chiak`
-- 하늘내린센터 대공연장 (Haneulnaerin Center Main Hall) · 인제군 — 좌석 663석(공식 663) · 가정 11건 · `inje_haneulnaerin`
-- 정선문화예술회관 공연장 (Jeongseon Culture & Arts Center Concert Hall) · 정선군 — 좌석 418석(공식 418) · 가정 12건 · `jeongseon_arts`
+- 치악예술관 (Chiak Arts Hall) · 원주시 — 좌석 606석(공식 606) · 가정 10건 · `wonju_chiak`
+- 하늘내린센터 대공연장 (Haneulnaerin Center Main Hall) · 인제군 — 좌석 663석(공식 663) · 가정 13건 · `inje_haneulnaerin`
+- 정선문화예술회관 공연장 (Jeongseon Culture & Arts Center Concert Hall) · 정선군 — 좌석 418석(공식 418) · 가정 14건 · `jeongseon_arts`
 - 정선아리랑센터 아리랑홀 (Jeongseon Arirang Center Arirang Hall) · 정선군 — 좌석 612석(공식 612) · 가정 11건 · `jeongseon_arirang`
 - 화강문화센터 공연장 (Cheorwon Hwagang Culture Center Hall) · 철원군 — 좌석 348석(공식 348) · 가정 16건 · `cheorwon_hwagang`
 - 강원대학교 백령아트센터 (Baekryeong Art Center) · 춘천시 — 좌석 1600석(공식 1600) · 가정 17건 · `chuncheon_baekryeong`
 - 축제극장 몸짓 (Festival Theater MIME) · 춘천시 — 좌석 124석(공식 124) · 가정 5건 · `chuncheon_mime`
 - 춘천교육문화관 공연장 (Chuncheon Education & Culture Center Hall) · 춘천시 — 좌석 489석(공식 480) · 가정 11건 · `chuncheon_ecc`
-- 춘천문화예술회관 공연장 (Chuncheon Arts Center) · 춘천시 — 좌석 940석(공식 940) · 가정 15건 · `chuncheon_arts`
-- 춘천인형극장 대극장 (Chuncheon Puppet Theater) · 춘천시 — 좌석 485석(공식 485) · 가정 12건 · `chuncheon_puppet`
+- 춘천문화예술회관 공연장 (Chuncheon Arts Center) · 춘천시 — 좌석 940석(공식 940) · 가정 17건 · `chuncheon_arts`
+- 춘천인형극장 대극장 (Chuncheon Puppet Theater) · 춘천시 — 좌석 485석(공식 485) · 가정 14건 · `chuncheon_puppet`
 - 한림대학교 일송아트홀 · 춘천시 — 좌석 768석(공식 780) · 가정 15건 · `chuncheon_hallym_ilsong`
-- 태백문화예술회관 대공연장 (Taebaek Culture & Arts Center Grand Theater) · 태백시 — 좌석 768석(공식 768) · 가정 16건 · `taebaek_arts_grand`
+- 태백문화예술회관 대공연장 (Taebaek Culture & Arts Center Grand Theater) · 태백시 — 좌석 768석(공식 768) · 가정 18건 · `taebaek_arts_grand`
 - 태백문화예술회관 소공연장 (Taebaek Arts Center Small Hall) · 태백시 — 좌석 200석(공식 203) · 가정 13건 · `taebaek_arts_small`
-- 홍천문화예술회관 공연장 (Hongcheon Culture & Arts Center Theater) · 홍천군 — 좌석 494석(공식 497) · 가정 12건 · `hongcheon_arts`
-- 화천문화예술회관 대공연장 (Hwacheon Culture & Arts Center Grand Hall) · 화천군 — 좌석 493석(공식 493) · 가정 15건 · `hwacheon_arts`
+- 홍천문화예술회관 공연장 (Hongcheon Culture & Arts Center Theater) · 홍천군 — 좌석 494석(공식 497) · 가정 14건 · `hongcheon_arts`
+- 화천문화예술회관 대공연장 (Hwacheon Culture & Arts Center Grand Hall) · 화천군 — 좌석 493석(공식 493) · 가정 17건 · `hwacheon_arts`
 - 횡성문화예술회관 대공연장 (Hoengseong Culture & Arts Center Grand Hall) · 횡성군 — 좌석 660석(공식 660) · 가정 26건 · `hoengseong_arts_grand`
 - 횡성문화예술회관 소공연장 (Hoengseong Culture & Arts Center Small Hall) · 횡성군 — 좌석 80석(공식 80) · 가정 8건 · `hoengseong_arts_small`
 
@@ -94,8 +94,8 @@
 - 대전서구문화원 아트홀 (Daejeon Seo-gu Cultural Center Art Hall) · 서구 — 좌석 265석(공식 269) · 가정 28건 · `djseogu_arthall`
 - 대전시립연정국악원 작은마당 (Yeonjeong Gugak Center Small Hall) · 서구 — 좌석 338석(공식 338) · 가정 9건 · `yeonjeong_jageunmadang`
 - 대전시립연정국악원 큰마당 (Yeonjeong Gugak Center Main Hall) · 서구 — 좌석 750석(공식 750) · 가정 8건 · `yeonjeong_keunmadang`
-- 대전예술의전당 아트홀 (Daejeon Arts Center Art Hall) · 서구 — 좌석 1546석(공식 1546) · 가정 6건 · `djac_art`
-- 대전예술의전당 앙상블홀 (Daejeon Arts Center Ensemble Hall) · 서구 — 좌석 643석(공식 643) · 가정 5건 · `djac_ensemble`
+- 대전예술의전당 아트홀 (Daejeon Arts Center Art Hall) · 서구 — 좌석 1546석(공식 1546) · 가정 8건 · `djac_art`
+- 대전예술의전당 앙상블홀 (Daejeon Arts Center Ensemble Hall) · 서구 — 좌석 643석(공식 643) · 가정 7건 · `djac_ensemble`
 - 평송청소년문화센터 어울림홀(소극장) · 서구 — 좌석 313석(공식 317) · 가정 4건 · `pyeongsong_eoullim`
 - 평송청소년문화센터 평송홀(대극장) · 서구 — 좌석 792석(공식 799) · 가정 7건 · `pyeongsong_hall`
 - 충남대 정심화국제문화회관 백마홀 (CNU Baekma Hall) · 유성구 — 좌석 450석(공식 450) · 가정 11건 · `cnu_baekma_hall`
@@ -106,14 +106,14 @@
 - 대전평생학습관 어울림홀 · 중구 — 좌석 592석(공식 598) · 가정 6건 · `dllc_eoullimhall`
 
 ### 세종 (2곳)
-- 세종문화예술회관 공연장 (Sejong Culture & Arts Center) — 좌석 824석(공식 830) · 가정 4건 · `sejong_munye`
-- 세종예술의전당 (Sejong Art Center) — 좌석 1063석(공식 1063) · 가정 8건 · `sejong_artcenter`
+- 세종문화예술회관 공연장 (Sejong Culture & Arts Center) — 좌석 824석(공식 830) · 가정 6건 · `sejong_munye`
+- 세종예술의전당 (Sejong Art Center) — 좌석 1063석(공식 1063) · 가정 10건 · `sejong_artcenter`
 
 ### 충북 (14곳)
 - 단양군 문화예술회관 공연장 · 단양군 — 좌석 638석(공식 645) · 가정 27건 · `danyang_arts`
 - 옥천문화예술회관 공연장 (Okcheon Arts Center) · 옥천군 — 좌석 481석(공식 478) · 가정 7건 · `okcheon_arts`
 - 음성문화예술회관 대공연장 · 음성군 — 좌석 600석(공식 600) · 가정 18건 · `eumseong_arts`
-- 제천예술의전당 대공연장 (Jecheon Arts Center Main Hall) · 제천시 — 좌석 791석(공식 799) · 가정 4건 · `jecheon_arts_grand`
+- 제천예술의전당 대공연장 (Jecheon Arts Center Main Hall) · 제천시 — 좌석 791석(공식 799) · 가정 6건 · `jecheon_arts_grand`
 - 증평문화회관 공연장 · 증평군 — 좌석 492석(공식 492) · 가정 6건 · `jeungpyeong_civic`
 - 진천 화랑관 공연장(다목적경기장) · 진천군 — 좌석 420석(공식 420) · 가정 2건 · `jincheon_hwarang`
 - 진천예술의전당 진아트홀 · 진천군 — 좌석 493석(공식 499) · 가정 21건 · `jincheon_arts_jinarthall`
@@ -127,25 +127,25 @@
 
 ### 충남 (29곳)
 - 계룡문화예술의전당 대공연장 (Gyeryong Arts Center Grand Hall) · 계룡시 — 좌석 718석(공식 718) · 가정 25건 · `gyeryong_arts_grand`
-- 공주문예회관 대공연장 (Gongju Culture & Arts Center Grand Hall) · 공주시 — 좌석 629석(공식 629) · 가정 6건 · `gongju_munye_grand`
+- 공주문예회관 대공연장 (Gongju Culture & Arts Center Grand Hall) · 공주시 — 좌석 629석(공식 629) · 가정 8건 · `gongju_munye_grand`
 - 공주문예회관 소공연장 (Gongju Culture and Arts Center Small Hall) · 공주시 — 좌석 106석(공식 106) · 가정 12건 · `gongju_munye_small`
-- 금산다락원 생명의집 대공연장 (Geumsan Daragwon Grand Hall) · 금산군 — 좌석 704석(공식 704) · 가정 17건 · `geumsan_daragwon_grand`
-- 논산아트센터 대공연장 (Nonsan Arts Center Grand Hall) · 논산시 — 좌석 560석(공식 560) · 가정 17건 · `nonsan_artcenter_grand`
+- 금산다락원 생명의집 대공연장 (Geumsan Daragwon Grand Hall) · 금산군 — 좌석 704석(공식 704) · 가정 19건 · `geumsan_daragwon_grand`
+- 논산아트센터 대공연장 (Nonsan Arts Center Grand Hall) · 논산시 — 좌석 560석(공식 560) · 가정 19건 · `nonsan_artcenter_grand`
 - 논산아트센터 소공연장 (Nonsan Art Center Small Hall) · 논산시 — 좌석 169석(공식 169) · 가정 13건 · `nonsan_artcenter_small`
 - 당진문예의전당 대공연장 (Dangjin Culture & Art Center Grand Hall) · 당진시 — 좌석 1001석(공식 1001) · 가정 20건 · `dangjin_munye_grand`
 - 당진문예의전당 블랙박스공연장 (Dangjin Culture & Art Center Black Box) · 당진시 — 좌석 125석(공식 125) · 가정 14건 · `dangjin_munye_blackbox`
 - 당진문예의전당 소공연장 (Dangjin Culture & Art Center Small Hall) · 당진시 — 좌석 300석(공식 300) · 가정 37건 · `dangjin_munye_small`
-- 보령문화예술회관 대공연장 (Boryeong Culture & Art Center Grand Hall) · 보령시 — 좌석 715석(공식 715) · 가정 29건 · `boryeong_munye_grand`
-- 보령문화예술회관 소공연장 (Boryeong Arts Center Small Hall) · 보령시 — 좌석 161석(공식 161) · 가정 19건 · `boryeong_munye_small`
-- 서산시문화회관 대공연장 (Seosan City Cultural Center Grand Hall) · 서산시 — 좌석 601석(공식 601) · 가정 33건 · `seosan_munhwa_grand`
+- 보령문화예술회관 대공연장 (Boryeong Culture & Art Center Grand Hall) · 보령시 — 좌석 715석(공식 715) · 가정 31건 · `boryeong_munye_grand`
+- 보령문화예술회관 소공연장 (Boryeong Arts Center Small Hall) · 보령시 — 좌석 161석(공식 161) · 가정 20건 · `boryeong_munye_small`
+- 서산시문화회관 대공연장 (Seosan City Cultural Center Grand Hall) · 서산시 — 좌석 601석(공식 601) · 가정 35건 · `seosan_munhwa_grand`
 - 서산시문화회관 소공연장 (Seosan City Cultural Center Small Hall) · 서산시 — 좌석 108석(공식 108) · 가정 13건 · `seosan_munhwa_small`
-- 도고아트홀 (Dogo Art Hall) · 아산시 — 좌석 172석(공식 169) · 가정 28건 · `dogo_arthall`
+- 도고아트홀 (Dogo Art Hall) · 아산시 — 좌석 172석(공식 169) · 가정 30건 · `dogo_arthall`
 - 아산시 평생학습관 아산아트홀 (Asan Art Hall) · 아산시 — 좌석 509석(공식 509) · 가정 18건 · `asan_lifelong_theater`
 - 아산시청 시민홀 (Asan City Hall Civic Hall) · 아산시 — 좌석 449석(공식 452) · 가정 20건 · `asan_city_civic_hall`
-- 예산군문예회관 공연장 (Yesan-gun Culture & Arts Center) · 예산군 — 좌석 512석(공식 512) · 가정 18건 · `yesan_munye`
-- 충청남도 문화예술회관 (Chungnam Arts Center) · 예산군 — 좌석 836석(공식 836) · 가정 6건 · `chungnam_arts_hall`
-- 천안시 성환문화회관 대공연장 (Seonghwan Cultural Center Grand Hall) · 천안시 — 좌석 654석(공식 654) · 가정 4건 · `cheonan_seonghwan_grand`
-- 천안시 성환문화회관 소공연장 (Seonghwan Cultural Center Small Hall) · 천안시 — 좌석 186석(공식 186) · 가정 4건 · `cheonan_seonghwan_small`
+- 예산군문예회관 공연장 (Yesan-gun Culture & Arts Center) · 예산군 — 좌석 512석(공식 512) · 가정 20건 · `yesan_munye`
+- 충청남도 문화예술회관 (Chungnam Arts Center) · 예산군 — 좌석 836석(공식 836) · 가정 8건 · `chungnam_arts_hall`
+- 천안시 성환문화회관 대공연장 (Seonghwan Cultural Center Grand Hall) · 천안시 — 좌석 654석(공식 654) · 가정 6건 · `cheonan_seonghwan_grand`
+- 천안시 성환문화회관 소공연장 (Seonghwan Cultural Center Small Hall) · 천안시 — 좌석 186석(공식 186) · 가정 6건 · `cheonan_seonghwan_small`
 - 천안어린이꿈누리터 꿈누리대공연장 (Cheonan Children Dreamnuri Grand Theater) · 천안시 — 좌석 293석(공식 296) · 가정 34건 · `cheonan_dreamnuri_grand`
 - 천안어린이꿈누리터 자유소극장 (Cheonan Children Dreamnuri Small Theater) · 천안시 — 좌석 100석(공식 100) · 가정 18건 · `cheonan_dreamnuri_small`
 - 천안예술의전당 대공연장 (Cheonan Arts Center Grand Theater) · 천안시 — 좌석 1642석(공식 1642) · 가정 9건 · `cheonan_arts_grand`
@@ -153,8 +153,8 @@
 - 충남학생교육문화원 대공연장 (Chungnam Student Education Culture Center Grand Hall) · 천안시 — 좌석 936석(공식 934) · 가정 35건 · `chsl_grand`
 - 충남학생교육문화원 소공연장 (Chungnam Student Education Culture Center Small Hall) · 천안시 — 좌석 247석(공식 247) · 가정 28건 · `chsl_small`
 - 청양문화예술회관 대공연장 (Cheongyang Culture & Arts Center Grand Hall) · 청양군 — 좌석 642석(공식 642) · 가정 43건 · `cheongyang_munye_grand`
-- 태안군문화예술회관 대공연장 (Taean-gun Culture & Arts Center Grand Hall) · 태안군 — 좌석 687석(공식 687) · 가정 21건 · `taean_munye`
-- 홍주문화회관 대공연장 (Hongju Culture Center Grand Hall) · 홍성군 — 좌석 621석(공식 621) · 가정 20건 · `hongju_munhwa_grand`
+- 태안군문화예술회관 대공연장 (Taean-gun Culture & Arts Center Grand Hall) · 태안군 — 좌석 687석(공식 687) · 가정 23건 · `taean_munye`
+- 홍주문화회관 대공연장 (Hongju Culture Center Grand Hall) · 홍성군 — 좌석 621석(공식 621) · 가정 22건 · `hongju_munhwa_grand`
 
 
 ## ⚠️ 고지

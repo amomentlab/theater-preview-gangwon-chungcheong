@@ -118,24 +118,7 @@
  ],
  "build_log": [
   "좌석 생성 254석 (spec seats_total=254)",
-  "라인셋 모양막 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 조명봉1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 머리막1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 끌막1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 조명봉2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 머리막2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 조명봉3 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 장치봉1 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 머리막3 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 끌막2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 조명봉4 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 머리막4 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 하늘막상단조명 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 롤스크린 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 장치봉2 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 끌막3 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 하늘막 높이 7.16 → 6.61 (그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3)",
-  "라인셋 20개 (배튼 높이 [가정] 7.16m)",
+  "라인셋 20개 (배튼 높이 [가정] 6.06m)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 123"
  ],
@@ -228,157 +211,133 @@
    "name": "모양막(Contour Curtain)",
    "kind": "fly",
    "z": -0.03,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -7.16,
    "x1": 7.16,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "머리막 1(#1 House Border)",
    "kind": "fly",
    "z": -1.258,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.865,
    "x1": 6.865,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "끌막 1(#1 Draw Curtain)",
    "kind": "fly",
    "z": -1.553,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.615,
    "x1": 6.615,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "머리막 2(#2 House Border)",
    "kind": "fly",
    "z": -2.78,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.865,
    "x1": 6.865,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "장치봉 1(#1 Set Batten)",
    "kind": "fly",
    "z": -3.473,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.005,
    "x1": 6.005,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "머리막 3(#3 House Border)",
    "kind": "fly",
    "z": -3.631,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.865,
    "x1": 6.865,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "끌막 2(#2 Draw Curtain)",
    "kind": "fly",
    "z": -3.803,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.8,
    "x1": 6.8,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "머리막 4(#4 House Border)",
    "kind": "fly",
    "z": -4.783,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.865,
    "x1": 6.865,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "롤스크린(Roll Screen)",
    "kind": "fly",
    "z": -5.43,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -3.07,
    "x1": 3.07,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "장치봉 2(#2 Set Batten)",
    "kind": "fly",
    "z": -5.775,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.005,
    "x1": 6.005,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "끌막 3(#3 Draw Curtain)",
    "kind": "fly",
    "z": -6.095,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.825,
    "x1": 6.825,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "하늘막(Cyclorama)",
    "kind": "fly",
    "z": -6.425,
-   "y": 6.61,
+   "y": 6.06,
    "x0": -6.48,
    "x1": 6.48,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.16,
-   "clamp_by": "그리드 무대+6.31=6.91m(spec stage.grid_height)−0.3"
+   "load": null
   }
  ],
  "wings": {

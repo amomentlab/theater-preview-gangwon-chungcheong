@@ -107,8 +107,10 @@
  "fit_depth": 5.36,
  "grid_h": 5.84,
  "hang_h": 6.17,
- "assumed_keys": [],
- "assumption_count": 12,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 14,
  "sources": [
   "ktti(refs/ktti_jeongseon.pdf)",
   "평면도(refs/JEONGSEON-G-A3.pdf)",
@@ -118,27 +120,28 @@
  "build_log": [
   "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
   "좌석 생성 418석 (spec seats_total=418)",
-  "라인셋 1.현수막봉1 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "라인셋 2.장치봉1 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "라인셋 5.장치봉2 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "라인셋 6.끌막 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "라인셋 10.현수막봉2 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "라인셋 11.가림막 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "라인셋 12.영사막 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "라인셋 7개 (배튼 높이 [가정] 6.55m)",
-  "[가정] 천장조명봉 (Ceiling Light Batten) 높이 없음 → 6.55m",
-  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 6.55m",
-  "[가정] 보더라이트 1 높이 없음 → 6.55m",
-  "걸이 보더라이트 1 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "[가정] 조명봉 1 높이 없음 → 6.55m",
-  "걸이 조명봉 1 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "[가정] 보더라이트 2 높이 없음 → 6.55m",
-  "걸이 보더라이트 2 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "[가정] 조명봉 2 높이 없음 → 6.55m",
-  "걸이 조명봉 2 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
-  "[가정] 하늘막상단조명 높이 없음 → 6.55m",
-  "걸이 하늘막상단조명 높이 6.55 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 1.현수막봉1 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 2.장치봉1 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 5.장치봉2 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 6.끌막 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 10.현수막봉2 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 11.가림막 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 12.영사막 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "라인셋 7개 (배튼 높이 [가정] 6.17m)",
+  "[가정] 천장조명봉 (Ceiling Light Batten) 높이 없음 → 6.17m",
+  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 6.17m",
+  "[가정] 보더라이트 1 높이 없음 → 6.17m",
+  "걸이 보더라이트 1 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "[가정] 조명봉 1 높이 없음 → 6.17m",
+  "걸이 조명봉 1 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "[가정] 보더라이트 2 높이 없음 → 6.17m",
+  "걸이 보더라이트 2 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "[가정] 조명봉 2 높이 없음 → 6.17m",
+  "걸이 조명봉 2 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
+  "[가정] 하늘막상단조명 높이 없음 → 6.17m",
+  "걸이 하늘막상단조명 높이 6.17 → 6.153 (그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3)",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 143"
  ],
  "rig": [
@@ -146,7 +149,7 @@
    "name": "천장조명봉 (Ceiling Light Batten)",
    "kind": "light",
    "z": 3.584,
-   "y": 6.548,
+   "y": 6.172,
    "x0": -6.13,
    "x1": 6.13,
    "assumed": true,
@@ -158,7 +161,7 @@
    "name": "앞무대조명 (Apron Light)",
    "kind": "light",
    "z": 0.91,
-   "y": 6.548,
+   "y": 6.172,
    "x0": -5.51,
    "x1": 5.51,
    "assumed": true,
@@ -177,7 +180,7 @@
    "count": null,
    "y_range": null,
    "count_assumed": false,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -191,7 +194,7 @@
    "count": null,
    "y_range": null,
    "count_assumed": false,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -205,7 +208,7 @@
    "count": null,
    "y_range": null,
    "count_assumed": false,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -219,7 +222,7 @@
    "count": null,
    "y_range": null,
    "count_assumed": false,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -233,7 +236,7 @@
    "count": null,
    "y_range": null,
    "count_assumed": false,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -246,7 +249,7 @@
    "assumed": true,
    "count": null,
    "load": 150,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -259,7 +262,7 @@
    "assumed": true,
    "count": null,
    "load": 150,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -272,7 +275,7 @@
    "assumed": true,
    "count": null,
    "load": 150,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -285,7 +288,7 @@
    "assumed": true,
    "count": null,
    "load": 150,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -298,7 +301,7 @@
    "assumed": true,
    "count": null,
    "load": 150,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -311,7 +314,7 @@
    "assumed": true,
    "count": null,
    "load": 150,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   },
   {
@@ -324,7 +327,7 @@
    "assumed": true,
    "count": null,
    "load": 150,
-   "clamped": 6.548,
+   "clamped": 6.172,
    "clamp_by": "그리드 무대+5.84=6.45m(spec stage.grid_height)−0.3"
   }
  ],

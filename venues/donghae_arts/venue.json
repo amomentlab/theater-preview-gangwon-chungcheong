@@ -29,8 +29,8 @@
   "houseD": 20.3,
   "ceilH": 10.5,
   "stageX": [
-   -18.59,
-   21.28
+   -21.28,
+   18.59
   ]
  },
  "textures": {
@@ -111,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 18.47,
  "hang_h": 16.27,
- "assumed_keys": [],
- "assumption_count": 21,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 23,
  "sources": [
   "refs/unzip/kocaca_표준도면_staffseoul/tti_donghae-g.pdf (한문연 극장기술정보 2013.11)",
   "refs/unzip/kocaca_표준도면_staffseoul/DONGHAE-G (S).pdf (단면 DHG-S-A2 1/100, A2 원척 39.4px/m@100dpi — ktti 무대 앞선 −5,380 과 맞음)",
@@ -121,10 +123,10 @@
   "refs/unzip/kocaca_표준도면_staffseoul/DONGHAE-G.dwg (열지 못함)"
  ],
  "build_log": [
-  "날개 따로 그림: 무대 폭 29.011 (spec) · 날개 바깥 x -18.59 ~ 21.28 (프로시니엄 14.92 + 날개 11.125/13.819)",
+  "날개 따로 그림: 무대 폭 29.011 (spec) · 날개 바깥 x -21.28 ~ 18.59 (프로시니엄 14.92 + 날개 13.819/11.125)",
   "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
   "좌석 생성 573석 (spec seats_total=573)",
-  "라인셋 31개 (배튼 높이 [가정] 8.73m)",
+  "라인셋 29개 (배튼 높이 [가정] 8.73m)",
   "[가정] 앞무대조명(Apron Light) 높이 없음 → 8.73m",
   "[가정] 보더라이트 1(#1 Border Light) + 머리막 1(#1 House Border) 높이 없음 → 8.73m",
   "[가정] 조명봉 1(#1 Light Batten) 높이 없음 → 8.73m",
@@ -137,6 +139,7 @@
   "[가정] 조명타워 3(#3 Light Tower) 높이 없음 → 8.73m",
   "[가정] 조명타워 4(#4 Light Tower 높이 없음 → 8.73m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 330"
  ],
  "rig": [
@@ -362,17 +365,6 @@
    "load": null
   },
   {
-   "name": "측면음향반사판 1·2(좌·우 한 쌍, #1 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -3.0,
-   "y": 8.73,
-   "x0": -2.0,
-   "x1": 2.0,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
    "name": "영사막(Screen) + 가림막(Cover Curtain)",
    "kind": "fly",
    "z": -3.3,
@@ -434,17 +426,6 @@
    "y": 8.73,
    "x0": -5.75,
    "x1": 5.75,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
-   "name": "측면음향반사판 3·4(좌·우 한 쌍, #3 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -6.3,
-   "y": 8.73,
-   "x0": -2.0,
-   "x1": 2.0,
    "assumed": true,
    "count": null,
    "load": null
@@ -512,13 +493,13 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 11.125,
-   "src": "refs/unzip/kocaca_표준도면_staffseoul/tti_donghae-g.pdf (한문연 극장기술정보 2013.11) «무대 좌측 벽 18,585» − 7,460 [계산]",
+   "w": 13.819,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/tti_donghae-g.pdf (한문연 극장기술정보 2013.11) «무대 우측 벽 21,279» − 7,460 [계산]",
    "assumed": false
   },
   "R": {
-   "w": 13.819,
-   "src": "refs/unzip/kocaca_표준도면_staffseoul/tti_donghae-g.pdf (한문연 극장기술정보 2013.11) «무대 우측 벽 21,279» − 7,460 [계산]",
+   "w": 11.125,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/tti_donghae-g.pdf (한문연 극장기술정보 2013.11) «무대 좌측 벽 18,585» − 7,460 [계산]",
    "assumed": false
   },
   "legs": null,

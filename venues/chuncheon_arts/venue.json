@@ -29,8 +29,8 @@
   "houseD": 21.3,
   "ceilH": 17.2,
   "stageX": [
-   -17.5,
-   26.9
+   -26.9,
+   17.5
   ]
  },
  "textures": {
@@ -111,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 21.0,
  "hang_h": 20.78,
- "assumed_keys": [],
- "assumption_count": 15,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 17,
  "sources": [
   "refs/기술정보.pdf (춘천문화예술회관 공연장 기술정보 2026.6, 19쪽)",
   "refs/좌석배치도.pdf (객석 구분표)",
@@ -124,10 +126,10 @@
   "refs/unzip/기술정보_일체/2)무대도면(CAD).dwg (열지 못함)"
  ],
  "build_log": [
-  "날개 따로 그림: 무대 폭 35.0 (spec) · 날개 바깥 x -17.5 ~ 26.9 (프로시니엄 17.95 + 날개 8.525/17.925)",
+  "날개 따로 그림: 무대 폭 35.0 (spec) · 날개 바깥 x -26.9 ~ 17.5 (프로시니엄 17.95 + 날개 17.925/8.525)",
   "피트 18.0×3.76 아래 2.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좌석 생성 940석 (spec seats_total=940)",
-  "라인셋 54개 (배튼 높이 [가정] 10.28m)",
+  "라인셋 51개 (배튼 높이 [가정] 10.28m)",
   "[가정] 앞무대조명 (Apron Light) 높이 없음 → 10.28m",
   "[가정] 조명봉 1 (#1 SUS Light Batten) 높이 없음 → 10.28m",
   "[가정] 조명봉 2 (#2 SUS Light Batten) 높이 없음 → 10.28m",
@@ -135,6 +137,7 @@
   "[가정] 조명봉 4 (#4 SUS Batten) 높이 없음 → 10.28m",
   "[가정] 하늘막 상단 조명봉 (Upper Horizont Light Batten) 높이 없음 → 10.28m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 342"
  ],
  "rig": [
@@ -367,17 +370,6 @@
    "load": null
   },
   {
-   "name": "측면음향반사판 1(#1 Acoustical Shell-Right Side Wall)",
-   "kind": "fly",
-   "z": -4.26,
-   "y": 10.28,
-   "x0": -9.975,
-   "x1": 9.975,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
    "name": "끌막 1(#1 Draw Curtain)",
    "kind": "fly",
    "z": -4.695,
@@ -455,17 +447,6 @@
    "load": 800
   },
   {
-   "name": "측면음향반사판 3·4(좌·우 한 쌍, #3 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -7.36,
-   "y": 10.28,
-   "x0": -9.975,
-   "x1": 9.975,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
    "name": "천장음향반사판 2(#2 Acoustical Shell-Ceiling)",
    "kind": "fly",
    "z": -7.48,
@@ -541,17 +522,6 @@
    "assumed": true,
    "count": null,
    "load": 800
-  },
-  {
-   "name": "측면음향반사판 5·6(좌·우 한 쌍, #5 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -10.4,
-   "y": 10.28,
-   "x0": -9.975,
-   "x1": 9.975,
-   "assumed": true,
-   "count": null,
-   "load": null
   },
   {
    "name": "천장음향반사판 3(#3 Acoustical Shell-Ceiling)",
@@ -737,13 +707,13 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 8.525,
-   "src": "refs/기술정보.pdf (춘천문화예술회관 공연장 기술정보 2026.6, 19쪽) p6 좌측 벽 17,500 − 프로시니엄 반폭 8,975 [계산]",
+   "w": 17.925,
+   "src": "refs/기술정보.pdf (춘천문화예술회관 공연장 기술정보 2026.6, 19쪽) p6 «무대 우측 벽 26,900»(우측 옆무대) − 8,975 [계산]",
    "assumed": false
   },
   "R": {
-   "w": 17.925,
-   "src": "refs/기술정보.pdf (춘천문화예술회관 공연장 기술정보 2026.6, 19쪽) p6 «무대 우측 벽 26,900»(우측 옆무대) − 8,975 [계산]",
+   "w": 8.525,
+   "src": "refs/기술정보.pdf (춘천문화예술회관 공연장 기술정보 2026.6, 19쪽) p6 좌측 벽 17,500 − 프로시니엄 반폭 8,975 [계산]",
    "assumed": false
   },
   "legs": null,

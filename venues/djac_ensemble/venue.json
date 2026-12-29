@@ -27,7 +27,11 @@
   "proH": 8.56,
   "houseW": 24.5,
   "houseD": 21.5,
-  "ceilH": 11.2
+  "ceilH": 11.2,
+  "stageX": [
+   -11.32,
+   25.08
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 21.05,
  "hang_h": 19.54,
- "assumed_keys": [],
- "assumption_count": 5,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 7,
  "sources": [
   "refs/ktti_daejeon-ensemble-202108.pdf(한문연 2021.08)",
   "refs/대전예술의전당 무대기술자료 - 앙상블홀 (update March 31, 2023).pdf",
@@ -118,8 +124,9 @@
   "refs/DAEJEON-E.dwg(열지 않음)"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -11.32 ~ 25.08 (프로시니엄 16.88 + 하수 2.88 / 상수 16.64)",
   "좌석 생성 643석 (spec seats_total=643)",
-  "라인셋 55개 (배튼 높이 [가정] 10.31m)",
+  "라인셋 53개 (배튼 높이 [가정] 10.31m)",
   "[가정] 앞무대조명 3(#3 Apron Light) 높이 없음 → 10.31m",
   "[가정] 앞무대조명 2(#2 Apron Light) 높이 없음 → 10.31m",
   "[가정] 앞무대조명 1(#1 Apron Light) 높이 없음 → 10.31m",
@@ -129,6 +136,7 @@
   "[가정] 조명봉 3(#3 Light Batten) 높이 없음 → 10.31m",
   "[가정] 하늘막상단조명(Sky CYC. Light) 높이 없음 → 10.31m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 1136"
  ],
  "rig": [
@@ -328,17 +336,6 @@
    "load": null
   },
   {
-   "name": "측면음향반사판 1·2(좌·우 한 쌍, #1 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -3.712,
-   "y": 10.31,
-   "x0": -2.95,
-   "x1": 2.95,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
    "name": "끌막 1(#1 Draw Curtain)",
    "kind": "fly",
    "z": -4.099,
@@ -521,17 +518,6 @@
    "y": 10.31,
    "x0": -6.915,
    "x1": 6.915,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
-   "name": "측면음향반사판 3·4(좌·우 한 쌍, #3 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -9.652,
-   "y": 10.31,
-   "x0": -2.965,
-   "x1": 2.965,
    "assumed": true,
    "count": null,
    "load": null

@@ -107,8 +107,10 @@
  "fit_depth": 7.81,
  "grid_h": 16.09,
  "hang_h": 15.48,
- "assumed_keys": [],
- "assumption_count": 20,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 22,
  "sources": [
   "KOCACA 극장기술정보(refs/unzip/tti_hongju-g.pdf, 2015.10)",
   "단면도(refs/unzip/HONGJU-G-Section.pdf)",
@@ -125,6 +127,7 @@
   "[가정] 조명봉 4 높이 없음 → 8.08m",
   "[가정] 하늘막상단조명 높이 없음 → 8.08m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 255"
  ],
  "rig": [
@@ -388,12 +391,12 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 8.22,
+   "w": 8.15,
    "src": "spec stage.wing_left",
    "assumed": false
   },
   "R": {
-   "w": 8.15,
+   "w": 8.22,
    "src": "spec stage.wing_right",
    "assumed": false
   },

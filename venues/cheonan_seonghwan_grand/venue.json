@@ -107,8 +107,10 @@
  "fit_depth": null,
  "grid_h": 18.23,
  "hang_h": 16.84,
- "assumed_keys": [],
- "assumption_count": 4,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 6,
  "sources": [
   "refs/극장기술정보_천안시성환문화회관-대공연장-202512.pdf(2025.12)",
   "refs/SEONGHWAN-G-2025-S.pdf(1/100 2025.12)",
@@ -126,6 +128,7 @@
   "[가정] 조명봉 3(#3 Light Batten) 높이 없음 → 9.39m",
   "[가정] 하늘막상단조명 + 머리막 4(Sky CYC. Light + #4 House Border) 높이 없음 → 9.39m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 192"
  ],
  "rig": [

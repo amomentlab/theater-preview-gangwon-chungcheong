@@ -110,7 +110,7 @@
  "assumed_keys": [
   "hang"
  ],
- "assumption_count": 28,
+ "assumption_count": 30,
  "sources": [
   "공연장 무대시설(refs/2. 공연장 무대시설.pdf, 3쪽: 막·무대기계·조명기 목록·바튼 도면)",
   "좌석배치도(refs/3. 공연장 좌석배치도.png)",
@@ -118,15 +118,10 @@
  ],
  "build_log": [
   "좌석 생성 172석 (spec seats_total=169)",
-  "라인셋 현수막바튼 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
-  "라인셋 백스크린 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
-  "라인셋 2개 (배튼 높이 [가정] 7.0m)",
-  "[가정] NO.1 조명 바튼(4.1m) 높이 없음 → 7.0m",
-  "걸이 NO.1 조명 바튼(4.1m) 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
-  "[가정] NO.2 조명 바튼(8.1m) 높이 없음 → 7.0m",
-  "걸이 NO.2 조명 바튼(8.1m) 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
-  "[가정] NO.3 조명 바튼(8.1m) 높이 없음 → 7.0m",
-  "걸이 NO.3 조명 바튼(8.1m) 높이 7.0 → 6.5 (그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3)",
+  "라인셋 2개 (배튼 높이 [가정] 6.3m)",
+  "[가정] NO.1 조명 바튼(4.1m) 높이 없음 → 6.3m",
+  "[가정] NO.2 조명 바튼(8.1m) 높이 없음 → 6.3m",
+  "[가정] NO.3 조명 바튼(8.1m) 높이 없음 → 6.3m",
   "조명기 40대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 40"
  ],
@@ -134,70 +129,60 @@
   {
    "name": "NO.1 조명 바튼(4.1m)",
    "kind": "light",
-   "z": -0.8,
-   "y": 6.5,
+   "z": -0.85,
+   "y": 6.3,
    "x0": -2.05,
    "x1": 2.05,
    "assumed": true,
    "count": 9,
    "y_range": null,
-   "count_assumed": false,
-   "clamped": 7.0,
-   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+   "count_assumed": false
   },
   {
    "name": "NO.2 조명 바튼(8.1m)",
    "kind": "light",
    "z": -2.8,
-   "y": 6.5,
+   "y": 6.3,
    "x0": -4.05,
    "x1": 4.05,
    "assumed": true,
    "count": 15,
    "y_range": null,
-   "count_assumed": false,
-   "clamped": 7.0,
-   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+   "count_assumed": false
   },
   {
    "name": "NO.3 조명 바튼(8.1m)",
    "kind": "light",
    "z": -4.8,
-   "y": 6.5,
+   "y": 6.3,
    "x0": -4.05,
    "x1": 4.05,
    "assumed": true,
    "count": 16,
    "y_range": null,
-   "count_assumed": false,
-   "clamped": 7.0,
-   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+   "count_assumed": false
   },
   {
    "name": "현수막 바튼(전동)",
    "kind": "fly",
-   "z": -0.4,
-   "y": 6.5,
+   "z": -0.65,
+   "y": 6.3,
    "x0": -4.0,
    "x1": 4.0,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.0,
-   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "백 스크린(전동, 4.6×6m)",
    "kind": "fly",
    "z": -6.6,
-   "y": 6.5,
+   "y": 6.3,
    "x0": -3.2,
    "x1": 3.2,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 7.0,
-   "clamp_by": "그리드 무대+6.00=6.80m(spec stage.grid_height)−0.3"
+   "load": null
   }
  ],
  "wings": {

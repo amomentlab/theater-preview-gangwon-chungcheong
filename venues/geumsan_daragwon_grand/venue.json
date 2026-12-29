@@ -107,8 +107,10 @@
  "fit_depth": 7.654,
  "grid_h": 16.87,
  "hang_h": 16.72,
- "assumed_keys": [],
- "assumption_count": 17,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 19,
  "sources": [
   "KOCACA 극장기술정보(refs/unzip/ktti_geumsandaragwon.pdf, 2020.12)",
   "단면도(refs/unzip/GEUMSAN-S.pdf, 1/100 2020.12)",
@@ -125,6 +127,7 @@
   "[가정] 조명봉 3 높이 없음 → 8.99m",
   "[가정] 하늘막상단조명 높이 없음 → 8.99m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 72"
  ],
  "rig": [
@@ -418,12 +421,12 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 4.19,
+   "w": 4.34,
    "src": "spec stage.wing_left",
    "assumed": false
   },
   "R": {
-   "w": 4.34,
+   "w": 4.19,
    "src": "spec stage.wing_right",
    "assumed": false
   },

@@ -107,8 +107,10 @@
  "fit_depth": null,
  "grid_h": 30.71,
  "hang_h": 28.74,
- "assumed_keys": [],
- "assumption_count": 6,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 8,
  "sources": [
   "refs/ktti_daejeon-art_202108.pdf(한문연 극장기술정보 2021.08)",
   "refs/대전예술의전당 무대기술자료 - 아트홀 (update March 31, 2023).pdf",
@@ -133,6 +135,7 @@
   "[가정] Box Boom R 높이 없음 → 26.85m",
   "걸이 Box Boom R 높이 26.85 → 19.8 (객석 천장 20.00m(spec house.ceiling_height)−0.2)",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 1515"
  ],
  "rig": [

@@ -1,1 +1,439 @@
-{"id": "gangneung_gwnu_haeram", "name": "강원대학교 강릉캠퍼스 해람문화관", "glb": "venues/gangneung_gwnu_haeram/gangneung_gwnu_haeram.glb", "region": "강원 강릉시", "kind": "proscenium", "seats_spec": 988, "seats_built": 988, "fixtures_built": 92, "info": "강릉원주대학교 해람문화관 — 조사(spec.json) 기반 자동 생성. 좌석 988석. ⚠️ 실측 아님. ⚠️ 가정 많음 — 무대는 평면 도면, 객석은 칸 세기만(객석 평면·단면 없음). 무대 높이·그리드·객석 깊이·경사·2층 높이·천장 = 가정", "light_note": "조명: 보유 자료 없음 · 모델에 92대 작도", "floor": "^(바닥|단_)", "seat": "^(?:좌석|방석)_(.+)_(\\d+)$", "planCut": 11.9, "screen": [0, 2.6, -4.75], "dims": {"name": "강릉원주대학교 해람문화관", "stageW": 29.1, "stageD": 9.5, "stageH": 1.0, "apronD": 3.3, "proW": 18.1, "proH": 9.0, "houseW": 31.0, "houseD": 17.2, "ceilH": 12.5}, "textures": {"무대마루": {"set": "stage_floor_black", "tile": 1.2, "tint": "#ffffff", "seat": false}, "피트": {"set": "stage_floor_black", "tile": 1.2, "tint": "#ffffff", "seat": false}, "객석바닥": {"set": "carpet_grey", "tile": 1.5, "tint": "#b8b8b8", "seat": false}, "객석단": {"set": "carpet_grey", "tile": 1.5, "tint": "#b8b8b8", "seat": false}, "벽": {"set": "brick_red", "tile": 1.0, "tint": "#ffffff", "seat": false}, "무대벽": {"set": "concrete_dark", "tile": 2.0, "tint": "#5a5a5a", "seat": false}, "천장재": {"set": "plaster_white", "tile": 2.0, "tint": "#c9bba8", "seat": false}, "프로시니엄": {"set": "curtain_velvet", "tile": 1.5, "tint": "#3a3a3a", "seat": false}, "막": {"set": "curtain_velvet", "tile": 1.5, "tint": "#7a1822", "seat": false}, "좌석천": {"set": "fabric_upholstery", "tile": 0.4, "tint": "#ffffff", "seat": true}, "좌석틀": {"set": "wood_plywood", "tile": 0.6, "tint": "#ffffff", "seat": true}, "난간": {"set": "wood_plywood", "tile": 0.8, "tint": "#ffffff", "seat": false}}, "fixtures_spec": null, "fit_depth": null, "grid_h": 18.0, "hang_h": 19.0, "assumed_keys": ["hang"], "assumption_count": 49, "sources": ["강릉원주대 해람문화관 누리집 «988석(1층 656·2층 332)» · 무대 W18×D12×H9", "refs/unzip/4_무대평면도.jpg (무대 평면, 54.1px/m 판독)", "refs/unzip/3_무대장치-배치도.jpg (2000.11 무대장치 배치)", "refs/unzip/2_조명기배치도.jpg (조명기 배치, 43.6px/m 판독)", "refs/해람문화관 좌석배치도.xls (칸 세기)", "refs/unzip/5_무대기계설비_평면도.jpg", "KOPIS «1,076석»"], "build_log": ["좌석 생성 988석 (spec seats_total=988)", "라인셋 14개 (배튼 높이 [가정] 11.2m)", "[가정] BRIDGE 높이 없음 → 11.2m", "[가정] 2 BORDER 높이 없음 → 11.2m", "[가정] 2 SUS 높이 없음 → 11.2m", "[가정] 3 BORDER 높이 없음 → 11.2m", "[가정] 3 SUS 높이 없음 → 11.2m", "[가정] H.L(호리존트 조명) 높이 없음 → 11.2m", "[가정] FRONT SIDE 하수 높이 없음 → 16.3m", "걸이 FRONT SIDE 하수 높이 16.3 → 12.3 (객석 천장 12.50m(spec house.ceiling_height)−0.2)", "[가정] FRONT SIDE 상수 높이 없음 → 16.3m", "걸이 FRONT SIDE 상수 높이 16.3 → 12.3 (객석 천장 12.50m(spec house.ceiling_height)−0.2)", "[가정] NO.1 TOWER 높이 없음 → 16.3m", "[가정] NO.2 TOWER 높이 없음 → 16.3m", "[가정] NO.3 TOWER 높이 없음 → 16.3m", "[가정] NO.4 TOWER 높이 없음 → 16.3m", "조명기 92대 배치", "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"], "rig": [{"name": "BRIDGE", "kind": "light", "z": -1.0, "y": 11.2, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 4, "y_range": null, "count_assumed": false}, {"name": "2 BORDER", "kind": "light", "z": -3.0, "y": 11.2, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 4, "y_range": null, "count_assumed": false}, {"name": "2 SUS", "kind": "light", "z": -3.5, "y": 11.2, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 9, "y_range": null, "count_assumed": false}, {"name": "3 BORDER", "kind": "light", "z": -6.05, "y": 11.2, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 4, "y_range": null, "count_assumed": false}, {"name": "3 SUS", "kind": "light", "z": -6.55, "y": 11.2, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 9, "y_range": null, "count_assumed": false}, {"name": "H.L(호리존트 조명)", "kind": "light", "z": -7.9, "y": 11.2, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 8, "y_range": null, "count_assumed": false}, {"name": "APRON", "kind": "light", "z": 1.07, "y": 9.5, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 8, "y_range": null, "count_assumed": false}, {"name": "NO.1 CEILING", "kind": "light", "z": 6.6, "y": 11.5, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 10, "y_range": null, "count_assumed": false}, {"name": "NO.2 CEILING", "kind": "light", "z": 10.0, "y": 11.5, "x0": -9.0, "x1": 9.0, "assumed": true, "count": 12, "y_range": null, "count_assumed": false}, {"name": "FRONT SIDE 하수", "kind": "boom", "z": 4.0, "y": 12.3, "x0": -11.6, "x1": -11.0, "assumed": true, "count": 4, "y_range": null, "count_assumed": false, "clamped": 16.3, "clamp_by": "객석 천장 12.50m(spec house.ceiling_height)−0.2"}, {"name": "FRONT SIDE 상수", "kind": "boom", "z": 4.0, "y": 12.3, "x0": 11.0, "x1": 11.6, "assumed": true, "count": 4, "y_range": null, "count_assumed": false, "clamped": 16.3, "clamp_by": "객석 천장 12.50m(spec house.ceiling_height)−0.2"}, {"name": "NO.1 TOWER", "kind": "boom", "z": -2.7, "y": 16.3, "x0": 11.0, "x1": 11.6, "assumed": true, "count": 4, "y_range": null, "count_assumed": false}, {"name": "NO.2 TOWER", "kind": "boom", "z": -2.7, "y": 16.3, "x0": -11.6, "x1": -11.0, "assumed": true, "count": 4, "y_range": null, "count_assumed": false}, {"name": "NO.3 TOWER", "kind": "boom", "z": -6.1, "y": 16.3, "x0": 11.0, "x1": 11.6, "assumed": true, "count": 4, "y_range": null, "count_assumed": false}, {"name": "NO.4 TOWER", "kind": "boom", "z": -6.1, "y": 16.3, "x0": -11.6, "x1": -11.0, "assumed": true, "count": 4, "y_range": null, "count_assumed": false}, {"name": "1 SET", "kind": "fly", "z": -1.7, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}, {"name": "2 SET", "kind": "fly", "z": -4.1, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}, {"name": "SCREEN", "kind": "fly", "z": -4.7, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}, {"name": "3 SET", "kind": "fly", "z": -5.1, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}, {"name": "정면 반사판", "kind": "fly", "z": -7.3, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}, {"name": "4 SET", "kind": "fly", "z": -8.2, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}, {"name": "5 SET", "kind": "fly", "z": -8.5, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}, {"name": "H.C(호리존트 막)", "kind": "fly", "z": -9.2, "y": 11.2, "x0": -10.0, "x1": 10.0, "assumed": true, "count": null, "load": null}], "wings": {"pro": true, "z0": 0.0, "z1": -9.5, "wall_z": 0.0, "note": "", "L": {"w": 5.5, "src": "spec stage.wing_left", "assumed": false}, "R": {"w": 5.5, "src": "spec stage.wing_right", "assumed": false}, "legs": null, "leg_rigs": [], "stock": "", "stock_legs": ""}, "lights": []}
+{
+ "id": "gangneung_gwnu_haeram",
+ "name": "강원대학교 강릉캠퍼스 해람문화관",
+ "glb": "venues/gangneung_gwnu_haeram/gangneung_gwnu_haeram.glb",
+ "region": "강원 강릉시",
+ "kind": "proscenium",
+ "seats_spec": 988,
+ "seats_built": 988,
+ "fixtures_built": 92,
+ "info": "강원대학교 강릉캠퍼스 해람문화관 — 조사(spec.json) 기반 자동 생성. 좌석 988석. ⚠️ 실측 아님. ⚠️ 가정 많음 — 무대는 평면 도면, 객석은 칸 세기만(객석 평면·단면 없음). 무대 높이·그리드·객석 깊이·경사·2층 높이·천장 = 가정",
+ "light_note": "조명: 보유 자료 없음 · 모델에 92대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.9,
+ "screen": [
+  0,
+  2.6,
+  -4.75
+ ],
+ "dims": {
+  "name": "강원대학교 강릉캠퍼스 해람문화관",
+  "stageW": 29.1,
+  "stageD": 9.5,
+  "stageH": 1.0,
+  "apronD": 3.3,
+  "proW": 18.1,
+  "proH": 9.0,
+  "houseW": 31.0,
+  "houseD": 17.2,
+  "ceilH": 12.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 18.0,
+ "hang_h": 19.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 49,
+ "sources": [
+  "강릉원주대 해람문화관 누리집 «988석(1층 656·2층 332)» · 무대 W18×D12×H9",
+  "refs/unzip/4_무대평면도.jpg (무대 평면, 54.1px/m 판독)",
+  "refs/unzip/3_무대장치-배치도.jpg (2000.11 무대장치 배치)",
+  "refs/unzip/2_조명기배치도.jpg (조명기 배치, 43.6px/m 판독)",
+  "refs/해람문화관 좌석배치도.xls (칸 세기)",
+  "refs/unzip/5_무대기계설비_평면도.jpg",
+  "KOPIS «1,076석»"
+ ],
+ "build_log": [
+  "좌석 생성 988석 (spec seats_total=988)",
+  "라인셋 14개 (배튼 높이 [가정] 11.2m)",
+  "[가정] BRIDGE 높이 없음 → 11.2m",
+  "[가정] 2 BORDER 높이 없음 → 11.2m",
+  "[가정] 2 SUS 높이 없음 → 11.2m",
+  "[가정] 3 BORDER 높이 없음 → 11.2m",
+  "[가정] 3 SUS 높이 없음 → 11.2m",
+  "[가정] H.L(호리존트 조명) 높이 없음 → 11.2m",
+  "[가정] FRONT SIDE 하수 높이 없음 → 16.3m",
+  "걸이 FRONT SIDE 하수 높이 16.3 → 12.3 (객석 천장 12.50m(spec house.ceiling_height)−0.2)",
+  "[가정] FRONT SIDE 상수 높이 없음 → 16.3m",
+  "걸이 FRONT SIDE 상수 높이 16.3 → 12.3 (객석 천장 12.50m(spec house.ceiling_height)−0.2)",
+  "[가정] NO.1 TOWER 높이 없음 → 16.3m",
+  "[가정] NO.2 TOWER 높이 없음 → 16.3m",
+  "[가정] NO.3 TOWER 높이 없음 → 16.3m",
+  "[가정] NO.4 TOWER 높이 없음 → 16.3m",
+  "조명기 92대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "BRIDGE",
+   "kind": "light",
+   "z": -1.0,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 BORDER",
+   "kind": "light",
+   "z": -3.0,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 SUS",
+   "kind": "light",
+   "z": -3.5,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 9,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3 BORDER",
+   "kind": "light",
+   "z": -6.05,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3 SUS",
+   "kind": "light",
+   "z": -6.55,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 9,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "H.L(호리존트 조명)",
+   "kind": "light",
+   "z": -7.9,
+   "y": 11.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "APRON",
+   "kind": "light",
+   "z": 1.07,
+   "y": 9.5,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 CEILING",
+   "kind": "light",
+   "z": 6.6,
+   "y": 11.5,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 10,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 CEILING",
+   "kind": "light",
+   "z": 10.0,
+   "y": 11.5,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": 12,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FRONT SIDE 하수",
+   "kind": "boom",
+   "z": 4.0,
+   "y": 12.3,
+   "x0": -11.6,
+   "x1": -11.0,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 16.3,
+   "clamp_by": "객석 천장 12.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "FRONT SIDE 상수",
+   "kind": "boom",
+   "z": 4.0,
+   "y": 12.3,
+   "x0": 11.0,
+   "x1": 11.6,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 16.3,
+   "clamp_by": "객석 천장 12.50m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "NO.1 TOWER",
+   "kind": "boom",
+   "z": -2.7,
+   "y": 16.3,
+   "x0": 11.0,
+   "x1": 11.6,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 TOWER",
+   "kind": "boom",
+   "z": -2.7,
+   "y": 16.3,
+   "x0": -11.6,
+   "x1": -11.0,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 TOWER",
+   "kind": "boom",
+   "z": -6.1,
+   "y": 16.3,
+   "x0": 11.0,
+   "x1": 11.6,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 TOWER",
+   "kind": "boom",
+   "z": -6.1,
+   "y": 16.3,
+   "x0": -11.6,
+   "x1": -11.0,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 SET",
+   "kind": "fly",
+   "z": -1.7,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "2 SET",
+   "kind": "fly",
+   "z": -4.1,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SCREEN",
+   "kind": "fly",
+   "z": -4.7,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "3 SET",
+   "kind": "fly",
+   "z": -5.1,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "정면 반사판",
+   "kind": "fly",
+   "z": -7.3,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "4 SET",
+   "kind": "fly",
+   "z": -8.2,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "5 SET",
+   "kind": "fly",
+   "z": -8.5,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "H.C(호리존트 막)",
+   "kind": "fly",
+   "z": -9.2,
+   "y": 11.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.5,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.5,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

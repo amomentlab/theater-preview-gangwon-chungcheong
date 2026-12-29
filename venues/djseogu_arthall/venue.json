@@ -117,13 +117,10 @@
  ],
  "build_log": [
   "좌석 생성 265석 (spec seats_total=269)",
-  "라인셋 0개 (배튼 높이 [가정] 8.1m)",
-  "[가정] 1번 전기 배튼 높이 없음 → 8.1m",
-  "걸이 1번 전기 배튼 높이 8.1 → 7.6 (그리드 무대+7.00=7.90m(spec stage.grid_height)−0.3)",
-  "[가정] 2번 전기 배튼 높이 없음 → 8.1m",
-  "걸이 2번 전기 배튼 높이 8.1 → 7.6 (그리드 무대+7.00=7.90m(spec stage.grid_height)−0.3)",
-  "[가정] 3번 전기 배튼 높이 없음 → 8.1m",
-  "걸이 3번 전기 배튼 높이 8.1 → 7.6 (그리드 무대+7.00=7.90m(spec stage.grid_height)−0.3)",
+  "라인셋 0개 (배튼 높이 [가정] 7.4m)",
+  "[가정] 1번 전기 배튼 높이 없음 → 7.4m",
+  "[가정] 2번 전기 배튼 높이 없음 → 7.4m",
+  "[가정] 3번 전기 배튼 높이 없음 → 7.4m",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
  ],
@@ -132,43 +129,37 @@
    "name": "1번 전기 배튼",
    "kind": "light",
    "z": -1.5,
-   "y": 7.6,
+   "y": 7.4,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false,
-   "clamped": 8.1,
-   "clamp_by": "그리드 무대+7.00=7.90m(spec stage.grid_height)−0.3"
+   "count_assumed": false
   },
   {
    "name": "2번 전기 배튼",
    "kind": "light",
    "z": -5.0,
-   "y": 7.6,
+   "y": 7.4,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false,
-   "clamped": 8.1,
-   "clamp_by": "그리드 무대+7.00=7.90m(spec stage.grid_height)−0.3"
+   "count_assumed": false
   },
   {
    "name": "3번 전기 배튼",
    "kind": "light",
    "z": -9.0,
-   "y": 7.6,
+   "y": 7.4,
    "x0": -6.0,
    "x1": 6.0,
    "assumed": true,
    "count": null,
    "y_range": null,
-   "count_assumed": false,
-   "clamped": 8.1,
-   "clamp_by": "그리드 무대+7.00=7.90m(spec stage.grid_height)−0.3"
+   "count_assumed": false
   }
  ],
  "wings": {

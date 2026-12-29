@@ -107,8 +107,10 @@
  "fit_depth": null,
  "grid_h": 10.2,
  "hang_h": 9.22,
- "assumed_keys": [],
- "assumption_count": 11,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 13,
  "sources": [
   "refs/unzip/kocaca_표준도면_staffseoul/ktti_gangneung-danoje-202102.pdf (한문연 극장기술정보 2021.02)",
   "refs/unzip/kocaca_표준도면_staffseoul/DANOJE-S-A2.pdf (단면, A3 출력 — ktti 무대높이 925·프로시니엄 6,705·무대 앞선 2,464 로 축척 49.7px/m@200dpi)",
@@ -118,6 +120,7 @@
  ],
  "build_log": [
   "좌석 생성 459석 (spec seats_total=459)",
+  "라인셋 끌막머리막1+3 x ±11.37 → -10.63~10.63 (무대 벽 안에서 끊음)",
   "라인셋 17개 (배튼 높이 [가정] 8.83m)",
   "[가정] 앞무대조명(Apron Light) 높이 없음 → 8.83m",
   "[가정] 조명봉 머리막 1 + 2(#1 Light Batten + #2 House Border) 높이 없음 → 8.83m",
@@ -126,6 +129,7 @@
   "[가정] 조명봉 4(#4 Light Batten) 높이 없음 → 8.83m",
   "[가정] 하늘막조명(Upper CYC. Light) 높이 없음 → 8.83m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 70"
  ],
  "rig": [
@@ -251,11 +255,15 @@
    "kind": "fly",
    "z": -3.379,
    "y": 8.83,
-   "x0": -11.37,
-   "x1": 11.37,
+   "x0": -10.635,
+   "x1": 10.635,
    "assumed": true,
    "count": null,
-   "load": null
+   "load": null,
+   "x_clipped": [
+    -11.37,
+    11.37
+   ]
   },
   {
    "name": "롤스크린(Roll Screen)",
@@ -331,12 +339,12 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 3.293,
+   "w": 3.345,
    "src": "spec stage.wing_left",
    "assumed": false
   },
   "R": {
-   "w": 3.345,
+   "w": 3.293,
    "src": "spec stage.wing_right",
    "assumed": false
   },

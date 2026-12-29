@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>극장 미리보기 — 강원·충청 온라인 리허설</title>
-<script id="tpSite">window.TP_SITE={"key": "gc", "demo": "chuncheon_arts", "first": "chuncheon_arts", "other": {"label": "서울·경기·인천 극장은 여기", "url": "https://amomentlab.github.io/theater-preview/"}}</script>
+<script id="tpSite">window.TP_SITE={"key": "gc", "demo": "chuncheon_arts", "first": "chuncheon_arts", "label": "강원·충청", "ph": "예: 춘천, 소극장", "others": [{"label": "서울·경기·인천", "url": "https://amomentlab.github.io/theater-preview/"}, {"label": "대구·경상·부산·울산", "url": "https://amomentlab.github.io/theater-preview-yeongnam/"}, {"label": "전라·광주", "url": "https://amomentlab.github.io/theater-preview-honam/"}, {"label": "제주", "url": "https://amomentlab.github.io/theater-preview-jeju/"}]}</script>
 <style>
   :root{--bg:#121316;--panel:#1b1c21;--line:#2c2e35;--text:#e9e6df;--dim:#9a978f;--acc:#ffb000;--bad:#ff5a4e;--ok:#5fd38a}
   *{box-sizing:border-box}
@@ -230,7 +230,7 @@
   #wiz .body{display:block!important;overflow:auto;flex:1;min-height:0}
   #wiz section[data-p]{display:none;max-width:1080px;margin:0 auto;padding:24px 24px 32px} #wiz section.on{display:block}
   #wiz section h2{font-size:26px;margin:0 0 6px;letter-spacing:-.02em;outline:0} #wiz section .sub{color:var(--dim);margin:0 0 18px;font-size:15px;line-height:1.55;word-break:keep-all;text-wrap:pretty}
-  .nw{white-space:nowrap} /* r12 재점검: 390px에서 «조명을 / 켜고»·«써 보고 / 의견 보내기»가 갈라졌다 → 구 단위로 묶고 링크는 제 줄에 */ .wzRow{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-bottom:10px} .wzRow .f{min-width:160px} #wzArea{display:flex;gap:6px;flex-wrap:wrap} #wzArea .on{background:var(--text);color:#111}
+  .nw{white-space:nowrap} .hmOther{text-wrap:balance} /* hj 검증: 390px 에서 다른 지역 링크 하나만 둘째 줄에 남았다 */ /* r12 재점검: 390px에서 «조명을 / 켜고»·«써 보고 / 의견 보내기»가 갈라졌다 → 구 단위로 묶고 링크는 제 줄에 */ .wzRow{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-bottom:10px} .wzRow .f{min-width:160px} #wzArea{display:flex;gap:6px;flex-wrap:wrap} #wzArea .on{background:var(--text);color:#111}
   #wzHead{font-weight:700;font-size:15px;margin:6px 0 10px} #wzList{overflow:visible!important;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
   .vcard svg.pl{grid-column:1/3;width:100%;height:58px;margin:6px 0 2px}
   #wzWho,#wzMood{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px} #wzMood{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
@@ -568,10 +568,10 @@ const VENUES = {
   param:{name:'직접 입력 (치수로 세우기)'},
 };
 // venues/index.json → 각 venue.json (빌더가 만든 매니페스트). file:// 로 열면 못 읽어 «직접 입력»만 남는다
-function hmCount(){ const el=document.getElementById('hmTag'); if(!el) return; const K=Object.keys(VENUES).filter(k=>k!=='param'); if(!K.length) return; const ed=K.filter(k=>/^해외/.test(regionOf(k,VENUES[k]))).length, kr=K.length-ed;   /* 글자 고정값(141·3·144)은 극장을 더할 때 낡는다 → 받은 목록으로 센다 */
-  const pv=K.filter(k=>!/^해외/.test(regionOf(k,VENUES[k]))).map(k=>regionOf(k,VENUES[k]).split(' ')[0]), has=a=>a.some(x=>pv.includes(x)), lab=[['서울'],['경기'],['인천'],['강원'],['대전','세종','충북','충남']].filter(has).map(a=>a.length>1?'충청':a[0]).join('·');   /* r10: 사이트를 나누면 있는 지역만 적는다 */
-  const ot=document.getElementById('hmOther'); if(ot&&SITE.other){ ot.innerHTML=`<a href="${SITE.other.url}">${SITE.other.label} →</a>`; ot.hidden=false; }   /* r10: 강원·충청이 들어오면 문구도 따라간다 — 고정 «서울·경기·인천»은 낡는다 */
-  el.innerHTML=`<b>${lab} 극장 ${kr}곳</b> `+(ed?`<span>+ 에든버러 프린지 ${ed}곳 · 모두 ${K.length}곳</span>`:''); }
+function hmCount(){ const el=document.getElementById('hmTag'); if(!el) return; const K=Object.keys(VENUES).filter(k=>k!=='param'); if(!K.length) return; /* yn 검증: 사이트 이름(SITE.label)이 있으면 제목·링크와 같은 이름을 쓴다 */ const ed=K.filter(k=>/^해외/.test(regionOf(k,VENUES[k]))).length, kr=K.length-ed;   /* 글자 고정값(141·3·144)은 극장을 더할 때 낡는다 → 받은 목록으로 센다 */
+  const pv=K.filter(k=>!/^해외/.test(regionOf(k,VENUES[k]))).map(k=>regionOf(k,VENUES[k]).split(' ')[0]), has=a=>a.some(x=>pv.includes(x)), lab=[['서울'],['경기'],['인천'],['강원'],['대전','세종','충북','충남','충청'],['대구'],['경북','경남','경상'],['부산'],['울산'],['광주'],['전북','전남','전라'],['제주']].filter(has).map(a=>a.length>1?a[a.length-1]:a[0]).join('·');   /* r10: 사이트를 나누면 있는 지역만 적는다 */
+  const ot=document.getElementById('hmOther'), oth=SITE.others||(SITE.other?[SITE.other]:[]); if(ot&&oth.length){ ot.innerHTML='다른 지역: '+oth.map(o=>`<a class="nw" href="${o.url}">${o.label}</a>`).join(' · '); ot.hidden=false; }   /* 5개 사이트: 다른 지역 링크를 전부 — 하나만 걸면 나머지 세 곳은 찾아갈 길이 없다 */   /* r10: 강원·충청이 들어오면 문구도 따라간다 — 고정 «서울·경기·인천»은 낡는다 */
+  el.innerHTML=`<b>${SITE.label||lab} 극장 ${kr}곳</b> `+(ed?`<span>+ 에든버러 프린지 ${ed}곳 · 모두 ${K.length}곳</span>`:''); }
 async function loadVenueIndex(){
   try{
     const ids = await (await fetch('venues/index.json',{cache:'no-store'})).json();
@@ -1704,11 +1704,11 @@ const VREG={arko_kkumbat:'서울 종로구',arko_main:'서울 종로구',arko_sm
   gugak_pungnyu:'서울 서초구',gugak_umyeondang:'서울 서초구',gugak_yeakdang:'서울 서초구',sac_jayu:'서울 서초구',sac_towol:'서울 서초구',gangdong_hangang:'서울 강동구',lg_signature:'서울 강서구',lg_uplus:'서울 강서구',mapo_playmac:'서울 마포구',maryhall_small:'서울 마포구'};
 const regionOf=(k,v)=>v?.region||VREG[k]||(/^edin_/.test(k)?'해외 에든버러 (8월 프린지 임시 배치)':'기타');
 const VGRP=[['국악 전용 공연장',k=>/^gugak_|donhwamun|namsan_gugakdang/.test(k)],['에든버러 프린지 (8월 임시 배치)',k=>/^edin_/.test(k)]];   /* 극장 찾기(AREA) 걸러보기에만 쓴다 */
-const REG_ORD=['서울','인천','경기','강원','대전','세종','충북','충남','해외','기타'];   /* r10: 강원·충청을 해외 앞에 — 없으면 «기타» 뒤로 밀린다 */
+const REG_ORD=['서울','인천','경기','강원','대전','세종','충북','충남','대구','경북','부산','울산','경남','광주','전북','전남','제주','해외','기타'];   /* 5개 사이트(2026-12-28): 영남·호남·제주 추가 */   /* r10: 강원·충청을 해외 앞에 — 없으면 «기타» 뒤로 밀린다 */
 function venueOpts(skip){ const G=new Map(), n=v=>v.seats_spec??v.seats_built??0;
   Object.entries(VENUES).filter(([k])=>k!=='param'&&k!==skip).forEach(([k,v])=>{ const r=regionOf(k,v); if(!G.has(r)) G.set(r,[]); G.get(r).push([k,v]); });
   const ord=r=>{ const i=REG_ORD.indexOf(r.split(' ')[0]); return i<0?REG_ORD.length:i; };
-  return [...G.keys()].sort((a,b)=>ord(a)-ord(b)||a.localeCompare(b,'ko')).map(r=>`<optgroup label="${r.replace(/^(서울|인천|경기|강원|대전|충북|충남) /,'$1 · ')}">`+G.get(r).sort((a,b)=>n(b[1])-n(a[1])).map(([k,v])=>`<option value="${k}">${shortName(v)}</option>`).join('')+'</optgroup>').join(''); }
+  return [...G.keys()].sort((a,b)=>ord(a)-ord(b)||a.localeCompare(b,'ko')).map(r=>`<optgroup label="${r.replace(/^(서울|인천|경기|강원|대전|충북|충남|대구|경북|부산|울산|경남|광주|전북|전남|제주) /,'$1 · ')}">`+G.get(r).sort((a,b)=>n(b[1])-n(a[1])).map(([k,v])=>`<option value="${k}">${shortName(v)}</option>`).join('')+'</optgroup>').join(''); }
 function fillVenueSel(){ venueSel.innerHTML = venueOpts() + `<option value="param">목록에 없는 극장 — 치수로 만들기</option>`; }
 fillVenueSel();
 venueSel.addEventListener('change',()=>{   // 극장마다 오브제 배치를 따로 보관
@@ -3217,7 +3217,7 @@ function snapDemo(){ S.cues=[]; const a=snapCue('어둠에서 시작'); a.gm=0; 
 
 /* 우리 공연 넣기 — 왼쪽 조건, 오른쪽에 극장이 바로 줄 선다 */
 let wizOn=false, wizPick=null, wizByHand=false; const WZ={name:'',ens:'actors',n:4,w:'',d:'',h:'',hang:'',seats:'',fix:'',flat:'',area:'all'};
-const AREA=[['all','전체',()=>true],['kr','국내',k=>!/^edin_/.test(k)],['seoul','서울',k=>regionOf(k,VENUES[k]).startsWith('서울')],['ic','인천',k=>regionOf(k,VENUES[k]).startsWith('인천')],['gg','경기',k=>regionOf(k,VENUES[k]).startsWith('경기')],['gw','강원',k=>regionOf(k,VENUES[k]).startsWith('강원')],['cc','충청',k=>/^(대전|세종|충북|충남)/.test(regionOf(k,VENUES[k]))],['gugak','국악 전용',VGRP[0][1]],['edin','에든버러',VGRP[1][1]]];   /* 12-21 지역 추가 */
+const AREA=[['all','전체',()=>true],['kr','국내',k=>!/^edin_/.test(k)],['seoul','서울',k=>regionOf(k,VENUES[k]).startsWith('서울')],['ic','인천',k=>regionOf(k,VENUES[k]).startsWith('인천')],['gg','경기',k=>regionOf(k,VENUES[k]).startsWith('경기')],['gw','강원',k=>regionOf(k,VENUES[k]).startsWith('강원')],['cc','충청',k=>/^(대전|세종|충북|충남)/.test(regionOf(k,VENUES[k]))],['dg','대구',k=>regionOf(k,VENUES[k]).startsWith('대구')],['gb','경북',k=>regionOf(k,VENUES[k]).startsWith('경북')],['bs','부산',k=>regionOf(k,VENUES[k]).startsWith('부산')],['us','울산',k=>regionOf(k,VENUES[k]).startsWith('울산')],['gn','경남',k=>regionOf(k,VENUES[k]).startsWith('경남')],['gj','광주',k=>regionOf(k,VENUES[k]).startsWith('광주')],['jb','전북',k=>regionOf(k,VENUES[k]).startsWith('전북')],['jn','전남',k=>regionOf(k,VENUES[k]).startsWith('전남')],['jj','제주',k=>regionOf(k,VENUES[k]).startsWith('제주')],['gugak','국악 전용',VGRP[0][1]],['edin','에든버러',VGRP[1][1]]];   /* 12-21 지역 추가 */
 function wizOpen(){ Object.assign(WZ,{...S.fit&&!isDemo()?S.fit:{}, name:isDemo()?'':S.show?.name||''}); wizOn=true; wizByHand=false; $$('wiz').style.display='flex'; $$('wzEns').innerHTML='<option value="actors">배우</option>'+GUGAK.ensembles.map(e=>`<option value="${e.id}">${escH(e.label)}</option>`).join('')+'<option value="keep">지금 무대에 올린 것 그대로</option>';
   if(hasWork()&&!isDemo()) WZ.ens='keep'; else if(WZ.ens==='keep') WZ.ens='actors'; $$('wzEns').querySelector('[value=keep]').disabled=!hasWork()||isDemo(); document.querySelectorAll('#wiz [data-w]').forEach(i=>i.value=WZ[i.dataset.w]??''); wizList(); gwStart(); }
 function wizClose(){ wizOn=false; $$('wiz').style.display='none'; }
@@ -3226,8 +3226,8 @@ function rankVenues(need, ok=()=>true){ const rk={ok:0,warn:1,bad:2,na:0}; retur
 const why=c=>{ const bad=c.out.filter(o=>o[1]==='bad'), w=c.out.filter(o=>o[1]==='warn'), q=bad.length?bad:w; return q.length? q.map(o=>`${o[0]}: ${o[2].replace(/^.*→ /,'')}`).join(' · ') : c.out.length? c.out.filter(o=>/여유/.test(o[2])).map(o=>`${o[0]} ${o[2].replace(/^.*→ /,'')}`).slice(0,3).join(' · ') : ''; };
 /* r12 재점검: 글자로 찾을 칸이 없어 «춘천»·«소극장»을 못 찾았다 → 이름·지역·id 를 찾고, 소극장↔소공연장 같은 말은 서로 찾는다 */
 const VQ_ALIAS=[['소극장','소공연장'],['대극장','대공연장'],['중극장','중공연장'],['예술의전당','예술회관'],['문예회관','문화예술회관']];
-function vMatch(k,q){ q=(q||'').trim().replace(/\s+/g,''); if(!q) return true; const v=VENUES[k]||{}, hay=((v.name||'')+(regionOf(k,v)||'')+k).replace(/\s+/g,''); const qs=[q,...VQ_ALIAS.filter(a=>a.includes(q)).flat()]; return qs.some(x=>hay.includes(x)); }
-function wizList(){ $$('wzN').style.display=WZ.ens==='actors'?'':'none'; const vk=Object.keys(VENUES).filter(k=>k!=='param'), nIn=a=>vk.filter(a[2]).length; $$('wzArea').innerHTML=AREA.filter(a=>nIn(a)>0&&!(a[0]==='kr'&&nIn(a)===vk.length)).map(a=>`<button class="b${WZ.area===a[0]?' on':''}" data-a="${a[0]}">${a[1]}</button>`).join('');
+function vMatch(k,q){ q=(q||'').trim().replace(/\s+/g,''); if(!q) return true; const v=VENUES[k]||{}, top=(regionOf(k,v)||'').split(' ')[0]; if(REG_ORD.includes(q)) return top===q||(!Object.keys(VENUES).some(j=>(regionOf(j,VENUES[j])||'').split(' ')[0]===q)&&(v.name||'').replace(/\s+/g,'').includes(q));   /* hj 검증: 전국판에서 «광주»가 경기 광주시 이름에 걸렸다 → 그 시·도 극장이 있으면 지역으로만 */   /* yn 검증: «대구»가 «부산 해운대구»에 걸렸다 → 시·도 이름 검색은 지역 첫 단어로만 */ const hay=((v.name||'')+(regionOf(k,v)||'')+k).replace(/\s+/g,''); const qs=[q,...VQ_ALIAS.filter(a=>a.includes(q)).flat()]; return qs.some(x=>hay.includes(x)); }
+function wizList(){ $$('wzN').style.display=WZ.ens==='actors'?'':'none'; const vk=Object.keys(VENUES).filter(k=>k!=='param'), nIn=a=>vk.filter(a[2]).length; const AF=AREA.filter(a=>a[0]!=='all'&&nIn(a)>0&&nIn(a)<vk.length); /* hj 검증: 제주처럼 지역이 하나면 «전체 8·제주 8» — 전부와 같은 버튼은 빼고, 남는 게 없으면 «전체»도 숨긴다 */ $$('wzArea').innerHTML=(AF.length?AREA:[]).filter(a=>a[0]==='all'||AF.includes(a)).map(a=>`<button class="b${WZ.area===a[0]?' on':''}" data-a="${a[0]}">${a[1]}</button>`).join('');
   const af=(AREA.find(a=>a[0]===WZ.area)||AREA[0])[2], R=rankVenues(wizNeed(), k=>af(k)&&vMatch(k,WZ.q)), n=l=>R.filter(r=>r.c.worst===l).length, any=R.some(r=>r.c.out.length); if(!wizByHand||!R.some(r=>r.id===wizPick)){ wizByHand=false; wizPick=R[0]?.id; }
   $$('wzHead').textContent = any? `맞음 ${n('ok')}곳 · 조건부 ${n('warn')}곳 · 안 맞음 ${n('bad')}곳` : `극장 ${R.length}곳 — 아는 조건만 넣으면 순서가 바뀐다`;
   $$('wzList').innerHTML=R.map(r=>`<button class="vcard ${r.c.worst}${r.id===wizPick?' on':''}" data-v="${r.id}"><b>${escH(shortName({...VENUES[r.id],seats_spec:null,seats_built:null}))}</b><span class="se">${r.F.seats??'?'}석</span><span class="st">${{ok:'맞음',warn:'조건부',bad:'안 맞음',na:''}[r.c.worst]}</span><small>무대 ${fmt(r.F.openW)} × ${fmt(r.F.depth)}m${r.F.assumed.includes('proW')||r.F.assumed.includes('stageD')?' (가정)':''}</small><small class="why">${escH(why(r.c))}</small>${planSvg(r.F)}</button>`).join('');

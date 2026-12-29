@@ -29,8 +29,8 @@
   "houseD": 24.7,
   "ceilH": 13.0,
   "stageX": [
-   -24.45,
-   16.03
+   -16.03,
+   24.45
   ]
  },
  "textures": {
@@ -111,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 27.0,
  "hang_h": 26.07,
- "assumed_keys": [],
- "assumption_count": 16,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 18,
  "sources": [
   "강릉아트센터 누리집 https://www.gn.go.kr/artscenter/contents.do?key=5737",
   "refs/unzip/kocaca_표준도면_staffseoul/ktti_Gangneungartscenter-Saimdanghall-202101.pdf (한문연 극장기술정보 2021.01)",
@@ -123,7 +125,7 @@
   "refs/unzip/cts5737_1027/아트센터 무대기술 자료(사임당홀)251027.hwp (못 열어 봄)"
  ],
  "build_log": [
-  "날개 따로 그림: 무대 폭 27.56 (spec) · 날개 바깥 x -24.45 ~ 16.03 (프로시니엄 15.98 + 날개 16.46/8.04)",
+  "날개 따로 그림: 무대 폭 27.56 (spec) · 날개 바깥 x -16.03 ~ 24.45 (프로시니엄 15.98 + 날개 8.04/16.46)",
   "피트 17.0×3.12 아래 0.05m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좌석 생성 972석 (spec seats_total=972)",
   "라인셋 49개 (배튼 높이 [가정] 13.0m)",
@@ -135,6 +137,7 @@
   "[가정] 조명봉 4(#4 Light Batten) 높이 없음 → 13.0m",
   "[가정] 하늘막상단조명(Upper CYC. Light) 높이 없음 → 13.0m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 263"
  ],
  "rig": [
@@ -706,13 +709,13 @@
   "wall_z": 0.0,
   "note": "",
   "L": {
-   "w": 16.46,
-   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_Gangneungartscenter-Saimdanghall-202101.pdf (한문연 극장기술정보 2021.01) «무대 좌측 벽 24,450» − 7,990 [계산]",
+   "w": 8.04,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_Gangneungartscenter-Saimdanghall-202101.pdf (한문연 극장기술정보 2021.01) «무대 우측 벽 16,030» − 7,990 [계산]",
    "assumed": false
   },
   "R": {
-   "w": 8.04,
-   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_Gangneungartscenter-Saimdanghall-202101.pdf (한문연 극장기술정보 2021.01) «무대 우측 벽 16,030» − 7,990 [계산]",
+   "w": 16.46,
+   "src": "refs/unzip/kocaca_표준도면_staffseoul/ktti_Gangneungartscenter-Saimdanghall-202101.pdf (한문연 극장기술정보 2021.01) «무대 좌측 벽 24,450» − 7,990 [계산]",
    "assumed": false
   },
   "legs": null,

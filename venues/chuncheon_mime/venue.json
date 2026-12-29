@@ -96,9 +96,7 @@
  ],
  "build_log": [
   "좌석 생성 124석 (spec seats_total=124)",
-  "라인셋 장치봉1 높이 8.73 → 7.23 (그리드 7.53m(spec stage.grid_height)−0.3)",
-  "라인셋 장치봉2 높이 8.73 → 7.23 (그리드 7.53m(spec stage.grid_height)−0.3)",
-  "라인셋 2개 (배튼 높이 [가정] 8.73m)",
+  "라인셋 2개 (배튼 높이 [가정] 7.2m)",
   "조명기 0대 배치",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 200"
  ],
@@ -167,27 +165,23 @@
    "name": "장치봉 1(#1 Set Batten)",
    "kind": "fly",
    "z": -5.5,
-   "y": 7.23,
+   "y": 7.2,
    "x0": -3.01,
    "x1": 3.01,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 8.73,
-   "clamp_by": "그리드 7.53m(spec stage.grid_height)−0.3"
+   "load": null
   },
   {
    "name": "장치봉 2(#2 Set Batten)",
    "kind": "fly",
    "z": -7.858,
-   "y": 7.23,
+   "y": 7.2,
    "x0": -3.505,
    "x1": 3.505,
    "assumed": true,
    "count": null,
-   "load": null,
-   "clamped": 8.73,
-   "clamp_by": "그리드 7.53m(spec stage.grid_height)−0.3"
+   "load": null
   }
  ],
  "wings": {

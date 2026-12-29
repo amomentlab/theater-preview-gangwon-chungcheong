@@ -107,8 +107,10 @@
  "fit_depth": 11.7,
  "grid_h": 19.29,
  "hang_h": 16.99,
- "assumed_keys": [],
- "assumption_count": 13,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 15,
  "sources": [
   "ktti(refs/ktti_samcheok-202007.pdf, 2020.07)",
   "평면도(refs/SCAG-G-A1.pdf)",
@@ -127,6 +129,7 @@
   "[가정] 조명봉 4 높이 없음 → 10.06m",
   "[가정] 하늘막상단조명 2 높이 없음 → 10.06m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 289"
  ],
  "rig": [

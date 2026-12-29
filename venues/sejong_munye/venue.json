@@ -27,7 +27,11 @@
   "proH": 8.04,
   "houseW": 27.5,
   "houseD": 24.94,
-  "ceilH": 15.0
+  "ceilH": 15.0,
+  "stageX": [
+   -17.74,
+   22.07
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 23.21,
  "hang_h": 22.47,
- "assumed_keys": [],
- "assumption_count": 4,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 6,
  "sources": [
   "refs/1. 극장기술정보_세종문화예술회관-공연장.pdf(2025.1)",
   "refs/2. 세종문화예술회관 공연장 현황.pdf",
@@ -117,6 +123,7 @@
   "refs/4. 세종문화예술회관 도면.dwg(열지 않음)"
  ],
  "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -17.74 ~ 22.07 (프로시니엄 17.778 + 하수 8.856 / 상수 13.181)",
   "좌석 생성 824석 (spec seats_total=830)",
   "라인셋 32개 (배튼 높이 [가정] 10.23m)",
   "[가정] 앞무대조명(Apron Light) 높이 없음 → 10.23m",
@@ -126,6 +133,7 @@
   "[가정] 조명봉 4(#4 Light Batten) 높이 없음 → 10.23m",
   "[가정] 조명봉 5(#5 Light Batten) 높이 없음 → 10.23m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 228"
  ],
  "rig": [

@@ -108,9 +108,10 @@
  "grid_h": 5.51,
  "hang_h": 6.0,
  "assumed_keys": [
-  "hang"
+  "hang",
+  "proWall"
  ],
- "assumption_count": 4,
+ "assumption_count": 6,
  "sources": [
   "refs/극장기술정보_성환문화회관-소공연장.pdf",
   "refs/SEOUNGHWAN-S-S.pdf(1/100)",
@@ -124,6 +125,7 @@
   "[가정] 보더라이트(Border Light) 높이 없음 → 5.29m",
   "[가정] 하늘막상단조명(Upper CYC. Light) 높이 없음 → 5.29m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 91"
  ],
  "rig": [

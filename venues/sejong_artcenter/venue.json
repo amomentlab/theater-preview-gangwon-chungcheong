@@ -27,7 +27,11 @@
   "proH": 9.66,
   "houseW": 30.0,
   "houseD": 27.2,
-  "ceilH": 18.0
+  "ceilH": 18.0,
+  "stageX": [
+   -29.81,
+   22.26
+  ]
  },
  "textures": {
   "무대마루": {
@@ -107,8 +111,10 @@
  "fit_depth": null,
  "grid_h": 26.76,
  "hang_h": 24.94,
- "assumed_keys": [],
- "assumption_count": 8,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 10,
  "sources": [
   "refs/극장기술정보_세종예술의전당-260709.pdf(2026.07)",
   "refs/세종예술의전당 무대 단면도.pdf",
@@ -116,9 +122,10 @@
   "refs/세종예술의전당 무대도면 캐드파일.dwg(열지 않음)"
  ],
  "build_log": [
-  "피트 14.0×4.01 아래 0.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "무대 벽 = 날개 값(walls_from_wings): x -29.81 ~ 22.26 (프로시니엄 16.098 + 하수 21.76 / 상수 14.21)",
+  "피트 14.0×4.01 아래 0.05m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
   "좌석 생성 1063석 (spec seats_total=1063)",
-  "라인셋 64개 (배튼 높이 [가정] 11.8m)",
+  "라인셋 61개 (배튼 높이 [가정] 11.8m)",
   "[가정] 앞무대조명(Apron Light) 높이 없음 → 11.8m",
   "[가정] 조명봉 1(#1 Light Batten) 높이 없음 → 11.8m",
   "[가정] 조명봉 2(#2 Light Batten) 높이 없음 → 11.8m",
@@ -126,6 +133,7 @@
   "[가정] 조명봉 4(#4 Light Batten) 높이 없음 → 11.8m",
   "[가정] 조명봉 5(#5 Light Batten) 높이 없음 → 11.8m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 355"
  ],
  "rig": [
@@ -290,17 +298,6 @@
    "load": null
   },
   {
-   "name": "측면음향반사판 1·2(좌·우 한 쌍, #1 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -2.949,
-   "y": 11.801,
-   "x0": -1.65,
-   "x1": 1.65,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
    "name": "천장음향반사판 1(#1 Acoustical Shell-Ceiling)",
    "kind": "fly",
    "z": -2.996,
@@ -406,17 +403,6 @@
    "y": 11.801,
    "x0": -9.21,
    "x1": 9.21,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
-   "name": "측면음향반사판 3·4(좌·우 한 쌍, #3 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -6.381,
-   "y": 11.801,
-   "x0": -1.65,
-   "x1": 1.65,
    "assumed": true,
    "count": null,
    "load": null
@@ -538,17 +524,6 @@
    "y": 11.801,
    "x0": -9.21,
    "x1": 9.21,
-   "assumed": true,
-   "count": null,
-   "load": null
-  },
-  {
-   "name": "측면음향반사판 5·6(좌·우 한 쌍, #5 Acoustical Shell-Side Wall)",
-   "kind": "fly",
-   "z": -9.742,
-   "y": 11.801,
-   "x0": -1.65,
-   "x1": 1.65,
    "assumed": true,
    "count": null,
    "load": null

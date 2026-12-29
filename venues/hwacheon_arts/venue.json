@@ -107,8 +107,10 @@
  "fit_depth": 5.66,
  "grid_h": 14.11,
  "hang_h": 11.62,
- "assumed_keys": [],
- "assumption_count": 15,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 17,
  "sources": [
   "ktti(refs/ktti_hwacheonculture&artscenter.pdf)",
   "평면도(refs/HWACHEON-G.pdf)",
@@ -123,6 +125,7 @@
   "[가정] 조명봉 2 높이 없음 → 8.6m",
   "[가정] 조명봉 3 높이 없음 → 8.6m",
   "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=ktti)",
   "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 87"
  ],
  "rig": [
